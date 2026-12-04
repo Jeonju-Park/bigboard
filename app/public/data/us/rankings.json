@@ -3,6 +3,14 @@
   "7": [
    {
     "rank": 1,
+    "personId": "NATUZZISPA-NATUZZIPASQUALE",
+    "personName": "NATUZZI PASQUALE",
+    "personType": "insider",
+    "company": "NATUZZI S P A",
+    "amount": 20196462.192
+   },
+   {
+    "rank": 2,
     "personId": "EnergyTransferLP-WARRENKELCYL",
     "personName": "WARREN KELCY L",
     "personType": "insider",
@@ -10,7 +18,7 @@
     "amount": 18816000
    },
    {
-    "rank": 2,
+    "rank": 3,
     "personId": "ClearlakePrivateMarketsFund-ClearlakeCapitalRICManagement,LLC",
     "personName": "Clearlake Capital RIC Management, LLC",
     "personType": "insider",
@@ -18,7 +26,7 @@
     "amount": 9900000
    },
    {
-    "rank": 3,
+    "rank": 4,
     "personId": "Stride,Inc.-HaggartDylanG.외2인",
     "personName": "Haggart Dylan G. 외 2인",
     "personType": "insider",
@@ -26,23 +34,39 @@
     "amount": 9707659.620000001
    },
    {
-    "rank": 4,
+    "rank": 5,
     "personId": "AtlassianCorp-Cannon-BrookesMichael",
     "personName": "Cannon-Brookes Michael",
     "personType": "insider",
     "company": "Atlassian Corp",
-    "amount": 5886278.785800001
+    "amount": 7884312.925799999
    },
    {
-    "rank": 5,
+    "rank": 6,
     "personId": "DestinyTech100Inc.-SabaCapitalManagement,L.P.",
     "personName": "Saba Capital Management, L.P.",
     "personType": "insider",
     "company": "Destiny Tech100 Inc.",
-    "amount": 4579679.26
+    "amount": 7489009.5200000005
    },
    {
-    "rank": 6,
+    "rank": 7,
+    "personId": "JBSN.V.-BatistaWesleyMendonca",
+    "personName": "Batista Wesley Mendonca",
+    "personType": "insider",
+    "company": "JBS N.V.",
+    "amount": 4746105
+   },
+   {
+    "rank": 8,
+    "personId": "JBSN.V.-BatistaJoesleyMendonca",
+    "personName": "Batista Joesley Mendonca",
+    "personType": "insider",
+    "company": "JBS N.V.",
+    "amount": 4746105
+   },
+   {
+    "rank": 9,
     "personId": "BiglariHoldingsInc.-BIGLARI,SARDAR외2인",
     "personName": "BIGLARI, SARDAR 외 2인",
     "personType": "insider",
@@ -50,7 +74,23 @@
     "amount": 4289274.4
    },
    {
-    "rank": 7,
+    "rank": 10,
+    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
+    "personName": "JAFFER REHAN",
+    "personType": "insider",
+    "company": "Six Flags Entertainment Corporation/NEW",
+    "amount": 4079050
+   },
+   {
+    "rank": 11,
+    "personId": "AmericanBitcoinCorp.-MateenJustin",
+    "personName": "Mateen Justin",
+    "personType": "insider",
+    "company": "American Bitcoin Corp.",
+    "amount": 4038592.5
+   },
+   {
+    "rank": 12,
     "personId": "STANDARDBIOTOOLSINC.-CasdinPartnersMasterFund,L.P.외7인",
     "personName": "Casdin Partners Master Fund, L.P. 외 7인",
     "personType": "insider",
@@ -58,7 +98,7 @@
     "amount": 3430340.9844
    },
    {
-    "rank": 8,
+    "rank": 13,
     "personId": "BorrDrillingLtd-TroimTorOlav",
     "personName": "Troim Tor Olav",
     "personType": "insider",
@@ -66,7 +106,23 @@
     "amount": 2087850
    },
    {
-    "rank": 9,
+    "rank": 14,
+    "personId": "FirstBreach,Inc.-BASOLISELBERTGJR",
+    "personName": "BASOLIS ELBERT G JR",
+    "personType": "insider",
+    "company": "First Breach, Inc.",
+    "amount": 2000000
+   },
+   {
+    "rank": 15,
+    "personId": "CGOncology,Inc.-KuanArthur",
+    "personName": "Kuan Arthur",
+    "personType": "insider",
+    "company": "CG Oncology, Inc.",
+    "amount": 1706399.9999999998
+   },
+   {
+    "rank": 16,
     "personId": "BETATechnologies,Inc.-StoneMichaelRobert",
     "personName": "Stone Michael Robert",
     "personType": "insider",
@@ -74,15 +130,15 @@
     "amount": 1601932
    },
    {
-    "rank": 10,
+    "rank": 17,
     "personId": "MEXICOFUNDINC-SabaCapitalManagement,L.P.",
     "personName": "Saba Capital Management, L.P.",
     "personType": "insider",
     "company": "MEXICO FUND INC",
-    "amount": 1499414.0200000003
+    "amount": 1576959.4600000002
    },
    {
-    "rank": 11,
+    "rank": 18,
     "personId": "Five9,Inc.-MathradasAmit",
     "personName": "Mathradas Amit",
     "personType": "insider",
@@ -90,7 +146,7 @@
     "amount": 1495022.41
    },
    {
-    "rank": 12,
+    "rank": 19,
     "personId": "NORDICAMERICANTANKERSLtd-HanssonAlexander",
     "personName": "Hansson Alexander",
     "personType": "insider",
@@ -98,68 +154,12 @@
     "amount": 1374000
    },
    {
-    "rank": 13,
-    "personId": "RemitlyGlobal,Inc.-GunninghamSebastianJ",
-    "personName": "Gunningham Sebastian J",
-    "personType": "insider",
-    "company": "Remitly Global, Inc.",
-    "amount": 1089000
-   },
-   {
-    "rank": 14,
-    "personId": "TempestTherapeutics,Inc.-AngelMatthew",
-    "personName": "Angel Matthew",
-    "personType": "insider",
-    "company": "Tempest Therapeutics, Inc.",
-    "amount": 999999.9315000001
-   },
-   {
-    "rank": 15,
-    "personId": "ChronoScaleHoldingsCorp-CumminsWes",
-    "personName": "Cummins Wes",
-    "personType": "insider",
-    "company": "ChronoScale Holdings Corp",
-    "amount": 994200
-   },
-   {
-    "rank": 16,
-    "personId": "UnusualMachines,Inc.-EvansAllanThomas",
-    "personName": "Evans Allan Thomas",
-    "personType": "insider",
-    "company": "Unusual Machines, Inc.",
-    "amount": 991590.0000000001
-   },
-   {
-    "rank": 17,
-    "personId": "AppliedDigitalCorp.-ZhangJasonGechen",
-    "personName": "Zhang Jason Gechen",
-    "personType": "insider",
-    "company": "Applied Digital Corp.",
-    "amount": 968250
-   },
-   {
-    "rank": 18,
-    "personId": "ANNALYCAPITALMANAGEMENTINC-WedeScott",
-    "personName": "Wede Scott",
-    "personType": "insider",
-    "company": "ANNALY CAPITAL MANAGEMENT INC",
-    "amount": 875000
-   },
-   {
-    "rank": 19,
-    "personId": "Playboy,Inc.-DoclerHoldingS.ar.l.외3인",
-    "personName": "Docler Holding S.a r.l. 외 3인",
-    "personType": "insider",
-    "company": "Playboy, Inc.",
-    "amount": 872901.4823
-   },
-   {
     "rank": 20,
-    "personId": "PENNANTPARKINVESTMENTCORP-PENNARTHURH",
-    "personName": "PENN ARTHUR H",
+    "personId": "KaratPackagingInc.-YuAlan",
+    "personName": "Yu Alan",
     "personType": "insider",
-    "company": "PENNANTPARK INVESTMENT CORP",
-    "amount": 615428.5
+    "company": "Karat Packaging Inc.",
+    "amount": 1136974.6034
    }
   ],
   "30": [
@@ -189,14 +189,6 @@
    },
    {
     "rank": 4,
-    "personId": "KNOTOffshorePartnersLP-SeglemTrygve",
-    "personName": "Seglem Trygve",
-    "personType": "insider",
-    "company": "KNOT Offshore Partners LP",
-    "amount": 78363368.03999999
-   },
-   {
-    "rank": 5,
     "personId": "COHERENTCORP.-PAGLIUCASTEPHENG",
     "personName": "PAGLIUCA STEPHEN G",
     "personType": "insider",
@@ -204,12 +196,20 @@
     "amount": 52072867.484400004
    },
    {
-    "rank": 6,
+    "rank": 5,
     "personId": "PepGenInc.-RACAPITALMANAGEMENT,L.P.외4인",
     "personName": "RA CAPITAL MANAGEMENT, L.P. 외 4인",
     "personType": "insider",
     "company": "PepGen Inc.",
     "amount": 43125000
+   },
+   {
+    "rank": 6,
+    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
+    "personName": "JAFFER REHAN",
+    "personType": "insider",
+    "company": "Six Flags Entertainment Corporation/NEW",
+    "amount": 38894050
    },
    {
     "rank": 7,
@@ -221,14 +221,6 @@
    },
    {
     "rank": 8,
-    "personId": "Stride,Inc.-HaggartDylanG.외2인",
-    "personName": "Haggart Dylan G. 외 2인",
-    "personType": "insider",
-    "company": "Stride, Inc.",
-    "amount": 35382858.010000005
-   },
-   {
-    "rank": 9,
     "personId": "MADRIGALPHARMACEUTICALS,INC.-BAKERBROS.ADVISORSLP외5인",
     "personName": "BAKER BROS. ADVISORS LP 외 5인",
     "personType": "insider",
@@ -236,7 +228,7 @@
     "amount": 35023032.1012
    },
    {
-    "rank": 10,
+    "rank": 9,
     "personId": "ClearBridgeEnergyMidstreamOpportunityFundInc.-PRUDENTIALFINANCIALINC외1인",
     "personName": "PRUDENTIAL FINANCIAL INC 외 1인",
     "personType": "insider",
@@ -244,15 +236,15 @@
     "amount": 35000000
    },
    {
-    "rank": 11,
-    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
-    "personName": "JAFFER REHAN",
+    "rank": 10,
+    "personId": "KNOTOffshorePartnersLP-SeglemTrygve",
+    "personName": "Seglem Trygve",
     "personType": "insider",
-    "company": "Six Flags Entertainment Corporation/NEW",
-    "amount": 34815000
+    "company": "KNOT Offshore Partners LP",
+    "amount": 34863375
    },
    {
-    "rank": 12,
+    "rank": 11,
     "personId": "Coursera,Inc.-PaleFireCapitalSE외4인",
     "personName": "Pale Fire Capital SE 외 4인",
     "personType": "insider",
@@ -260,7 +252,7 @@
     "amount": 31450844.1298
    },
    {
-    "rank": 13,
+    "rank": 12,
     "personId": "WINDWARDBIOGROUPAG-StampacchiaOtello",
     "personName": "Stampacchia Otello",
     "personType": "insider",
@@ -268,23 +260,15 @@
     "amount": 29750000
    },
    {
-    "rank": 14,
+    "rank": 13,
     "personId": "AtlassianCorp-Cannon-BrookesMichael",
     "personName": "Cannon-Brookes Michael",
     "personType": "insider",
     "company": "Atlassian Corp",
-    "amount": 27065897.4579
+    "amount": 29063931.5979
    },
    {
-    "rank": 15,
-    "personId": "SIRIUSXMHOLDINGSINC.-BERKSHIREHATHAWAYINC외1인",
-    "personName": "BERKSHIRE HATHAWAY INC 외 1인",
-    "personType": "insider",
-    "company": "SIRIUS XM HOLDINGS INC.",
-    "amount": 26894245.1765
-   },
-   {
-    "rank": 16,
+    "rank": 14,
     "personId": "LyellImmunopharma,Inc.-ARCHVenturePartnersIX,LLC외4인",
     "personName": "ARCH Venture Partners IX, LLC 외 4인",
     "personType": "insider",
@@ -292,7 +276,7 @@
     "amount": 24999991.74
    },
    {
-    "rank": 17,
+    "rank": 15,
     "personId": "LyellImmunopharma,Inc.-ARCHVentureFundXIII,L.P.외8인",
     "personName": "ARCH Venture Fund XIII, L.P. 외 8인",
     "personType": "insider",
@@ -300,7 +284,7 @@
     "amount": 24999991.74
    },
    {
-    "rank": 18,
+    "rank": 16,
     "personId": "BiglariHoldingsInc.-BIGLARI,SARDAR외2인",
     "personName": "BIGLARI, SARDAR 외 2인",
     "personType": "insider",
@@ -308,7 +292,7 @@
     "amount": 24786074.620000005
    },
    {
-    "rank": 19,
+    "rank": 17,
     "personId": "KodiakSciencesInc.-BAKERBROS.ADVISORSLP외5인",
     "personName": "BAKER BROS. ADVISORS LP 외 5인",
     "personType": "insider",
@@ -316,9 +300,25 @@
     "amount": 24340835.9
    },
    {
-    "rank": 20,
+    "rank": 18,
+    "personId": "NATUZZISPA-NATUZZIPASQUALE",
+    "personName": "NATUZZI PASQUALE",
+    "personType": "insider",
+    "company": "NATUZZI S P A",
+    "amount": 20196462.192
+   },
+   {
+    "rank": 19,
     "personId": "WINDWARDBIOGROUPAG-BonitaDavidP",
     "personName": "Bonita David P",
+    "personType": "insider",
+    "company": "WINDWARD BIO GROUP AG",
+    "amount": 20000007
+   },
+   {
+    "rank": 20,
+    "personId": "WINDWARDBIOGROUPAG-ORBIMEDADVISORSLLC외1인",
+    "personName": "ORBIMED ADVISORS LLC 외 1인",
     "personType": "insider",
     "company": "WINDWARD BIO GROUP AG",
     "amount": 20000007
@@ -359,14 +359,6 @@
    },
    {
     "rank": 5,
-    "personId": "REPUBLICSERVICES,INC.-CASCADEINVESTMENT,L.L.C.외1인",
-    "personName": "CASCADE INVESTMENT, L.L.C. 외 1인",
-    "personType": "insider",
-    "company": "REPUBLIC SERVICES, INC.",
-    "amount": 453600324.03130007
-   },
-   {
-    "rank": 6,
     "personId": "CorebridgeFinancial,Inc.-NIPPONLIFEINSURANCECO",
     "personName": "NIPPON LIFE INSURANCE CO",
     "personType": "insider",
@@ -374,20 +366,28 @@
     "amount": 375742641.41470003
    },
    {
-    "rank": 7,
-    "personId": "GROUP1AUTOMOTIVEINC-ConiferManagement,L.L.C.",
-    "personName": "Conifer Management, L.L.C.",
+    "rank": 6,
+    "personId": "REPUBLICSERVICES,INC.-CASCADEINVESTMENT,L.L.C.외1인",
+    "personName": "CASCADE INVESTMENT, L.L.C. 외 1인",
     "personType": "insider",
-    "company": "GROUP 1 AUTOMOTIVE INC",
-    "amount": 203211175.9188
+    "company": "REPUBLIC SERVICES, INC.",
+    "amount": 288898657.99020004
    },
    {
-    "rank": 8,
+    "rank": 7,
     "personId": "KodiakSciencesInc.-BAKERBROS.ADVISORSLP외5인",
     "personName": "BAKER BROS. ADVISORS LP 외 5인",
     "personType": "insider",
     "company": "Kodiak Sciences Inc.",
     "amount": 181327229.6365
+   },
+   {
+    "rank": 8,
+    "personId": "GROUP1AUTOMOTIVEINC-ConiferManagement,L.L.C.",
+    "personName": "Conifer Management, L.L.C.",
+    "personType": "insider",
+    "company": "GROUP 1 AUTOMOTIVE INC",
+    "amount": 162561806.3696
    },
    {
     "rank": 9,
@@ -427,7 +427,7 @@
     "personName": "AULT MILTON C III",
     "personType": "insider",
     "company": "UNIVERSAL SAFETY PRODUCTS, INC.",
-    "amount": 92498057.5224
+    "amount": 92493713.5424
    },
    {
     "rank": 14,
@@ -531,6 +531,22 @@
    },
    {
     "rank": 6,
+    "personId": "MotorolaSolutions,Inc.-BROWNGREGORYQ",
+    "personName": "BROWN GREGORY Q",
+    "personType": "insider",
+    "company": "Motorola Solutions, Inc.",
+    "amount": 54554439.38109999
+   },
+   {
+    "rank": 7,
+    "personId": "TALOSENERGYINC.-ControlEmpresarialdeCapitalesS.A.deC.V.",
+    "personName": "Control Empresarial de Capitales S.A. de C.V.",
+    "personType": "insider",
+    "company": "TALOS ENERGY INC.",
+    "amount": 53189788.501499996
+   },
+   {
+    "rank": 8,
     "personId": "EnactHoldings,Inc.-GenworthHoldings,Inc.",
     "personName": "Genworth Holdings, Inc.",
     "personType": "insider",
@@ -538,7 +554,15 @@
     "amount": 45185441.8124
    },
    {
-    "rank": 7,
+    "rank": 9,
+    "personId": "Airbnb,Inc.-CheskyBrian",
+    "personName": "Chesky Brian",
+    "personType": "insider",
+    "company": "Airbnb, Inc.",
+    "amount": 44242529.7794
+   },
+   {
+    "rank": 10,
     "personId": "CadreHoldings,Inc.-KANDERSWARRENB",
     "personName": "KANDERS WARREN B",
     "personType": "insider",
@@ -546,7 +570,7 @@
     "amount": 43078735.6
    },
    {
-    "rank": 8,
+    "rank": 11,
     "personId": "AMPHENOLCORP/DE/-WALTERLUC",
     "personName": "WALTER LUC",
     "personType": "insider",
@@ -554,7 +578,15 @@
     "amount": 42918466.572
    },
    {
-    "rank": 9,
+    "rank": 12,
+    "personId": "AsteraLabs,Inc.-ALBAMANUEL",
+    "personName": "ALBA MANUEL",
+    "personType": "insider",
+    "company": "Astera Labs, Inc.",
+    "amount": 41456977.1649
+   },
+   {
+    "rank": 13,
     "personId": "AppleInc.-KhanSabih",
     "personName": "Khan Sabih",
     "personType": "insider",
@@ -562,7 +594,15 @@
     "amount": 38810200
    },
    {
-    "rank": 10,
+    "rank": 14,
+    "personId": "LifeTimeGroupHoldings,Inc.-AkradiBahram",
+    "personName": "Akradi Bahram",
+    "personType": "insider",
+    "company": "Life Time Group Holdings, Inc.",
+    "amount": 38468356.5697
+   },
+   {
+    "rank": 15,
     "personId": "PaloAltoNetworksInc-GOETZJAMESJ",
     "personName": "GOETZ JAMES J",
     "personType": "insider",
@@ -570,23 +610,23 @@
     "amount": 38225924.6378
    },
    {
-    "rank": 11,
-    "personId": "MotorolaSolutions,Inc.-BROWNGREGORYQ",
-    "personName": "BROWN GREGORY Q",
+    "rank": 16,
+    "personId": "ESTEELAUDERCOMPANIESINC-FRIBOURGPAULJ",
+    "personName": "FRIBOURG PAUL J",
     "personType": "insider",
-    "company": "Motorola Solutions, Inc.",
-    "amount": 35355099.44539999
+    "company": "ESTEE LAUDER COMPANIES INC",
+    "amount": 37934628.019999996
    },
    {
-    "rank": 12,
+    "rank": 17,
     "personId": "ElasticN.V.-BanonShay",
     "personName": "Banon Shay",
     "personType": "insider",
     "company": "Elastic N.V.",
-    "amount": 33430427.52
+    "amount": 37890053.49
    },
    {
-    "rank": 13,
+    "rank": 18,
     "personId": "GILEADSCIENCES,INC.-DickinsonAndrewD",
     "personName": "Dickinson Andrew D",
     "personType": "insider",
@@ -594,60 +634,20 @@
     "amount": 32924582.9344
    },
    {
-    "rank": 14,
-    "personId": "BENTLEYSYSTEMSINC-BENTLEYGREGORYS",
-    "personName": "BENTLEY GREGORY S",
-    "personType": "insider",
-    "company": "BENTLEY SYSTEMS INC",
-    "amount": 18274252.808199998
-   },
-   {
-    "rank": 15,
-    "personId": "Workday,Inc.-DUFFIELDDAVIDA",
-    "personName": "DUFFIELD DAVID A",
-    "personType": "insider",
-    "company": "Workday, Inc.",
-    "amount": 18150986.4931
-   },
-   {
-    "rank": 16,
-    "personId": "ValarisLtd-DibowitzAnton",
-    "personName": "Dibowitz Anton",
-    "personType": "insider",
-    "company": "Valaris Ltd",
-    "amount": 16608159.88
-   },
-   {
-    "rank": 17,
-    "personId": "EncompassHealthCorp-COLTHARPDOUGLASE",
-    "personName": "COLTHARP DOUGLAS E",
-    "personType": "insider",
-    "company": "Encompass Health Corp",
-    "amount": 11983093.69
-   },
-   {
-    "rank": 18,
-    "personId": "CerebrasSystemsInc.-SusanLior",
-    "personName": "Susan Lior",
-    "personType": "insider",
-    "company": "Cerebras Systems Inc.",
-    "amount": 11635678.982
-   },
-   {
     "rank": 19,
-    "personId": "LifeTimeGroupHoldings,Inc.-SinghRitadhwajaJebens",
-    "personName": "Singh Ritadhwaja Jebens",
+    "personId": "RoivantSciencesLtd.-TortiFrank",
+    "personName": "Torti Frank",
     "personType": "insider",
-    "company": "Life Time Group Holdings, Inc.",
-    "amount": 11056032
+    "company": "Roivant Sciences Ltd.",
+    "amount": 32077152.54
    },
    {
     "rank": 20,
-    "personId": "LEIFRASCo.,Ltd.-ItoKiyotaka",
-    "personName": "Ito Kiyotaka",
+    "personId": "TUTORPERINICORP-TUTORRONALDN",
+    "personName": "TUTOR RONALD N",
     "personType": "insider",
-    "company": "LEIFRAS Co., Ltd.",
-    "amount": 10296140
+    "company": "TUTOR PERINI CORP",
+    "amount": 30337339.660000004
    }
   ],
   "30": [
@@ -927,19 +927,19 @@
    },
    {
     "rank": 15,
-    "personId": "NVIDIACORP-STEVENSMARKA",
-    "personName": "STEVENS MARK A",
-    "personType": "insider",
-    "company": "NVIDIA CORP",
-    "amount": 535783962.81100005
-   },
-   {
-    "rank": 16,
     "personId": "BLACKBAUDINC-CLEARLAKECAPITALGROUP,L.P.외2인",
     "personName": "CLEARLAKE CAPITAL GROUP, L.P. 외 2인",
     "personType": "insider",
     "company": "BLACKBAUD INC",
     "amount": 414160000
+   },
+   {
+    "rank": 16,
+    "personId": "TALOSENERGYINC.-ControlEmpresarialdeCapitalesS.A.deC.V.",
+    "personName": "Control Empresarial de Capitales S.A. de C.V.",
+    "personType": "insider",
+    "company": "TALOS ENERGY INC.",
+    "amount": 405015773.8429
    },
    {
     "rank": 17,
