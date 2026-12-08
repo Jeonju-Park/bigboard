@@ -1,5 +1,3848 @@
 [
  {
+  "id": "McDonald'sCorporationCommonStock-MikeKelly",
+  "name": "Mike Kelly",
+  "type": "politician",
+  "title": "하원의원 · PA16",
+  "company": "McDonald's Corporation Common Stock",
+  "holdings": [],
+  "totalNetBuy12m": 0
+ },
+ {
+  "id": "PinnacleFinancialPartners,Inc.-CommonStock-GregSteube",
+  "name": "Greg Steube",
+  "type": "politician",
+  "title": "하원의원 · FL17",
+  "company": "Pinnacle Financial Partners, Inc. - Common Stock",
+  "holdings": [],
+  "totalNetBuy12m": 0
+ },
+ {
+  "id": "ThirdLakePartnersAlternativeYieldStrategyFund-SheldonNathanPatrick",
+  "name": "Sheldon Nathan Patrick",
+  "type": "insider",
+  "title": "",
+  "company": "Third Lake Partners Alternative Yield Strategy Fund",
+  "holdings": [
+   {
+    "stockCode": "PAISX",
+    "stockName": "Third Lake Partners Alternative Yield Strategy Fund",
+    "quantity": 206.782
+   }
+  ],
+  "totalNetBuy12m": 4999.98876
+ },
+ {
+  "id": "D-WaveQuantumInc.-AMESSOPHIEC",
+  "name": "AMES SOPHIE C",
+  "type": "insider",
+  "title": "Exec. Vice President & CHRO",
+  "company": "D-Wave Quantum Inc.",
+  "holdings": [
+   {
+    "stockCode": "QBTS",
+    "stockName": "D-Wave Quantum Inc.",
+    "quantity": 519310
+   }
+  ],
+  "totalNetBuy12m": -175835.315
+ },
+ {
+  "id": "VestaRealEstateCorporation,S.A.B.deC.V.-BERHOCORONALORENZOMANUEL",
+  "name": "BERHO CORONA LORENZO MANUEL",
+  "type": "insider",
+  "title": "Executive Chairman Board",
+  "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+  "holdings": [
+   {
+    "stockCode": "VTMX",
+    "stockName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+    "quantity": 20683228
+   }
+  ],
+  "totalNetBuy12m": -3483630.02
+ },
+ {
+  "id": "IRSAINVESTMENTS&REPRESENTATIONSINC-ElsztainAlejandroGustavo",
+  "name": "Elsztain Alejandro Gustavo",
+  "type": "insider",
+  "title": "Director",
+  "company": "IRSA INVESTMENTS & REPRESENTATIONS INC",
+  "holdings": [
+   {
+    "stockCode": "IRS",
+    "stockName": "IRSA INVESTMENTS & REPRESENTATIONS INC",
+    "quantity": 5168581
+   }
+  ],
+  "totalNetBuy12m": -189857.25
+ },
+ {
+  "id": "CRESUDINC-ElsztainAlejandroGustavo",
+  "name": "Elsztain Alejandro Gustavo",
+  "type": "insider",
+  "title": "Director",
+  "company": "CRESUD INC",
+  "holdings": [
+   {
+    "stockCode": "CRESY",
+    "stockName": "CRESUD INC",
+    "quantity": 1234337
+   }
+  ],
+  "totalNetBuy12m": 578336.9820999999
+ },
+ {
+  "id": "VestaRealEstateCorporation,S.A.B.deC.V.-BerhoCarranzaDiego",
+  "name": "Berho Carranza Diego",
+  "type": "insider",
+  "title": "Chief Portfolio Officer",
+  "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+  "holdings": [
+   {
+    "stockCode": "VTMX",
+    "stockName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+    "quantity": 1715475
+   }
+  ],
+  "totalNetBuy12m": -1021579.72
+ },
+ {
+  "id": "AMERENCORP-AroraAjayK",
+  "name": "Arora Ajay K",
+  "type": "insider",
+  "title": "EVP of Subsidiary",
+  "company": "AMEREN CORP",
+  "holdings": [
+   {
+    "stockCode": "AEE",
+    "stockName": "AMEREN CORP",
+    "quantity": 1769
+   }
+  ],
+  "totalNetBuy12m": -229920
+ },
+ {
+  "id": "SHOULDERINNOVATIONS,INC.-BlueDavidLawrence",
+  "name": "Blue David Lawrence",
+  "type": "insider",
+  "title": "See Remarks",
+  "company": "SHOULDER INNOVATIONS, INC.",
+  "holdings": [
+   {
+    "stockCode": "SI",
+    "stockName": "SHOULDER INNOVATIONS, INC.",
+    "quantity": 106308
+   }
+  ],
+  "totalNetBuy12m": -553830.9848
+ },
+ {
+  "id": "SHOULDERINNOVATIONS,INC.-AhearnMatthewFraser",
+  "name": "Ahearn Matthew Fraser",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "SHOULDER INNOVATIONS, INC.",
+  "holdings": [
+   {
+    "stockCode": "SI",
+    "stockName": "SHOULDER INNOVATIONS, INC.",
+    "quantity": 266676
+   }
+  ],
+  "totalNetBuy12m": -1021922.8776
+ },
+ {
+  "id": "ButterflyNetwork,Inc.-CaezzaNicholas",
+  "name": "Caezza Nicholas",
+  "type": "insider",
+  "title": "VP, Deputy General Counsel",
+  "company": "Butterfly Network, Inc.",
+  "holdings": [
+   {
+    "stockCode": "BFLY",
+    "stockName": "Butterfly Network, Inc.",
+    "quantity": 300307
+   }
+  ],
+  "totalNetBuy12m": -122105.617
+ },
+ {
+  "id": "ChimeFinancial,Inc.-KingRyanA",
+  "name": "King Ryan A",
+  "type": "insider",
+  "title": "Co-Founder",
+  "company": "Chime Financial, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CHYM",
+    "stockName": "Chime Financial, Inc.",
+    "quantity": 375000
+   }
+  ],
+  "totalNetBuy12m": -29181643.065899998
+ },
+ {
+  "id": "ROSSSTORES,INC.-SykesKaren",
+  "name": "Sykes Karen",
+  "type": "insider",
+  "title": "PRESIDENT, CMO DD'S DISCOUNTS",
+  "company": "ROSS STORES, INC.",
+  "holdings": [
+   {
+    "stockCode": "ROST",
+    "stockName": "ROSS STORES, INC.",
+    "quantity": 101279
+   }
+  ],
+  "totalNetBuy12m": -733710.3
+ },
+ {
+  "id": "AngloGoldAshantiPLC-MarwickLizelle",
+  "name": "Marwick Lizelle",
+  "type": "insider",
+  "title": "Chief Legal Officer",
+  "company": "AngloGold Ashanti PLC",
+  "holdings": [
+   {
+    "stockCode": "AU",
+    "stockName": "AngloGold Ashanti PLC",
+    "quantity": 28302
+   }
+  ],
+  "totalNetBuy12m": -407900
+ },
+ {
+  "id": "OpusGenetics,Inc.-FoundationFightingBlindnessRetinalDegenerationFund외1인",
+  "name": "Foundation Fighting Blindness Retinal Degeneration Fund 외 1인",
+  "type": "insider",
+  "title": "Director",
+  "company": "Opus Genetics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "IRD",
+    "stockName": "Opus Genetics, Inc.",
+    "quantity": 3236171
+   }
+  ],
+  "totalNetBuy12m": -5055980.800000001
+ },
+ {
+  "id": "ConcentraGroupHoldingsParent,Inc.-GilbertGregM.",
+  "name": "Gilbert Greg M.",
+  "type": "insider",
+  "title": "See Remarks",
+  "company": "Concentra Group Holdings Parent, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CON",
+    "stockName": "Concentra Group Holdings Parent, Inc.",
+    "quantity": 130640
+   }
+  ],
+  "totalNetBuy12m": -1171285.1447
+ },
+ {
+  "id": "LomaNegraCompaniaIndustrialArgentinaSociedadAnonima-MindlinMarcosMarcelo",
+  "name": "Mindlin Marcos Marcelo",
+  "type": "insider",
+  "title": "Director",
+  "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+  "holdings": [
+   {
+    "stockCode": "LOMA",
+    "stockName": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+    "quantity": 319.031
+   }
+  ],
+  "totalNetBuy12m": 31441166.700000003
+ },
+ {
+  "id": "SPIREINC-HymanRyanL",
+  "name": "Hyman Ryan L",
+  "type": "insider",
+  "title": "SVP, CCIO",
+  "company": "SPIRE INC",
+  "holdings": [
+   {
+    "stockCode": "SR",
+    "stockName": "SPIRE INC",
+    "quantity": 12983
+   }
+  ],
+  "totalNetBuy12m": -171654
+ },
+ {
+  "id": "JFrogLtd-GrabscheidEduard",
+  "name": "Grabscheid Eduard",
+  "type": "insider",
+  "title": "CHIEF FINANCIAL OFFICER",
+  "company": "JFrog Ltd",
+  "holdings": [
+   {
+    "stockCode": "FROG",
+    "stockName": "JFrog Ltd",
+    "quantity": 200496
+   }
+  ],
+  "totalNetBuy12m": -3556846.96
+ },
+ {
+  "id": "RocketLabCorp-RicupatiAgostino",
+  "name": "Ricupati Agostino",
+  "type": "insider",
+  "title": "VP Corp Controller & CAO",
+  "company": "Rocket Lab Corp",
+  "holdings": [
+   {
+    "stockCode": "RKLB",
+    "stockName": "Rocket Lab Corp",
+    "quantity": 26913
+   }
+  ],
+  "totalNetBuy12m": -115471.8055
+ },
+ {
+  "id": "LifeStanceHealthGroup,Inc.-TPGGPA,LLC외2인",
+  "name": "TPG GP A, LLC 외 2인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "LifeStance Health Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "LFST",
+    "stockName": "LifeStance Health Group, Inc.",
+    "quantity": 98101407
+   }
+  ],
+  "totalNetBuy12m": -1445246481.95
+ },
+ {
+  "id": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
+  "name": "JAFFER REHAN",
+  "type": "insider",
+  "title": "Director",
+  "company": "Six Flags Entertainment Corporation/NEW",
+  "holdings": [
+   {
+    "stockCode": "FUN",
+    "stockName": "Six Flags Entertainment Corporation/NEW",
+    "quantity": 5600000
+   }
+  ],
+  "totalNetBuy12m": 40735450
+ },
+ {
+  "id": "NayaxLtd.-AharonYaron",
+  "name": "Aharon Yaron",
+  "type": "insider",
+  "title": "COO",
+  "company": "Nayax Ltd.",
+  "holdings": [
+   {
+    "stockCode": "NYAX",
+    "stockName": "Nayax Ltd.",
+    "quantity": 18794
+   }
+  ],
+  "totalNetBuy12m": -251416
+ },
+ {
+  "id": "AllotLtd.-ShteimanMark",
+  "name": "Shteiman Mark",
+  "type": "insider",
+  "title": "Chief Product Officer",
+  "company": "Allot Ltd.",
+  "holdings": [
+   {
+    "stockCode": "ALLT",
+    "stockName": "Allot Ltd.",
+    "quantity": 207000
+   }
+  ],
+  "totalNetBuy12m": -44450
+ },
+ {
+  "id": "RADWARELTD-TaumanYair",
+  "name": "Tauman Yair",
+  "type": "insider",
+  "title": "Director",
+  "company": "RADWARE LTD",
+  "holdings": [
+   {
+    "stockCode": "RDWR",
+    "stockName": "RADWARE LTD",
+    "quantity": 15000
+   }
+  ],
+  "totalNetBuy12m": -395704.9752
+ },
+ {
+  "id": "RADWARELTD-GoldriechRivkah",
+  "name": "Goldriech Rivkah",
+  "type": "insider",
+  "title": "Chief People Officer",
+  "company": "RADWARE LTD",
+  "holdings": [
+   {
+    "stockCode": "RDWR",
+    "stockName": "RADWARE LTD",
+    "quantity": 35814
+   }
+  ],
+  "totalNetBuy12m": -1179039.0093999999
+ },
+ {
+  "id": "ZIMIntegratedShippingServicesLtd.-ElimelechArik",
+  "name": "Elimelech Arik",
+  "type": "insider",
+  "title": "EVP HR & Organization",
+  "company": "ZIM Integrated Shipping Services Ltd.",
+  "holdings": [
+   {
+    "stockCode": "ZIM",
+    "stockName": "ZIM Integrated Shipping Services Ltd.",
+    "quantity": 0
+   }
+  ],
+  "totalNetBuy12m": -357021.32540000003
+ },
+ {
+  "id": "PorchGroup,Inc.-TabakShawn",
+  "name": "Tabak Shawn",
+  "type": "insider",
+  "title": "CHIEF FINANCIAL OFFICER",
+  "company": "Porch Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PRCH",
+    "stockName": "Porch Group, Inc.",
+    "quantity": 215495
+   }
+  ],
+  "totalNetBuy12m": -1283815.5508
+ },
+ {
+  "id": "OscarHealth,Inc.-BaltrusVictoria",
+  "name": "Baltrus Victoria",
+  "type": "insider",
+  "title": "Chief Accounting Officer",
+  "company": "Oscar Health, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OSCR",
+    "stockName": "Oscar Health, Inc.",
+    "quantity": 213631
+   }
+  ],
+  "totalNetBuy12m": -67672.48
+ },
+ {
+  "id": "GenDigitalInc.-VlcekOndrej",
+  "name": "Vlcek Ondrej",
+  "type": "insider",
+  "title": "Director",
+  "company": "Gen Digital Inc.",
+  "holdings": [
+   {
+    "stockCode": "GEN",
+    "stockName": "Gen Digital Inc.",
+    "quantity": 3732724
+   }
+  ],
+  "totalNetBuy12m": -22544825.9282
+ },
+ {
+  "id": "RestaurantBrandsInternationalInc.-FultonDuncan",
+  "name": "Fulton Duncan",
+  "type": "insider",
+  "title": "Chief Corporate Officer",
+  "company": "Restaurant Brands International Inc.",
+  "holdings": [
+   {
+    "stockCode": "QSR",
+    "stockName": "Restaurant Brands International Inc.",
+    "quantity": 111216.9168
+   }
+  ],
+  "totalNetBuy12m": -5857039.5
+ },
+ {
+  "id": "RISKIFIEDLTD.-KishonEyal",
+  "name": "Kishon Eyal",
+  "type": "insider",
+  "title": "Director",
+  "company": "RISKIFIED LTD.",
+  "holdings": [
+   {
+    "stockCode": "RSKD",
+    "stockName": "RISKIFIED LTD.",
+    "quantity": 2415890
+   }
+  ],
+  "totalNetBuy12m": -5536532.7367
+ },
+ {
+  "id": "OriginBancorp,Inc.-McGeeDerek",
+  "name": "McGee Derek",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Origin Bancorp, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OBK",
+    "stockName": "Origin Bancorp, Inc.",
+    "quantity": 1522
+   }
+  ],
+  "totalNetBuy12m": 2718.1
+ },
+ {
+  "id": "MNTN,Inc.-KaiserJosephJohn",
+  "name": "Kaiser Joseph John",
+  "type": "insider",
+  "title": "Director",
+  "company": "MNTN, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MNTN",
+    "stockName": "MNTN, Inc.",
+    "quantity": 31449
+   }
+  ],
+  "totalNetBuy12m": 10620
+ },
+ {
+  "id": "OscarHealth,Inc.-LiangJanet",
+  "name": "Liang Janet",
+  "type": "insider",
+  "title": "President, Oscar Insurance",
+  "company": "Oscar Health, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OSCR",
+    "stockName": "Oscar Health, Inc.",
+    "quantity": 248697
+   }
+  ],
+  "totalNetBuy12m": -597589.74
+ },
+ {
+  "id": "PorchGroup,Inc.-TULLOCHMAURICE",
+  "name": "TULLOCH MAURICE",
+  "type": "insider",
+  "title": "Director",
+  "company": "Porch Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PRCH",
+    "stockName": "Porch Group, Inc.",
+    "quantity": 119992
+   }
+  ],
+  "totalNetBuy12m": -2181549.3642
+ },
+ {
+  "id": "SailPoint,Inc.-HAGANJAMESMALCOLM",
+  "name": "HAGAN JAMES MALCOLM",
+  "type": "insider",
+  "title": "Director",
+  "company": "SailPoint, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SAIL",
+    "stockName": "SailPoint, Inc.",
+    "quantity": 94125
+   }
+  ],
+  "totalNetBuy12m": -399475
+ },
+ {
+  "id": "AtriCure,Inc.-DoraiswamyVinayak",
+  "name": "Doraiswamy Vinayak",
+  "type": "insider",
+  "title": "Chief Scientific Officer",
+  "company": "AtriCure, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ATRC",
+    "stockName": "AtriCure, Inc.",
+    "quantity": 86511
+   }
+  ],
+  "totalNetBuy12m": -562020
+ },
+ {
+  "id": "N-able,Inc.-PaiKathleen",
+  "name": "Pai Kathleen",
+  "type": "insider",
+  "title": "EVP, Chief People Officer",
+  "company": "N-able, Inc.",
+  "holdings": [
+   {
+    "stockCode": "NABL",
+    "stockName": "N-able, Inc.",
+    "quantity": 609685
+   }
+  ],
+  "totalNetBuy12m": -35291.549999999996
+ },
+ {
+  "id": "SpireGlobal,Inc.-MesserStephen",
+  "name": "Messer Stephen",
+  "type": "insider",
+  "title": "Director",
+  "company": "Spire Global, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SPIR",
+    "stockName": "Spire Global, Inc.",
+    "quantity": 83667
+   }
+  ],
+  "totalNetBuy12m": -352714.377
+ },
+ {
+  "id": "DoorDash,Inc.-InukondaRavi",
+  "name": "Inukonda Ravi",
+  "type": "insider",
+  "title": "CHIEF FINANCIAL OFFICER",
+  "company": "DoorDash, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DASH",
+    "stockName": "DoorDash, Inc.",
+    "quantity": 253460
+   }
+  ],
+  "totalNetBuy12m": -14434312.077
+ },
+ {
+  "id": "OscarHealth,Inc.-SchlosserMario",
+  "name": "Schlosser Mario",
+  "type": "insider",
+  "title": "Director",
+  "company": "Oscar Health, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OSCR",
+    "stockName": "Oscar Health, Inc.",
+    "quantity": 1080866
+   }
+  ],
+  "totalNetBuy12m": -24631161.84
+ },
+ {
+  "id": "OscarHealth,Inc.-McAnaneyAdam",
+  "name": "McAnaney Adam",
+  "type": "insider",
+  "title": "Chief Legal Officer",
+  "company": "Oscar Health, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OSCR",
+    "stockName": "Oscar Health, Inc.",
+    "quantity": 209004
+   }
+  ],
+  "totalNetBuy12m": -523013.1
+ },
+ {
+  "id": "908DevicesInc.-BrownChristopherD.",
+  "name": "Brown Christopher D.",
+  "type": "insider",
+  "title": "Director",
+  "company": "908 Devices Inc.",
+  "holdings": [
+   {
+    "stockCode": "MASS",
+    "stockName": "908 Devices Inc.",
+    "quantity": 823359
+   }
+  ],
+  "totalNetBuy12m": -1639305.6
+ },
+ {
+  "id": "WEXInc.-DrewAnnElena",
+  "name": "Drew Ann Elena",
+  "type": "insider",
+  "title": "Chief Risk and Compliance",
+  "company": "WEX Inc.",
+  "holdings": [
+   {
+    "stockCode": "WEX",
+    "stockName": "WEX Inc.",
+    "quantity": 7988
+   }
+  ],
+  "totalNetBuy12m": -1052068
+ },
+ {
+  "id": "TexasRoadhouse,Inc.-MorganGeraldL.",
+  "name": "Morgan Gerald L.",
+  "type": "insider",
+  "title": "CEO, EXECUTIVE VICE CHAIRMAN",
+  "company": "Texas Roadhouse, Inc.",
+  "holdings": [
+   {
+    "stockCode": "TXRH",
+    "stockName": "Texas Roadhouse, Inc.",
+    "quantity": 80970
+   }
+  ],
+  "totalNetBuy12m": -4022550
+ },
+ {
+  "id": "DoorDash,Inc.-TangStanley",
+  "name": "Tang Stanley",
+  "type": "insider",
+  "title": "Director",
+  "company": "DoorDash, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DASH",
+    "stockName": "DoorDash, Inc.",
+    "quantity": 40218
+   }
+  ],
+  "totalNetBuy12m": -55238640.08600001
+ },
+ {
+  "id": "VERACYTE,INC.-ChambersRebecca",
+  "name": "Chambers Rebecca",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "VERACYTE, INC.",
+  "holdings": [
+   {
+    "stockCode": "VCYT",
+    "stockName": "VERACYTE, INC.",
+    "quantity": 169677
+   }
+  ],
+  "totalNetBuy12m": -813316.4024
+ },
+ {
+  "id": "JFrogLtd-NotmanTali",
+  "name": "Notman Tali",
+  "type": "insider",
+  "title": "CHIEF REVENUE OFFICER",
+  "company": "JFrog Ltd",
+  "holdings": [
+   {
+    "stockCode": "FROG",
+    "stockName": "JFrog Ltd",
+    "quantity": 687472
+   }
+  ],
+  "totalNetBuy12m": -5536765.82
+ },
+ {
+  "id": "JFrogLtd-ShlomiBenHaim",
+  "name": "Shlomi Ben Haim",
+  "type": "insider",
+  "title": "CHIEF EXECUTIVE OFFICER",
+  "company": "JFrog Ltd",
+  "holdings": [
+   {
+    "stockCode": "FROG",
+    "stockName": "JFrog Ltd",
+    "quantity": 4576937
+   }
+  ],
+  "totalNetBuy12m": -15773180.370000001
+ },
+ {
+  "id": "LiAutoInc.-WangXing",
+  "name": "Wang Xing",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Li Auto Inc.",
+  "holdings": [
+   {
+    "stockCode": "LI",
+    "stockName": "Li Auto Inc.",
+    "quantity": 107034976
+   }
+  ],
+  "totalNetBuy12m": -29429273
+ },
+ {
+  "id": "CarlyleGroupInc.-JenkinsMarkDavid",
+  "name": "Jenkins Mark David",
+  "type": "insider",
+  "title": "Co-President",
+  "company": "Carlyle Group Inc.",
+  "holdings": [
+   {
+    "stockCode": "CG",
+    "stockName": "Carlyle Group Inc.",
+    "quantity": 1398694
+   }
+  ],
+  "totalNetBuy12m": -1033500.0000000001
+ },
+ {
+  "id": "PTCTHERAPEUTICS,INC.-KleinMatthewB.",
+  "name": "Klein Matthew B.",
+  "type": "insider",
+  "title": "CHIEF EXECUTIVE OFFICER",
+  "company": "PTC THERAPEUTICS, INC.",
+  "holdings": [
+   {
+    "stockCode": "PTCT",
+    "stockName": "PTC THERAPEUTICS, INC.",
+    "quantity": 383868
+   }
+  ],
+  "totalNetBuy12m": -897417.94
+ },
+ {
+  "id": "SailPoint,Inc.-MillsMatt",
+  "name": "Mills Matt",
+  "type": "insider",
+  "title": "President",
+  "company": "SailPoint, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SAIL",
+    "stockName": "SailPoint, Inc.",
+    "quantity": 2339695
+   }
+  ],
+  "totalNetBuy12m": -7905600.2177
+ },
+ {
+  "id": "AresManagementCorp-SagatiAghiliNaseem",
+  "name": "Sagati Aghili Naseem",
+  "type": "insider",
+  "title": "General Counsel",
+  "company": "Ares Management Corp",
+  "holdings": [
+   {
+    "stockCode": "ARES",
+    "stockName": "Ares Management Corp",
+    "quantity": 300185
+   }
+  ],
+  "totalNetBuy12m": -5519273.359999999
+ },
+ {
+  "id": "CrowdStrikeHoldings,Inc.-KurtzGeorge",
+  "name": "Kurtz George",
+  "type": "insider",
+  "title": "PRESIDENT AND CEO",
+  "company": "CrowdStrike Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CRWD",
+    "stockName": "CrowdStrike Holdings, Inc.",
+    "quantity": 8139451
+   }
+  ],
+  "totalNetBuy12m": -243069387.52449992
+ },
+ {
+  "id": "ANIPHARMACEUTICALSINC-LeonardMatthewJ",
+  "name": "Leonard Matthew J",
+  "type": "insider",
+  "title": "Director",
+  "company": "ANI PHARMACEUTICALS INC",
+  "holdings": [
+   {
+    "stockCode": "ANIP",
+    "stockName": "ANI PHARMACEUTICALS INC",
+    "quantity": 11121
+   }
+  ],
+  "totalNetBuy12m": -286064
+ },
+ {
+  "id": "StokeTherapeutics,Inc.-HoittJason",
+  "name": "Hoitt Jason",
+  "type": "insider",
+  "title": "Chief Patient Officer",
+  "company": "Stoke Therapeutics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "STOK",
+    "stockName": "Stoke Therapeutics, Inc.",
+    "quantity": 11000
+   }
+  ],
+  "totalNetBuy12m": -7803
+ },
+ {
+  "id": "VivaniMedical,Inc.-WilliamsGregg",
+  "name": "Williams Gregg",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Vivani Medical, Inc.",
+  "holdings": [
+   {
+    "stockCode": "VANI",
+    "stockName": "Vivani Medical, Inc.",
+    "quantity": 36960836
+   }
+  ],
+  "totalNetBuy12m": 6230400.272
+ },
+ {
+  "id": "ArloTechnologies,Inc.-BusseBrian",
+  "name": "Busse Brian",
+  "type": "insider",
+  "title": "GENERAL COUNSEL",
+  "company": "Arlo Technologies, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ARLO",
+    "stockName": "Arlo Technologies, Inc.",
+    "quantity": 422712
+   }
+  ],
+  "totalNetBuy12m": -2170729.824
+ },
+ {
+  "id": "RiminiStreet,Inc.-MaddockKevin",
+  "name": "Maddock Kevin",
+  "type": "insider",
+  "title": "EVP,ChiefRecurringRev.Officer",
+  "company": "Rimini Street, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RMNI",
+    "stockName": "Rimini Street, Inc.",
+    "quantity": 193534
+   }
+  ],
+  "totalNetBuy12m": -222494.704
+ },
+ {
+  "id": "EcovystInc.-AlthoffDonaldL.",
+  "name": "Althoff Donald L.",
+  "type": "insider",
+  "title": "Director",
+  "company": "Ecovyst Inc.",
+  "holdings": [
+   {
+    "stockCode": "ECVT",
+    "stockName": "Ecovyst Inc.",
+    "quantity": 68456
+   }
+  ],
+  "totalNetBuy12m": 100164.95999999999
+ },
+ {
+  "id": "EcovystInc.-BrownBryanK.",
+  "name": "Brown Bryan K.",
+  "type": "insider",
+  "title": "Director",
+  "company": "Ecovyst Inc.",
+  "holdings": [
+   {
+    "stockCode": "ECVT",
+    "stockName": "Ecovyst Inc.",
+    "quantity": 110015
+   }
+  ],
+  "totalNetBuy12m": 9924
+ },
+ {
+  "id": "Rubrik,Inc.-WassenaarYvonne",
+  "name": "Wassenaar Yvonne",
+  "type": "insider",
+  "title": "Director",
+  "company": "Rubrik, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RBRK",
+    "stockName": "Rubrik, Inc.",
+    "quantity": 3917
+   }
+  ],
+  "totalNetBuy12m": -365173.73
+ },
+ {
+  "id": "PhioPharmaceuticalsCorp.-BittermanRobertJ",
+  "name": "Bitterman Robert J",
+  "type": "insider",
+  "title": "Chairman, Pres. & CEO",
+  "company": "Phio Pharmaceuticals Corp.",
+  "holdings": [
+   {
+    "stockCode": "PHIO",
+    "stockName": "Phio Pharmaceuticals Corp.",
+    "quantity": 431421
+   }
+  ],
+  "totalNetBuy12m": 37006.7
+ },
+ {
+  "id": "CLOUDASTRUCTURE,INC.-BentleySheldonRichard",
+  "name": "Bentley Sheldon Richard",
+  "type": "insider",
+  "title": "",
+  "company": "CLOUDASTRUCTURE, INC.",
+  "holdings": [
+   {
+    "stockCode": "CSAI",
+    "stockName": "CLOUDASTRUCTURE, INC.",
+    "quantity": 5167
+   }
+  ],
+  "totalNetBuy12m": -17955
+ },
+ {
+  "id": "Moderna,Inc.-HogeStephen",
+  "name": "Hoge Stephen",
+  "type": "insider",
+  "title": "President",
+  "company": "Moderna, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MRNA",
+    "stockName": "Moderna, Inc.",
+    "quantity": 1566152
+   }
+  ],
+  "totalNetBuy12m": -265766156.47999996
+ },
+ {
+  "id": "AtlassianCorp-FarquharScott",
+  "name": "Farquhar Scott",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Atlassian Corp",
+  "holdings": [
+   {
+    "stockCode": "TEAM",
+    "stockName": "Atlassian Corp",
+    "quantity": 275166
+   }
+  ],
+  "totalNetBuy12m": -1485286.7104000002
+ },
+ {
+  "id": "AtlassianCorp-Cannon-BrookesMichael",
+  "name": "Cannon-Brookes Michael",
+  "type": "insider",
+  "title": "CEO, Co-Founder",
+  "company": "Atlassian Corp",
+  "holdings": [
+   {
+    "stockCode": "TEAM",
+    "stockName": "Atlassian Corp",
+    "quantity": 277240
+   }
+  ],
+  "totalNetBuy12m": 30937956.6279
+ },
+ {
+  "id": "EditasMedicine,Inc.-O'NeillGilmoreNeil",
+  "name": "O'Neill Gilmore Neil",
+  "type": "insider",
+  "title": "CEO",
+  "company": "Editas Medicine, Inc.",
+  "holdings": [
+   {
+    "stockCode": "EDIT",
+    "stockName": "Editas Medicine, Inc.",
+    "quantity": 243189
+   }
+  ],
+  "totalNetBuy12m": -77905.1468
+ },
+ {
+  "id": "EditasMedicine,Inc.-BurklyLinda",
+  "name": "Burkly Linda",
+  "type": "insider",
+  "title": "EVP, CHIEF SCIENTIFIC OFFICER",
+  "company": "Editas Medicine, Inc.",
+  "holdings": [
+   {
+    "stockCode": "EDIT",
+    "stockName": "Editas Medicine, Inc.",
+    "quantity": 62369
+   }
+  ],
+  "totalNetBuy12m": -35615.489
+ },
+ {
+  "id": "VERACYTE,INC.-FebboPhillipG.",
+  "name": "Febbo Phillip G.",
+  "type": "insider",
+  "title": "Chief Scientific & Med Officer",
+  "company": "VERACYTE, INC.",
+  "holdings": [
+   {
+    "stockCode": "VCYT",
+    "stockName": "VERACYTE, INC.",
+    "quantity": 146158
+   }
+  ],
+  "totalNetBuy12m": -850171.1301
+ },
+ {
+  "id": "ENERGIZERHOLDINGS,INC.-VauthRobin",
+  "name": "Vauth Robin",
+  "type": "insider",
+  "title": "EVP, International",
+  "company": "ENERGIZER HOLDINGS, INC.",
+  "holdings": [
+   {
+    "stockCode": "ENR",
+    "stockName": "ENERGIZER HOLDINGS, INC.",
+    "quantity": 45053
+   }
+  ],
+  "totalNetBuy12m": -322730
+ },
+ {
+  "id": "EyePoint,Inc.-DukerJayS.",
+  "name": "Duker Jay S.",
+  "type": "insider",
+  "title": "President and CEO",
+  "company": "EyePoint, Inc.",
+  "holdings": [
+   {
+    "stockCode": "EYPT",
+    "stockName": "EyePoint, Inc.",
+    "quantity": 146156
+   }
+  ],
+  "totalNetBuy12m": -25562.1683
+ },
+ {
+  "id": "SPSCOMMERCEINC-RosiniEduardo",
+  "name": "Rosini Eduardo",
+  "type": "insider",
+  "title": "EVP, Chief Commercial Officer",
+  "company": "SPS COMMERCE INC",
+  "holdings": [
+   {
+    "stockCode": "SPSC",
+    "stockName": "SPS COMMERCE INC",
+    "quantity": 94850
+   }
+  ],
+  "totalNetBuy12m": -2366876.0284
+ },
+ {
+  "id": "StubHubHoldings,Inc.-IslamNayaab",
+  "name": "Islam Nayaab",
+  "type": "insider",
+  "title": "See Remarks",
+  "company": "StubHub Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "STUB",
+    "stockName": "StubHub Holdings, Inc.",
+    "quantity": 8232228
+   }
+  ],
+  "totalNetBuy12m": -5261206.5956999995
+ },
+ {
+  "id": "ArcutisBiotherapeutics,Inc.-BurnettPatrick",
+  "name": "Burnett Patrick",
+  "type": "insider",
+  "title": "EVP, Chief Medical Officer",
+  "company": "Arcutis Biotherapeutics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ARQT",
+    "stockName": "Arcutis Biotherapeutics, Inc.",
+    "quantity": 119289
+   }
+  ],
+  "totalNetBuy12m": -2534511.7380000004
+ },
+ {
+  "id": "AXONENTERPRISE,INC.-WilliamsJeri",
+  "name": "Williams Jeri",
+  "type": "insider",
+  "title": "Director",
+  "company": "AXON ENTERPRISE, INC.",
+  "holdings": [
+   {
+    "stockCode": "AXON",
+    "stockName": "AXON ENTERPRISE, INC.",
+    "quantity": 929
+   }
+  ],
+  "totalNetBuy12m": -75672.4672
+ },
+ {
+  "id": "ChironRealEstateInc.-WhitlockMatthewFitzsimmons",
+  "name": "Whitlock Matthew Fitzsimmons",
+  "type": "insider",
+  "title": "Chief Investment Officer",
+  "company": "Chiron Real Estate Inc.",
+  "holdings": [
+   {
+    "stockCode": "XRN",
+    "stockName": "Chiron Real Estate Inc.",
+    "quantity": 1500
+   }
+  ],
+  "totalNetBuy12m": 70325
+ },
+ {
+  "id": "ChironRealEstateInc.-FitzgeraldCharles",
+  "name": "Fitzgerald Charles",
+  "type": "insider",
+  "title": "Director",
+  "company": "Chiron Real Estate Inc.",
+  "holdings": [
+   {
+    "stockCode": "XRN",
+    "stockName": "Chiron Real Estate Inc.",
+    "quantity": 124893
+   }
+  ],
+  "totalNetBuy12m": 2797304.148
+ },
+ {
+  "id": "ZILLOWGROUP,INC.-CormierThielkeClaire",
+  "name": "Cormier Thielke Claire",
+  "type": "insider",
+  "title": "Director",
+  "company": "ZILLOW GROUP, INC.",
+  "holdings": [
+   {
+    "stockCode": "ZG",
+    "stockName": "ZILLOW GROUP, INC.",
+    "quantity": 3562
+   }
+  ],
+  "totalNetBuy12m": -116219.17
+ },
+ {
+  "id": "ZILLOWGROUP,INC.-BLACHFORDERIKC",
+  "name": "BLACHFORD ERIK C",
+  "type": "insider",
+  "title": "Director",
+  "company": "ZILLOW GROUP, INC.",
+  "holdings": [
+   {
+    "stockCode": "ZG",
+    "stockName": "ZILLOW GROUP, INC.",
+    "quantity": 34160
+   }
+  ],
+  "totalNetBuy12m": -51308.33
+ },
+ {
+  "id": "ChironRealEstateInc.-DeckerMarkOkeyJr",
+  "name": "Decker Mark Okey Jr",
+  "type": "insider",
+  "title": "CEO and President",
+  "company": "Chiron Real Estate Inc.",
+  "holdings": [
+   {
+    "stockCode": "XRN",
+    "stockName": "Chiron Real Estate Inc.",
+    "quantity": 67774
+   }
+  ],
+  "totalNetBuy12m": 650341.4
+ },
+ {
+  "id": "ReformationInc.-RefoSCSp외3인",
+  "name": "Refo SCSp 외 3인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Reformation Inc.",
+  "holdings": [
+   {
+    "stockCode": "REF",
+    "stockName": "Reformation Inc.",
+    "quantity": 29091749
+   }
+  ],
+  "totalNetBuy12m": -167526290.25
+ },
+ {
+  "id": "FIVESTARBANCORP-LucasDonna",
+  "name": "Lucas Donna",
+  "type": "insider",
+  "title": "Director",
+  "company": "FIVE STAR BANCORP",
+  "holdings": [
+   {
+    "stockCode": "FSBC",
+    "stockName": "FIVE STAR BANCORP",
+    "quantity": 13175
+   }
+  ],
+  "totalNetBuy12m": -44578.4534
+ },
+ {
+  "id": "QnityElectronics,Inc.-GossMichaelG.",
+  "name": "Goss Michael G.",
+  "type": "insider",
+  "title": "VP, Finance & Controllership",
+  "company": "Qnity Electronics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "Q",
+    "stockName": "Qnity Electronics, Inc.",
+    "quantity": 22214.8371
+   }
+  ],
+  "totalNetBuy12m": -269348.34
+ },
+ {
+  "id": "GLOBALFOUNDRIESInc.-AzarSamakL",
+  "name": "Azar Samak L",
+  "type": "insider",
+  "title": "Chief Legal Officer",
+  "company": "GLOBALFOUNDRIES Inc.",
+  "holdings": [
+   {
+    "stockCode": "GFS",
+    "stockName": "GLOBALFOUNDRIES Inc.",
+    "quantity": 12144
+   }
+  ],
+  "totalNetBuy12m": -306588.65
+ },
+ {
+  "id": "PagayaTechnologiesLtd.-VieiraCory",
+  "name": "Vieira Cory",
+  "type": "insider",
+  "title": "Chief Accounting Officer",
+  "company": "Pagaya Technologies Ltd.",
+  "holdings": [
+   {
+    "stockCode": "PGY",
+    "stockName": "Pagaya Technologies Ltd.",
+    "quantity": 26833
+   }
+  ],
+  "totalNetBuy12m": -153955.05
+ },
+ {
+  "id": "MIAMIINTERNATIONALHOLDINGS,INC.-ComlyBarbaraJ.",
+  "name": "Comly Barbara J.",
+  "type": "insider",
+  "title": "EVP, GC & Corporate Secretary",
+  "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+  "holdings": [
+   {
+    "stockCode": "MIAX",
+    "stockName": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+    "quantity": 927429
+   }
+  ],
+  "totalNetBuy12m": -8856798.7
+ },
+ {
+  "id": "TalenEnergyCorp-PlagensAnthonyJ",
+  "name": "Plagens Anthony J",
+  "type": "insider",
+  "title": "SVP & Chief Accounting Officer",
+  "company": "Talen Energy Corp",
+  "holdings": [
+   {
+    "stockCode": "TLN",
+    "stockName": "Talen Energy Corp",
+    "quantity": 5000
+   }
+  ],
+  "totalNetBuy12m": -1307354.65
+ },
+ {
+  "id": "MIAMIINTERNATIONALHOLDINGS,INC.-SchaferDouglasM.JR",
+  "name": "Schafer Douglas M. JR",
+  "type": "insider",
+  "title": "EVP and CIO",
+  "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+  "holdings": [
+   {
+    "stockCode": "MIAX",
+    "stockName": "MIAMI INTERNATIONAL HOLDINGS, INC.",
+    "quantity": 435414
+   }
+  ],
+  "totalNetBuy12m": -9235280
+ },
+ {
+  "id": "PARKOHIOHOLDINGSCORP-WERTJAMESW",
+  "name": "WERT JAMES W",
+  "type": "insider",
+  "title": "Director",
+  "company": "PARK OHIO HOLDINGS CORP",
+  "holdings": [
+   {
+    "stockCode": "PKOH",
+    "stockName": "PARK OHIO HOLDINGS CORP",
+    "quantity": 95456
+   }
+  ],
+  "totalNetBuy12m": -906245.8999999999
+ },
+ {
+  "id": "PARKOHIOHOLDINGSCORP-ROMNEYRONNA",
+  "name": "ROMNEY RONNA",
+  "type": "insider",
+  "title": "Director",
+  "company": "PARK OHIO HOLDINGS CORP",
+  "holdings": [
+   {
+    "stockCode": "PKOH",
+    "stockName": "PARK OHIO HOLDINGS CORP",
+    "quantity": 27916
+   }
+  ],
+  "totalNetBuy12m": -93670.5
+ },
+ {
+  "id": "Bakkt,Inc.-BaesNicholas",
+  "name": "Baes Nicholas",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Bakkt, Inc.",
+  "holdings": [
+   {
+    "stockCode": "BKKT",
+    "stockName": "Bakkt, Inc.",
+    "quantity": 104103
+   }
+  ],
+  "totalNetBuy12m": -33738.97
+ },
+ {
+  "id": "LINDEPLC-PfannOliver",
+  "name": "Pfann Oliver",
+  "type": "insider",
+  "title": "Senior Vice President, EMEA",
+  "company": "LINDE PLC",
+  "holdings": [
+   {
+    "stockCode": "LIN",
+    "stockName": "LINDE PLC",
+    "quantity": 3682.675
+   }
+  ],
+  "totalNetBuy12m": -522960.00000000006
+ },
+ {
+  "id": "CommunityWestBancshares-BARTLEINROBERT",
+  "name": "BARTLEIN ROBERT",
+  "type": "insider",
+  "title": "Director",
+  "company": "Community West Bancshares",
+  "holdings": [
+   {
+    "stockCode": "CWBC",
+    "stockName": "Community West Bancshares",
+    "quantity": 443696
+   }
+  ],
+  "totalNetBuy12m": 237972
+ },
+ {
+  "id": "PATTERSONUTIENERGYINC-CEPAKTIFFANYTHOM",
+  "name": "CEPAK TIFFANY THOM",
+  "type": "insider",
+  "title": "Director",
+  "company": "PATTERSON UTI ENERGY INC",
+  "holdings": [
+   {
+    "stockCode": "PTEN",
+    "stockName": "PATTERSON UTI ENERGY INC",
+    "quantity": 132084
+   }
+  ],
+  "totalNetBuy12m": -326263.48
+ },
+ {
+  "id": "RISKIFIEDLTD.-ShacharErez",
+  "name": "Shachar Erez",
+  "type": "insider",
+  "title": "Director",
+  "company": "RISKIFIED LTD.",
+  "holdings": [
+   {
+    "stockCode": "RSKD",
+    "stockName": "RISKIFIED LTD.",
+    "quantity": 1168795
+   }
+  ],
+  "totalNetBuy12m": -14691747.731099997
+ },
+ {
+  "id": "NEWMONTCorp/DE/-TaboltBrian",
+  "name": "Tabolt Brian",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "NEWMONT Corp /DE/",
+  "holdings": [
+   {
+    "stockCode": "NEM",
+    "stockName": "NEWMONT Corp /DE/",
+    "quantity": 29324
+   }
+  ],
+  "totalNetBuy12m": -1855376.55
+ },
+ {
+  "id": "Sinclair,Inc.-WeisbordRobert",
+  "name": "Weisbord Robert",
+  "type": "insider",
+  "title": "COO & President of Local Media",
+  "company": "Sinclair, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SBGI",
+    "stockName": "Sinclair, Inc.",
+    "quantity": 369112
+   }
+  ],
+  "totalNetBuy12m": -809917
+ },
+ {
+  "id": "AristaNetworks,Inc.-UllalJayshree",
+  "name": "Ullal Jayshree",
+  "type": "insider",
+  "title": "CEO and Chairperson",
+  "company": "Arista Networks, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ANET",
+    "stockName": "Arista Networks, Inc.",
+    "quantity": 5101180
+   }
+  ],
+  "totalNetBuy12m": -571691355.1027
+ },
+ {
+  "id": "DiscMedicine,Inc.-BittermanKevin",
+  "name": "Bitterman Kevin",
+  "type": "insider",
+  "title": "Director",
+  "company": "Disc Medicine, Inc.",
+  "holdings": [
+   {
+    "stockCode": "IRON",
+    "stockName": "Disc Medicine, Inc.",
+    "quantity": 349140
+   }
+  ],
+  "totalNetBuy12m": -14928665.540000003
+ },
+ {
+  "id": "PaylocityHoldingCorp-CappotelliAndrew",
+  "name": "Cappotelli Andrew",
+  "type": "insider",
+  "title": "SVP Operations and CCO",
+  "company": "Paylocity Holding Corp",
+  "holdings": [
+   {
+    "stockCode": "PCTY",
+    "stockName": "Paylocity Holding Corp",
+    "quantity": 46734
+   }
+  ],
+  "totalNetBuy12m": -745988.47
+ },
+ {
+  "id": "PaylocityHoldingCorp-SarowitzStevenI",
+  "name": "Sarowitz Steven I",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Paylocity Holding Corp",
+  "holdings": [
+   {
+    "stockCode": "PCTY",
+    "stockName": "Paylocity Holding Corp",
+    "quantity": 4540364
+   }
+  ],
+  "totalNetBuy12m": -41556886.65
+ },
+ {
+  "id": "RushStreetInteractive,Inc.-SauersKyle",
+  "name": "Sauers Kyle",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Rush Street Interactive, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RSI",
+    "stockName": "Rush Street Interactive, Inc.",
+    "quantity": 629526
+   }
+  ],
+  "totalNetBuy12m": -2242960
+ },
+ {
+  "id": "Life360,Inc.-HaroAlex",
+  "name": "Haro Alex",
+  "type": "insider",
+  "title": "Director",
+  "company": "Life360, Inc.",
+  "holdings": [
+   {
+    "stockCode": "LIF",
+    "stockName": "Life360, Inc.",
+    "quantity": 1060303
+   }
+  ],
+  "totalNetBuy12m": -10221811.4
+ },
+ {
+  "id": "OscarHealth,Inc.-BlackleyRichardScott",
+  "name": "Blackley Richard Scott",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Oscar Health, Inc.",
+  "holdings": [
+   {
+    "stockCode": "OSCR",
+    "stockName": "Oscar Health, Inc.",
+    "quantity": 1074977
+   }
+  ],
+  "totalNetBuy12m": -2269081.01
+ },
+ {
+  "id": "Intapp,Inc.-JampolThad",
+  "name": "Jampol Thad",
+  "type": "insider",
+  "title": "Chief Product Officer",
+  "company": "Intapp, Inc.",
+  "holdings": [
+   {
+    "stockCode": "INTA",
+    "stockName": "Intapp, Inc.",
+    "quantity": 914107
+   }
+  ],
+  "totalNetBuy12m": -1871655.3696
+ },
+ {
+  "id": "Datadog,Inc.-Le-QuocAlexis",
+  "name": "Le-Quoc Alexis",
+  "type": "insider",
+  "title": "Chief Technology Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 553029
+   }
+  ],
+  "totalNetBuy12m": -98415535.3592
+ },
+ {
+  "id": "Datadog,Inc.-AcocellaKerry",
+  "name": "Acocella Kerry",
+  "type": "insider",
+  "title": "General Counsel and Secretary",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 120523
+   }
+  ],
+  "totalNetBuy12m": -4064056.63
+ },
+ {
+  "id": "Datadog,Inc.-BlitzerAdam",
+  "name": "Blitzer Adam",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 249959
+   }
+  ],
+  "totalNetBuy12m": -10377791.2166
+ },
+ {
+  "id": "Datadog,Inc.-LiYanbing",
+  "name": "Li Yanbing",
+  "type": "insider",
+  "title": "Chief Product Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 263146
+   }
+  ],
+  "totalNetBuy12m": -7168350.1734
+ },
+ {
+  "id": "Datadog,Inc.-GalloreeseDavid",
+  "name": "Galloreese David",
+  "type": "insider",
+  "title": "Chief People Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 121200
+   }
+  ],
+  "totalNetBuy12m": -2085587.6471000002
+ },
+ {
+  "id": "Datadog,Inc.-PomelOlivier",
+  "name": "Pomel Olivier",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 659801
+   }
+  ],
+  "totalNetBuy12m": -87895000.9931
+ },
+ {
+  "id": "Datadog,Inc.-OBSTLERDAVIDM",
+  "name": "OBSTLER DAVID M",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 418067
+   }
+  ],
+  "totalNetBuy12m": -24845173.9166
+ },
+ {
+  "id": "Datadog,Inc.-WaltersSeanMichael",
+  "name": "Walters Sean Michael",
+  "type": "insider",
+  "title": "Chief Revenue Officer",
+  "company": "Datadog, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DDOG",
+    "stockName": "Datadog, Inc.",
+    "quantity": 244845
+   }
+  ],
+  "totalNetBuy12m": -7867928.1893
+ },
+ {
+  "id": "TELEDYNETECHNOLOGIESINC-CibikMelanieSusan",
+  "name": "Cibik Melanie Susan",
+  "type": "insider",
+  "title": "EVP, GenCounsel, CCO & Sec.",
+  "company": "TELEDYNE TECHNOLOGIES INC",
+  "holdings": [
+   {
+    "stockCode": "TDY",
+    "stockName": "TELEDYNE TECHNOLOGIES INC",
+    "quantity": 28499.2483
+   }
+  ],
+  "totalNetBuy12m": -1539424.0700000003
+ },
+ {
+  "id": "ExpediaGroup,Inc.-DzielakRobertJ",
+  "name": "Dzielak Robert J",
+  "type": "insider",
+  "title": "Chief Legal Officer & Sec'y",
+  "company": "Expedia Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "EXPE",
+    "stockName": "Expedia Group, Inc.",
+    "quantity": 103829
+   }
+  ],
+  "totalNetBuy12m": -2837315
+ },
+ {
+  "id": "StarEquityHoldings,Inc.-EberweinJeffreyE.",
+  "name": "Eberwein Jeffrey E.",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Star Equity Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "STRR",
+    "stockName": "Star Equity Holdings, Inc.",
+    "quantity": 764937
+   }
+  ],
+  "totalNetBuy12m": -201715.97999999998
+ },
+ {
+  "id": "JEWETTCAMERONTRADINGCOLTD-AJBInvestmentFundII,LP외3인",
+  "name": "AJB Investment Fund II, LP 외 3인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "JEWETT CAMERON TRADING CO LTD",
+  "holdings": [
+   {
+    "stockCode": "JCTC",
+    "stockName": "JEWETT CAMERON TRADING CO LTD",
+    "quantity": 430532
+   }
+  ],
+  "totalNetBuy12m": 580101.4247000001
+ },
+ {
+  "id": "Alkermesplc.-GaffinDavidJoseph",
+  "name": "Gaffin David Joseph",
+  "type": "insider",
+  "title": "EVP, CLO, Alkermes, Inc.",
+  "company": "Alkermes plc.",
+  "holdings": [
+   {
+    "stockCode": "ALKS",
+    "stockName": "Alkermes plc.",
+    "quantity": 225456
+   }
+  ],
+  "totalNetBuy12m": -2589056.7350000003
+ },
+ {
+  "id": "Fastly,Inc.-BergmanArtur",
+  "name": "Bergman Artur",
+  "type": "insider",
+  "title": "Chief Technology Officer",
+  "company": "Fastly, Inc.",
+  "holdings": [
+   {
+    "stockCode": "FSLY",
+    "stockName": "Fastly, Inc.",
+    "quantity": 2005191
+   }
+  ],
+  "totalNetBuy12m": -21745656.39
+ },
+ {
+  "id": "DestinyTech100Inc.-SabaCapitalManagement,L.P.",
+  "name": "Saba Capital Management, L.P.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Destiny Tech100 Inc.",
+  "holdings": [
+   {
+    "stockCode": "DXYZ",
+    "stockName": "Destiny Tech100 Inc.",
+    "quantity": 5018210
+   }
+  ],
+  "totalNetBuy12m": 20004156.77
+ },
+ {
+  "id": "PIMCODynamicIncomeStrategyFund-SabaCapitalManagement,L.P.",
+  "name": "Saba Capital Management, L.P.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "PIMCO Dynamic Income Strategy Fund",
+  "holdings": [
+   {
+    "stockCode": "PDX",
+    "stockName": "PIMCO Dynamic Income Strategy Fund",
+    "quantity": 6402691
+   }
+  ],
+  "totalNetBuy12m": -18654226.97
+ },
+ {
+  "id": "GabelliHealthcare&WellnessRxTrust-SabaCapitalManagement,L.P.",
+  "name": "Saba Capital Management, L.P.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Gabelli Healthcare & WellnessRx Trust",
+  "holdings": [
+   {
+    "stockCode": "GRX",
+    "stockName": "Gabelli Healthcare & WellnessRx Trust",
+    "quantity": 2118401
+   }
+  ],
+  "totalNetBuy12m": 964598.3300000001
+ },
+ {
+  "id": "MEXICOFUNDINC-SabaCapitalManagement,L.P.",
+  "name": "Saba Capital Management, L.P.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "MEXICO FUND INC",
+  "holdings": [
+   {
+    "stockCode": "MXF",
+    "stockName": "MEXICO FUND INC",
+    "quantity": 2288151
+   }
+  ],
+  "totalNetBuy12m": 12794430.58
+ },
+ {
+  "id": "NEWGERMANYFUNDINC-SabaCapitalManagement,L.P.",
+  "name": "Saba Capital Management, L.P.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "NEW GERMANY FUND INC",
+  "holdings": [
+   {
+    "stockCode": "GF",
+    "stockName": "NEW GERMANY FUND INC",
+    "quantity": 3670046
+   }
+  ],
+  "totalNetBuy12m": 3127131.89
+ },
+ {
+  "id": "MARAHoldings,Inc.-ThielFrederickG",
+  "name": "Thiel Frederick G",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "MARA Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MARA",
+    "stockName": "MARA Holdings, Inc.",
+    "quantity": 4335697
+   }
+  ],
+  "totalNetBuy12m": -1228648.35
+ },
+ {
+  "id": "FigureTechnologySolutions,Inc.-KgilMinchung",
+  "name": "Kgil Minchung",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Figure Technology Solutions, Inc.",
+  "holdings": [
+   {
+    "stockCode": "FIGR",
+    "stockName": "Figure Technology Solutions, Inc.",
+    "quantity": 498119
+   }
+  ],
+  "totalNetBuy12m": -542048.471025
+ },
+ {
+  "id": "VenuHoldingCorp-ROTHJAYW",
+  "name": "ROTH JAY W",
+  "type": "insider",
+  "title": "CEO & Chairman",
+  "company": "Venu Holding Corp",
+  "holdings": [
+   {
+    "stockCode": "VENU",
+    "stockName": "Venu Holding Corp",
+    "quantity": 9267864
+   }
+  ],
+  "totalNetBuy12m": 418376.62799999997
+ },
+ {
+  "id": "ClickHoldingsLtd.-ChanChunSing",
+  "name": "Chan Chun Sing",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Click Holdings Ltd.",
+  "holdings": [
+   {
+    "stockCode": "CLIK",
+    "stockName": "Click Holdings Ltd.",
+    "quantity": 4611000
+   }
+  ],
+  "totalNetBuy12m": 83638.5566
+ },
+ {
+  "id": "NeweggCommerce,Inc.-HeZhitao",
+  "name": "He Zhitao",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Newegg Commerce, Inc.",
+  "holdings": [
+   {
+    "stockCode": "NEGG",
+    "stockName": "Newegg Commerce, Inc.",
+    "quantity": 11101930
+   }
+  ],
+  "totalNetBuy12m": -1288363.63
+ },
+ {
+  "id": "UxinLtd-DaiKun",
+  "name": "Dai Kun",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Uxin Ltd",
+  "holdings": [
+   {
+    "stockCode": "UXIN",
+    "stockName": "Uxin Ltd",
+    "quantity": 8440
+   }
+  ],
+  "totalNetBuy12m": 261043.30310000005
+ },
+ {
+  "id": "AsteraLabs,Inc.-DyckerhoffStefanA",
+  "name": "Dyckerhoff Stefan A",
+  "type": "insider",
+  "title": "Director",
+  "company": "Astera Labs, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ALAB",
+    "stockName": "Astera Labs, Inc.",
+    "quantity": 56437
+   }
+  ],
+  "totalNetBuy12m": -17241672.36
+ },
+ {
+  "id": "EmbassyBancorp,Inc.-LobachDavidMJr",
+  "name": "Lobach David M Jr",
+  "type": "insider",
+  "title": "Chairman, President and CEO",
+  "company": "Embassy Bancorp, Inc.",
+  "holdings": [
+   {
+    "stockCode": "EMYB",
+    "stockName": "Embassy Bancorp, Inc.",
+    "quantity": 374531.2475
+   }
+  ],
+  "totalNetBuy12m": 59213.04
+ },
+ {
+  "id": "EtonPharmaceuticals,Inc.-RadosavljevicDanka",
+  "name": "Radosavljevic Danka",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Eton Pharmaceuticals, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ETON",
+    "stockName": "Eton Pharmaceuticals, Inc.",
+    "quantity": 41215
+   }
+  ],
+  "totalNetBuy12m": -6656267.536499999
+ },
+ {
+  "id": "PEOPLESFINANCIALSERVICESCORP.-LOCHENRICHARDSJR",
+  "name": "LOCHEN RICHARD S JR",
+  "type": "insider",
+  "title": "Director",
+  "company": "PEOPLES FINANCIAL SERVICES CORP.",
+  "holdings": [
+   {
+    "stockCode": "PFIS",
+    "stockName": "PEOPLES FINANCIAL SERVICES CORP.",
+    "quantity": 19132.421
+   }
+  ],
+  "totalNetBuy12m": 7465.1048
+ },
+ {
+  "id": "VISAINC.-FabaraPaulD",
+  "name": "Fabara Paul D",
+  "type": "insider",
+  "title": "CHIEF RISK & CLIENT SVCS OFC",
+  "company": "VISA INC.",
+  "holdings": [
+   {
+    "stockCode": "V",
+    "stockName": "VISA INC.",
+    "quantity": 33913
+   }
+  ],
+  "totalNetBuy12m": -5303456.07
+ },
+ {
+  "id": "VISAINC.-TanejaRajat",
+  "name": "Taneja Rajat",
+  "type": "insider",
+  "title": "PRESIDENT, TECHNOLOGY",
+  "company": "VISA INC.",
+  "holdings": [
+   {
+    "stockCode": "V",
+    "stockName": "VISA INC.",
+    "quantity": 232112
+   }
+  ],
+  "totalNetBuy12m": -46483675.3176
+ },
+ {
+  "id": "Cloudflare,Inc.-LedbetterCarl",
+  "name": "Ledbetter Carl",
+  "type": "insider",
+  "title": "Director",
+  "company": "Cloudflare, Inc.",
+  "holdings": [
+   {
+    "stockCode": "NET",
+    "stockName": "Cloudflare, Inc.",
+    "quantity": 887773
+   }
+  ],
+  "totalNetBuy12m": -9561021.2755
+ },
+ {
+  "id": "RemitlyGlobal,Inc.-SmythMargaretMary",
+  "name": "Smyth Margaret Mary",
+  "type": "insider",
+  "title": "Director",
+  "company": "Remitly Global, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RELY",
+    "stockName": "Remitly Global, Inc.",
+    "quantity": 92938
+   }
+  ],
+  "totalNetBuy12m": 99955.2
+ },
+ {
+  "id": "SailPoint,Inc.-CAROLANBRIAN",
+  "name": "CAROLAN BRIAN",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "SailPoint, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SAIL",
+    "stockName": "SailPoint, Inc.",
+    "quantity": 1682474
+   }
+  ],
+  "totalNetBuy12m": -3117467.1143000005
+ },
+ {
+  "id": "MOLINAHEALTHCARE,INC.-HEBERTMAURICE",
+  "name": "HEBERT MAURICE",
+  "type": "insider",
+  "title": "Chief Accounting Officer",
+  "company": "MOLINA HEALTHCARE, INC.",
+  "holdings": [
+   {
+    "stockCode": "MOH",
+    "stockName": "MOLINA HEALTHCARE, INC.",
+    "quantity": 12215
+   }
+  ],
+  "totalNetBuy12m": -125100
+ },
+ {
+  "id": "AMETEKINC/-ZAPICODAVIDA",
+  "name": "ZAPICO DAVID A",
+  "type": "insider",
+  "title": "CHIEF EXECUTIVE OFFICER",
+  "company": "AMETEK INC/",
+  "holdings": [
+   {
+    "stockCode": "AME",
+    "stockName": "AMETEK INC/",
+    "quantity": 354675
+   }
+  ],
+  "totalNetBuy12m": -14832771.02
+ },
+ {
+  "id": "FOSTERLBCO-KASELJOHNF",
+  "name": "KASEL JOHN F",
+  "type": "insider",
+  "title": "President & Chief Exec Officer",
+  "company": "FOSTER L B CO",
+  "holdings": [
+   {
+    "stockCode": "FSTR",
+    "stockName": "FOSTER L B CO",
+    "quantity": 234811
+   }
+  ],
+  "totalNetBuy12m": -582144.35
+ },
+ {
+  "id": "LibertyMediaCorp-GilchristMalcolmIanGrant",
+  "name": "Gilchrist Malcolm Ian Grant",
+  "type": "insider",
+  "title": "Director",
+  "company": "Liberty Media Corp",
+  "holdings": [
+   {
+    "stockCode": "FWONK",
+    "stockName": "Liberty Media Corp",
+    "quantity": 1867
+   }
+  ],
+  "totalNetBuy12m": -45008.01
+ },
+ {
+  "id": "NorthEastCommunityBancorp,Inc./MD/-CollazoJoseM",
+  "name": "Collazo Jose M",
+  "type": "insider",
+  "title": "President and COO",
+  "company": "NorthEast Community Bancorp, Inc./MD/",
+  "holdings": [
+   {
+    "stockCode": "NECB",
+    "stockName": "NorthEast Community Bancorp, Inc./MD/",
+    "quantity": 15770
+   }
+  ],
+  "totalNetBuy12m": -150089.6
+ },
+ {
+  "id": "ABERCROMBIE&FITCHCO/DE/-McCluskeyHelen",
+  "name": "McCluskey Helen",
+  "type": "insider",
+  "title": "Director",
+  "company": "ABERCROMBIE & FITCH CO /DE/",
+  "holdings": [
+   {
+    "stockCode": "ANF",
+    "stockName": "ABERCROMBIE & FITCH CO /DE/",
+    "quantity": 30103
+   }
+  ],
+  "totalNetBuy12m": -1232418.56
+ },
+ {
+  "id": "FAIRISAACCORP-ScadinaMarkR",
+  "name": "Scadina Mark R",
+  "type": "insider",
+  "title": "EVP, Gen. Counsel & Sec.",
+  "company": "FAIR ISAAC CORP",
+  "holdings": [
+   {
+    "stockCode": "FICO",
+    "stockName": "FAIR ISAAC CORP",
+    "quantity": 22350
+   }
+  ],
+  "totalNetBuy12m": -5950391.05
+ },
+ {
+  "id": "DeFiCapitalMarkets,Inc.-AULTMILTONCIII",
+  "name": "AULT MILTON C III",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "DeFi Capital Markets, Inc.",
+  "holdings": [
+   {
+    "stockCode": "DCM",
+    "stockName": "DeFi Capital Markets, Inc.",
+    "quantity": 24667
+   }
+  ],
+  "totalNetBuy12m": 102812.579
+ },
+ {
+  "id": "CIRCLE8GROUPINC-MurphyKevinJames",
+  "name": "Murphy Kevin James",
+  "type": "insider",
+  "title": "CFO",
+  "company": "CIRCLE8 GROUP INC",
+  "holdings": [
+   {
+    "stockCode": "CIRC",
+    "stockName": "CIRCLE8 GROUP INC",
+    "quantity": 30000
+   }
+  ],
+  "totalNetBuy12m": 13407
+ },
+ {
+  "id": "NEONCTECHNOLOGIESHOLDINGS,INC.-HeshmatpourAmirF",
+  "name": "Heshmatpour Amir F",
+  "type": "insider",
+  "title": "CEO, President",
+  "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+  "holdings": [
+   {
+    "stockCode": "NTHI",
+    "stockName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "quantity": 3084000
+   }
+  ],
+  "totalNetBuy12m": 1320494.468
+ },
+ {
+  "id": "VirtuixHoldingsInc.-GoetgelukJanRoger",
+  "name": "Goetgeluk Jan Roger",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Virtuix Holdings Inc.",
+  "holdings": [
+   {
+    "stockCode": "VTIX",
+    "stockName": "Virtuix Holdings Inc.",
+    "quantity": 4032915
+   }
+  ],
+  "totalNetBuy12m": 64743.5
+ },
+ {
+  "id": "ElmetGroupCo.-KnollScottW.",
+  "name": "Knoll Scott W.",
+  "type": "insider",
+  "title": "Executive Vice President",
+  "company": "Elmet Group Co.",
+  "holdings": [
+   {
+    "stockCode": "ELMT",
+    "stockName": "Elmet Group Co.",
+    "quantity": 1573392
+   }
+  ],
+  "totalNetBuy12m": -6174334.300000001
+ },
+ {
+  "id": "LoopIndustries,Inc.-SolomitaDaniel",
+  "name": "Solomita Daniel",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Loop Industries, Inc.",
+  "holdings": [
+   {
+    "stockCode": "LOOP",
+    "stockName": "Loop Industries, Inc.",
+    "quantity": 1305668
+   }
+  ],
+  "totalNetBuy12m": -54933.0542
+ },
+ {
+  "id": "MobilicomLtd-ElkayamOren",
+  "name": "Elkayam Oren",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Mobilicom Ltd",
+  "holdings": [
+   {
+    "stockCode": "MOB",
+    "stockName": "Mobilicom Ltd",
+    "quantity": 120368
+   }
+  ],
+  "totalNetBuy12m": 6899.999999999999
+ },
+ {
+  "id": "MOLINAHEALTHCARE,INC.-ROMNEYRONNA",
+  "name": "ROMNEY RONNA",
+  "type": "insider",
+  "title": "Director",
+  "company": "MOLINA HEALTHCARE, INC.",
+  "holdings": [
+   {
+    "stockCode": "MOH",
+    "stockName": "MOLINA HEALTHCARE, INC.",
+    "quantity": 17939
+   }
+  ],
+  "totalNetBuy12m": -47951.28
+ },
+ {
+  "id": "MotorolaSolutions,Inc.-BROWNGREGORYQ",
+  "name": "BROWN GREGORY Q",
+  "type": "insider",
+  "title": "Chairman and CEO",
+  "company": "Motorola Solutions, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MSI",
+    "stockName": "Motorola Solutions, Inc.",
+    "quantity": 80868.37
+   }
+  ],
+  "totalNetBuy12m": -208682387.7522
+ },
+ {
+  "id": "DimeCommercialBancshares,Inc./NY/-NIELSENRAYMONDA",
+  "name": "NIELSEN RAYMOND A",
+  "type": "insider",
+  "title": "Director",
+  "company": "Dime Commercial Bancshares, Inc. /NY/",
+  "holdings": [
+   {
+    "stockCode": "DCOM",
+    "stockName": "Dime Commercial Bancshares, Inc. /NY/",
+    "quantity": 32400
+   }
+  ],
+  "totalNetBuy12m": -207572.78999999998
+ },
+ {
+  "id": "RedViolet,Inc.-DELLJEFFREYALAN",
+  "name": "DELL JEFFREY ALAN",
+  "type": "insider",
+  "title": "Chief Information Officer",
+  "company": "Red Violet, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RDVT",
+    "stockName": "Red Violet, Inc.",
+    "quantity": 152679
+   }
+  ],
+  "totalNetBuy12m": -1070302.1199999999
+ },
+ {
+  "id": "RedViolet,Inc.-MacLachlanDaniel",
+  "name": "MacLachlan Daniel",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Red Violet, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RDVT",
+    "stockName": "Red Violet, Inc.",
+    "quantity": 320127
+   }
+  ],
+  "totalNetBuy12m": -1837500
+ },
+ {
+  "id": "BJsRESTAURANTSINC-PinsakChristopherP",
+  "name": "Pinsak Christopher P",
+  "type": "insider",
+  "title": "EVP & Chief Operating Officer",
+  "company": "BJs RESTAURANTS INC",
+  "holdings": [
+   {
+    "stockCode": "BJRI",
+    "stockName": "BJs RESTAURANTS INC",
+    "quantity": 18381
+   }
+  ],
+  "totalNetBuy12m": -108030
+ },
+ {
+  "id": "RedViolet,Inc.-DubnerDerek",
+  "name": "Dubner Derek",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Red Violet, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RDVT",
+    "stockName": "Red Violet, Inc.",
+    "quantity": 520464
+   }
+  ],
+  "totalNetBuy12m": -1837500
+ },
+ {
+  "id": "RedViolet,Inc.-ReillyJamesPatrick",
+  "name": "Reilly James Patrick",
+  "type": "insider",
+  "title": "President",
+  "company": "Red Violet, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RDVT",
+    "stockName": "Red Violet, Inc.",
+    "quantity": 195542
+   }
+  ],
+  "totalNetBuy12m": -1837500
+ },
+ {
+  "id": "SoteraHealthCo-ChenRuoxi",
+  "name": "Chen Ruoxi",
+  "type": "insider",
+  "title": "Director",
+  "company": "Sotera Health Co",
+  "holdings": [
+   {
+    "stockCode": "SHC",
+    "stockName": "Sotera Health Co",
+    "quantity": 14970
+   }
+  ],
+  "totalNetBuy12m": -1350658.3199999998
+ },
+ {
+  "id": "LifeStanceHealthGroup,Inc.-BourdonDavid",
+  "name": "Bourdon David",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "LifeStance Health Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "LFST",
+    "stockName": "LifeStance Health Group, Inc.",
+    "quantity": 922179
+   }
+  ],
+  "totalNetBuy12m": -2981949.5300000003
+ },
+ {
+  "id": "CLEANSPARK,INC.-MonnigTaylor",
+  "name": "Monnig Taylor",
+  "type": "insider",
+  "title": "CTO, COO",
+  "company": "CLEANSPARK, INC.",
+  "holdings": [
+   {
+    "stockCode": "CLSK",
+    "stockName": "CLEANSPARK, INC.",
+    "quantity": 168905
+   }
+  ],
+  "totalNetBuy12m": -436736.3940999999
+ },
+ {
+  "id": "CLEANSPARK,INC.-GarrisonScottEugene",
+  "name": "Garrison Scott Eugene",
+  "type": "insider",
+  "title": "EVP, Chief Development Officer",
+  "company": "CLEANSPARK, INC.",
+  "holdings": [
+   {
+    "stockCode": "CLSK",
+    "stockName": "CLEANSPARK, INC.",
+    "quantity": 385946
+   }
+  ],
+  "totalNetBuy12m": -6031.5199999999995
+ },
+ {
+  "id": "CLEANSPARK,INC.-VecchiarelliGaryAnthony",
+  "name": "Vecchiarelli Gary Anthony",
+  "type": "insider",
+  "title": "President, CFO",
+  "company": "CLEANSPARK, INC.",
+  "holdings": [
+   {
+    "stockCode": "CLSK",
+    "stockName": "CLEANSPARK, INC.",
+    "quantity": 305786
+   }
+  ],
+  "totalNetBuy12m": -3197.9199999999996
+ },
+ {
+  "id": "TENETHEALTHCARECORP-WestNadja",
+  "name": "West Nadja",
+  "type": "insider",
+  "title": "Director",
+  "company": "TENET HEALTHCARE CORP",
+  "holdings": [
+   {
+    "stockCode": "THC",
+    "stockName": "TENET HEALTHCARE CORP",
+    "quantity": 23653
+   }
+  ],
+  "totalNetBuy12m": -383260.56000000006
+ },
+ {
+  "id": "Septerna,Inc.-FinerJeffrey",
+  "name": "Finer Jeffrey",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Septerna, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SEPN",
+    "stockName": "Septerna, Inc.",
+    "quantity": 852409
+   }
+  ],
+  "totalNetBuy12m": -2084732.8329999999
+ },
+ {
+  "id": "Septerna,Inc.-EzekowitzAlan",
+  "name": "Ezekowitz Alan",
+  "type": "insider",
+  "title": "Director",
+  "company": "Septerna, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SEPN",
+    "stockName": "Septerna, Inc.",
+    "quantity": 110481
+   }
+  ],
+  "totalNetBuy12m": -4846408.403
+ },
+ {
+  "id": "AN2Therapeutics,Inc.-ReadnourRobinShane",
+  "name": "Readnour Robin Shane",
+  "type": "insider",
+  "title": "Director",
+  "company": "AN2 Therapeutics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ANTX",
+    "stockName": "AN2 Therapeutics, Inc.",
+    "quantity": 565592
+   }
+  ],
+  "totalNetBuy12m": -1364697.2596
+ },
+ {
+  "id": "BETATechnologies,Inc.-ClarkKyle",
+  "name": "Clark Kyle",
+  "type": "insider",
+  "title": "SEE REMARKS",
+  "company": "BETA Technologies, Inc.",
+  "holdings": [
+   {
+    "stockCode": "BETA",
+    "stockName": "BETA Technologies, Inc.",
+    "quantity": 5474837
+   }
+  ],
+  "totalNetBuy12m": -18147076.3014
+ },
+ {
+  "id": "Alector,Inc.-RosenthalArnon",
+  "name": "Rosenthal Arnon",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Alector, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ALEC",
+    "stockName": "Alector, Inc.",
+    "quantity": 2294600
+   }
+  ],
+  "totalNetBuy12m": -315237.8162
+ },
+ {
+  "id": "Alector,Inc.-Wong-SaradGrace",
+  "name": "Wong-Sarad Grace",
+  "type": "insider",
+  "title": "Principal Accounting Officer",
+  "company": "Alector, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ALEC",
+    "stockName": "Alector, Inc.",
+    "quantity": 114805
+   }
+  ],
+  "totalNetBuy12m": -43056.3042
+ },
+ {
+  "id": "Alector,Inc.-BerkleyNeilLindsay",
+  "name": "Berkley Neil Lindsay",
+  "type": "insider",
+  "title": "CFO & Chief Business Officer",
+  "company": "Alector, Inc.",
+  "holdings": [
+   {
+    "stockCode": "ALEC",
+    "stockName": "Alector, Inc.",
+    "quantity": 350649
+   }
+  ],
+  "totalNetBuy12m": -135607.188
+ },
+ {
+  "id": "CoastalSouthBancshares,Inc.-StoneStephenR.",
+  "name": "Stone Stephen R.",
+  "type": "insider",
+  "title": "PRESIDENT AND CEO",
+  "company": "CoastalSouth Bancshares, Inc.",
+  "holdings": [
+   {
+    "stockCode": "COSO",
+    "stockName": "CoastalSouth Bancshares, Inc.",
+    "quantity": 126166
+   }
+  ],
+  "totalNetBuy12m": -167319
+ },
+ {
+  "id": "ViridianTherapeutics,Inc.\\DE-TousignantJennifer",
+  "name": "Tousignant Jennifer",
+  "type": "insider",
+  "title": "Chief Legal Officer",
+  "company": "Viridian Therapeutics, Inc.\\DE",
+  "holdings": [
+   {
+    "stockCode": "VRDN",
+    "stockName": "Viridian Therapeutics, Inc.\\DE",
+    "quantity": 0
+   }
+  ],
+  "totalNetBuy12m": -372193.04
+ },
+ {
+  "id": "TechTarget,Inc.-MorelliWilliamThomas",
+  "name": "Morelli William Thomas",
+  "type": "insider",
+  "title": "President",
+  "company": "TechTarget, Inc.",
+  "holdings": [
+   {
+    "stockCode": "TTGT",
+    "stockName": "TechTarget, Inc.",
+    "quantity": 11097
+   }
+  ],
+  "totalNetBuy12m": -26667.260000000002
+ },
+ {
+  "id": "NeptuneInsuranceHoldingsInc.-FTVVII,L.P.외3인",
+  "name": "FTV VII, L.P. 외 3인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Neptune Insurance Holdings Inc.",
+  "holdings": [
+   {
+    "stockCode": "NP",
+    "stockName": "Neptune Insurance Holdings Inc.",
+    "quantity": 14442941
+   }
+  ],
+  "totalNetBuy12m": -138987723.6
+ },
+ {
+  "id": "PayPalHoldings,Inc.-KereereSuzan",
+  "name": "Kereere Suzan",
+  "type": "insider",
+  "title": "Pres., Payment Serv. & Crypto",
+  "company": "PayPal Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PYPL",
+    "stockName": "PayPal Holdings, Inc.",
+    "quantity": 31783
+   }
+  ],
+  "totalNetBuy12m": -879106.9495
+ },
+ {
+  "id": "NeptuneInsuranceHoldingsInc.-BSIVHold101,LP외4인",
+  "name": "BSIV Hold 101, LP 외 4인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Neptune Insurance Holdings Inc.",
+  "holdings": [
+   {
+    "stockCode": "NP",
+    "stockName": "Neptune Insurance Holdings Inc.",
+    "quantity": 12620558
+   }
+  ],
+  "totalNetBuy12m": -168232271.35
+ },
+ {
+  "id": "PayPalHoldings,Inc.-NataliChris",
+  "name": "Natali Chris",
+  "type": "insider",
+  "title": "SVP, Chief Accounting Officer",
+  "company": "PayPal Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PYPL",
+    "stockName": "PayPal Holdings, Inc.",
+    "quantity": 2216
+   }
+  ],
+  "totalNetBuy12m": -132343.22
+ },
+ {
+  "id": "PayPalHoldings,Inc.-KellerFrank",
+  "name": "Keller Frank",
+  "type": "insider",
+  "title": "Pres., Checkout Sol. & PayPal",
+  "company": "PayPal Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PYPL",
+    "stockName": "PayPal Holdings, Inc.",
+    "quantity": 41567
+   }
+  ],
+  "totalNetBuy12m": -604533.2485
+ },
+ {
+  "id": "WORLDKINECTCORP-KASBARMICHAELJ",
+  "name": "KASBAR MICHAEL J",
+  "type": "insider",
+  "title": "Executive Chairman",
+  "company": "WORLD KINECT CORP",
+  "holdings": [
+   {
+    "stockCode": "WKC",
+    "stockName": "WORLD KINECT CORP",
+    "quantity": 976450
+   }
+  ],
+  "totalNetBuy12m": -1834461.2912
+ },
+ {
+  "id": "CONOCOPHILLIPS-KinneyShannonBrowning",
+  "name": "Kinney Shannon Browning",
+  "type": "insider",
+  "title": "SVP & General Counsel",
+  "company": "CONOCOPHILLIPS",
+  "holdings": [
+   {
+    "stockCode": "COP",
+    "stockName": "CONOCOPHILLIPS",
+    "quantity": 0
+   }
+  ],
+  "totalNetBuy12m": -25145.12
+ },
+ {
+  "id": "MastechDigital,Inc.-SHAWSTEVENA",
+  "name": "SHAW STEVEN A",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Mastech Digital, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MHH",
+    "stockName": "Mastech Digital, Inc.",
+    "quantity": 55000
+   }
+  ],
+  "totalNetBuy12m": 80729
+ },
+ {
+  "id": "DARLINGINGREDIENTSINC.-STUEWERANDALLC",
+  "name": "STUEWE RANDALL C",
+  "type": "insider",
+  "title": "Chairman and CEO",
+  "company": "DARLING INGREDIENTS INC.",
+  "holdings": [
+   {
+    "stockCode": "DAR",
+    "stockName": "DARLING INGREDIENTS INC.",
+    "quantity": 1143467
+   }
+  ],
+  "totalNetBuy12m": -1992850
+ },
+ {
+  "id": "HENRYSCHEININC-DANIELWILLIAMK",
+  "name": "DANIEL WILLIAM K",
+  "type": "insider",
+  "title": "Director",
+  "company": "HENRY SCHEIN INC",
+  "holdings": [
+   {
+    "stockCode": "HSIC",
+    "stockName": "HENRY SCHEIN INC",
+    "quantity": 30000
+   }
+  ],
+  "totalNetBuy12m": 833130
+ },
+ {
+  "id": "WinchesterBancorp,Inc./MD/-SnowJohnIngallsIII",
+  "name": "Snow John Ingalls III",
+  "type": "insider",
+  "title": "Director",
+  "company": "Winchester Bancorp, Inc./MD/",
+  "holdings": [
+   {
+    "stockCode": "WSBK",
+    "stockName": "Winchester Bancorp, Inc./MD/",
+    "quantity": 940
+   }
+  ],
+  "totalNetBuy12m": 39066.4
+ },
+ {
+  "id": "PENNANTPARKINVESTMENTCORP-PENNARTHURH",
+  "name": "PENN ARTHUR H",
+  "type": "insider",
+  "title": "Chairman",
+  "company": "PENNANTPARK INVESTMENT CORP",
+  "holdings": [
+   {
+    "stockCode": "PNNT",
+    "stockName": "PENNANTPARK INVESTMENT CORP",
+    "quantity": 1158423
+   }
+  ],
+  "totalNetBuy12m": 823428.5
+ },
+ {
+  "id": "FINANCIALINSTITUTIONSINC-HOLLIDAYSUSANR",
+  "name": "HOLLIDAY SUSAN R",
+  "type": "insider",
+  "title": "Director",
+  "company": "FINANCIAL INSTITUTIONS INC",
+  "holdings": [
+   {
+    "stockCode": "FISI",
+    "stockName": "FINANCIAL INSTITUTIONS INC",
+    "quantity": 42178
+   }
+  ],
+  "totalNetBuy12m": 76696.4
+ },
+ {
+  "id": "PennantParkFloatingRateCapitalLtd.-PENNARTHURH",
+  "name": "PENN ARTHUR H",
+  "type": "insider",
+  "title": "Chairman and CEO",
+  "company": "PennantPark Floating Rate Capital Ltd.",
+  "holdings": [
+   {
+    "stockCode": "PFLT",
+    "stockName": "PennantPark Floating Rate Capital Ltd.",
+    "quantity": 364009
+   }
+  ],
+  "totalNetBuy12m": 666224.6
+ },
+ {
+  "id": "BETATechnologies,Inc.-SlatteryJohnS.",
+  "name": "Slattery John S.",
+  "type": "insider",
+  "title": "Director",
+  "company": "BETA Technologies, Inc.",
+  "holdings": [
+   {
+    "stockCode": "BETA",
+    "stockName": "BETA Technologies, Inc.",
+    "quantity": 51658
+   }
+  ],
+  "totalNetBuy12m": -4107347.8000000003
+ },
+ {
+  "id": "SolidBiosciencesInc.-HowtonDavidT",
+  "name": "Howton David T",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Solid Biosciences Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLDB",
+    "stockName": "Solid Biosciences Inc.",
+    "quantity": 118129
+   }
+  ],
+  "totalNetBuy12m": -45320.6962
+ },
+ {
+  "id": "SolidBiosciencesInc.-HerzichPaul",
+  "name": "Herzich Paul",
+  "type": "insider",
+  "title": "Chief Technology Officer",
+  "company": "Solid Biosciences Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLDB",
+    "stockName": "Solid Biosciences Inc.",
+    "quantity": 82095
+   }
+  ],
+  "totalNetBuy12m": -22808.5472
+ },
+ {
+  "id": "SolidBiosciencesInc.-HanrahanJessie",
+  "name": "Hanrahan Jessie",
+  "type": "insider",
+  "title": "Chief Regulatory Officer",
+  "company": "Solid Biosciences Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLDB",
+    "stockName": "Solid Biosciences Inc.",
+    "quantity": 86181
+   }
+  ],
+  "totalNetBuy12m": -41192.2927
+ },
+ {
+  "id": "SolidBiosciencesInc.-CumboAlexander",
+  "name": "Cumbo Alexander",
+  "type": "insider",
+  "title": "President and CEO",
+  "company": "Solid Biosciences Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLDB",
+    "stockName": "Solid Biosciences Inc.",
+    "quantity": 264018
+   }
+  ],
+  "totalNetBuy12m": -97783.1776
+ },
+ {
+  "id": "FLYEXCLUSIVEINC.-GuinaMichael",
+  "name": "Guina Michael",
+  "type": "insider",
+  "title": "Chief Operating Officer",
+  "company": "FLYEXCLUSIVE INC.",
+  "holdings": [
+   {
+    "stockCode": "FLYX",
+    "stockName": "FLYEXCLUSIVE INC.",
+    "quantity": 58580
+   }
+  ],
+  "totalNetBuy12m": 18170
+ },
+ {
+  "id": "PrimisFinancialCorp.-SaundersJasonBrock",
+  "name": "Saunders Jason Brock",
+  "type": "insider",
+  "title": "Director",
+  "company": "Primis Financial Corp.",
+  "holdings": [
+   {
+    "stockCode": "FRST",
+    "stockName": "Primis Financial Corp.",
+    "quantity": 1000
+   }
+  ],
+  "totalNetBuy12m": 34370
+ },
+ {
+  "id": "GalaxyGaming,Inc.-WatersBryanW.",
+  "name": "Waters Bryan W.",
+  "type": "insider",
+  "title": "Director",
+  "company": "Galaxy Gaming, Inc.",
+  "holdings": [
+   {
+    "stockCode": "GLXZ",
+    "stockName": "Galaxy Gaming, Inc.",
+    "quantity": 625312
+   }
+  ],
+  "totalNetBuy12m": 24527.309999999998
+ },
+ {
+  "id": "Ceribell,Inc.-WooRaymond",
+  "name": "Woo Raymond",
+  "type": "insider",
+  "title": "Chief Technology Officer",
+  "company": "Ceribell, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CBLL",
+    "stockName": "Ceribell, Inc.",
+    "quantity": 194729
+   }
+  ],
+  "totalNetBuy12m": -929216.34
+ },
+ {
+  "id": "Ceribell,Inc.-ChaoXingjuan",
+  "name": "Chao Xingjuan",
+  "type": "insider",
+  "title": "President and CEO",
+  "company": "Ceribell, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CBLL",
+    "stockName": "Ceribell, Inc.",
+    "quantity": 803763
+   }
+  ],
+  "totalNetBuy12m": -3990265.43
+ },
+ {
+  "id": "Ceribell,Inc.-BlumbergScott",
+  "name": "Blumberg Scott",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Ceribell, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CBLL",
+    "stockName": "Ceribell, Inc.",
+    "quantity": 148811
+   }
+  ],
+  "totalNetBuy12m": -1291166.0899999999
+ },
+ {
+  "id": "VTEX-NaranjoAlvarezSantiago",
+  "name": "Naranjo Alvarez Santiago",
+  "type": "insider",
+  "title": "Chief Revenue Officer",
+  "company": "VTEX",
+  "holdings": [
+   {
+    "stockCode": "VTEX",
+    "stockName": "VTEX",
+    "quantity": 189506
+   }
+  ],
+  "totalNetBuy12m": -559008.15
+ },
+ {
+  "id": "GAIA,INC-SutherlandPaulHoward",
+  "name": "Sutherland Paul Howard",
+  "type": "insider",
+  "title": "Director",
+  "company": "GAIA, INC",
+  "holdings": [
+   {
+    "stockCode": "GAIA",
+    "stockName": "GAIA, INC",
+    "quantity": 438573
+   }
+  ],
+  "totalNetBuy12m": 46974.5562
+ },
+ {
+  "id": "TELEDYNETECHNOLOGIESINC-SMITHMICHAELT",
+  "name": "SMITH MICHAEL T",
+  "type": "insider",
+  "title": "Director",
+  "company": "TELEDYNE TECHNOLOGIES INC",
+  "holdings": [
+   {
+    "stockCode": "TDY",
+    "stockName": "TELEDYNE TECHNOLOGIES INC",
+    "quantity": 44647
+   }
+  ],
+  "totalNetBuy12m": -2023500
+ },
+ {
+  "id": "Sol-GelTechnologiesLtd.-Ben-OrEyal",
+  "name": "Ben-Or Eyal",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Sol-Gel Technologies Ltd.",
+  "holdings": [
+   {
+    "stockCode": "SLGL",
+    "stockName": "Sol-Gel Technologies Ltd.",
+    "quantity": 1600
+   }
+  ],
+  "totalNetBuy12m": -432390.6
+ },
+ {
+  "id": "Sol-GelTechnologiesLtd.-LermanHanna",
+  "name": "Lerman Hanna",
+  "type": "insider",
+  "title": "Director",
+  "company": "Sol-Gel Technologies Ltd.",
+  "holdings": [
+   {
+    "stockCode": "SLGL",
+    "stockName": "Sol-Gel Technologies Ltd.",
+    "quantity": 2031
+   }
+  ],
+  "totalNetBuy12m": -455573.61
+ },
+ {
+  "id": "Sol-GelTechnologiesLtd.-ToledanoOfer",
+  "name": "Toledano Ofer",
+  "type": "insider",
+  "title": "VP Research & Dev.",
+  "company": "Sol-Gel Technologies Ltd.",
+  "holdings": [
+   {
+    "stockCode": "SLGL",
+    "stockName": "Sol-Gel Technologies Ltd.",
+    "quantity": 2173
+   }
+  ],
+  "totalNetBuy12m": -1344720
+ },
+ {
+  "id": "Sol-GelTechnologiesLtd.-GottfriedRan",
+  "name": "Gottfried Ran",
+  "type": "insider",
+  "title": "Director",
+  "company": "Sol-Gel Technologies Ltd.",
+  "holdings": [
+   {
+    "stockCode": "SLGL",
+    "stockName": "Sol-Gel Technologies Ltd.",
+    "quantity": 6050
+   }
+  ],
+  "totalNetBuy12m": -3403715
+ },
+ {
+  "id": "RETRACTABLETECHNOLOGIESINC-SHAWTHOMASJ",
+  "name": "SHAW THOMAS J",
+  "type": "insider",
+  "title": "PRESIDENT AND CEO",
+  "company": "RETRACTABLE TECHNOLOGIES INC",
+  "holdings": [
+   {
+    "stockCode": "RVP",
+    "stockName": "RETRACTABLE TECHNOLOGIES INC",
+    "quantity": 15873535
+   }
+  ],
+  "totalNetBuy12m": 10103.4161
+ },
+ {
+  "id": "AMASSBRANDS-LewisMichaelV",
+  "name": "Lewis Michael V",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "AMASS BRANDS",
+  "holdings": [
+   {
+    "stockCode": "AMSS",
+    "stockName": "AMASS BRANDS",
+    "quantity": 1894656
+   }
+  ],
+  "totalNetBuy12m": -2069827.1150000002
+ },
+ {
+  "id": "BALCHEMCORP-vanGunsterenJobLeonard",
+  "name": "van Gunsteren Job Leonard",
+  "type": "insider",
+  "title": "SVP and GM, Specialty Products",
+  "company": "BALCHEM CORP",
+  "holdings": [
+   {
+    "stockCode": "BCPC",
+    "stockName": "BALCHEM CORP",
+    "quantity": 10195
+   }
+  ],
+  "totalNetBuy12m": -7732.6092
+ },
+ {
+  "id": "ButterflyNetwork,Inc.-ROTHBERGJONATHANM",
+  "name": "ROTHBERG JONATHAN M",
+  "type": "insider",
+  "title": "Director",
+  "company": "Butterfly Network, Inc.",
+  "holdings": [
+   {
+    "stockCode": "BFLY",
+    "stockName": "Butterfly Network, Inc.",
+    "quantity": 105881
+   }
+  ],
+  "totalNetBuy12m": -11912138.077399999
+ },
+ {
+  "id": "ClywedogTherapeuticsHoldings,Inc.-HooftmanLeon",
+  "name": "Hooftman Leon",
+  "type": "insider",
+  "title": "Chief Medical Officer",
+  "company": "Clywedog Therapeutics Holdings, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CLYD",
+    "stockName": "Clywedog Therapeutics Holdings, Inc.",
+    "quantity": 25106
+   }
+  ],
+  "totalNetBuy12m": -83788.98079999999
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-SCHEINBERGDAVIDA",
+  "name": "SCHEINBERG DAVID A",
+  "type": "insider",
+  "title": "Director",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 63082
+   }
+  ],
+  "totalNetBuy12m": -250530
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-VANNOSTRANDROBERTL",
+  "name": "VAN NOSTRAND ROBERT L",
+  "type": "insider",
+  "title": "Director",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 70400
+   }
+  ],
+  "totalNetBuy12m": -202875
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-VarianJohn",
+  "name": "Varian John",
+  "type": "insider",
+  "title": "Director",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 60400
+   }
+  ],
+  "totalNetBuy12m": -203255
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-StergiouAngelosM.",
+  "name": "Stergiou Angelos M.",
+  "type": "insider",
+  "title": "President and CEO",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 1734896
+   }
+  ],
+  "totalNetBuy12m": -4053172.8532
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-BurnsJohnThomas",
+  "name": "Burns John Thomas",
+  "type": "insider",
+  "title": "CFO",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 558893
+   }
+  ],
+  "totalNetBuy12m": -1095410.3384
+ },
+ {
+  "id": "SELLASLifeSciencesGroup,Inc.-CICICDRAGAN",
+  "name": "CICIC DRAGAN",
+  "type": "insider",
+  "title": "SVP, Chief Development Officer",
+  "company": "SELLAS Life Sciences Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "SLS",
+    "stockName": "SELLAS Life Sciences Group, Inc.",
+    "quantity": 557361
+   }
+  ],
+  "totalNetBuy12m": -1225785.54
+ },
+ {
+  "id": "ProtagonistTherapeutics,Inc-WilliamsLewisT",
+  "name": "Williams Lewis T",
+  "type": "insider",
+  "title": "Director",
+  "company": "Protagonist Therapeutics, Inc",
+  "holdings": [
+   {
+    "stockCode": "PTGX",
+    "stockName": "Protagonist Therapeutics, Inc",
+    "quantity": 13825
+   }
+  ],
+  "totalNetBuy12m": -1107760
+ },
+ {
+  "id": "FangHoldingsLtd-MoTianquan",
+  "name": "Mo Tianquan",
+  "type": "insider",
+  "title": "Director",
+  "company": "Fang Holdings Ltd",
+  "holdings": [
+   {
+    "stockCode": "SFUNY",
+    "stockName": "Fang Holdings Ltd",
+    "quantity": 20519615
+   }
+  ],
+  "totalNetBuy12m": 2834102.655
+ },
+ {
+  "id": "CelldexTherapeutics,Inc.-PEPINRONALD",
+  "name": "PEPIN RONALD",
+  "type": "insider",
+  "title": "SR. VP & CBO",
+  "company": "Celldex Therapeutics, Inc.",
+  "holdings": [
+   {
+    "stockCode": "CLDX",
+    "stockName": "Celldex Therapeutics, Inc.",
+    "quantity": 19333
+   }
+  ],
+  "totalNetBuy12m": -40979.35
+ },
+ {
+  "id": "ClaritevCorp-ARESMANAGEMENTLLC외3인",
+  "name": "ARES MANAGEMENT LLC 외 3인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Claritev Corp",
+  "holdings": [
+   {
+    "stockCode": "CTEV",
+    "stockName": "Claritev Corp",
+    "quantity": 1913105
+   }
+  ],
+  "totalNetBuy12m": 9104138.0772
+ },
+ {
+  "id": "ClaritevCorp-ARESMANAGEMENTLLC외7인",
+  "name": "ARES MANAGEMENT LLC 외 7인",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Claritev Corp",
+  "holdings": [
+   {
+    "stockCode": "CTEV",
+    "stockName": "Claritev Corp",
+    "quantity": 1913105
+   }
+  ],
+  "totalNetBuy12m": 9104138.0772
+ },
+ {
+  "id": "NBBancorp,Inc.-CAMPANELLIJOSEPHP",
+  "name": "CAMPANELLI JOSEPH P",
+  "type": "insider",
+  "title": "President & CEO",
+  "company": "NB Bancorp, Inc.",
+  "holdings": [
+   {
+    "stockCode": "NBBK",
+    "stockName": "NB Bancorp, Inc.",
+    "quantity": 379790
+   }
+  ],
+  "totalNetBuy12m": 147100
+ },
+ {
+  "id": "AFLACINC-JapanPostHoldingsCo.,Ltd.",
+  "name": "Japan Post Holdings Co., Ltd.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "AFLAC INC",
+  "holdings": [
+   {
+    "stockCode": "AFL",
+    "stockName": "AFLAC INC",
+    "quantity": 50886250
+   }
+  ],
+  "totalNetBuy12m": -119715587.51999998
+ },
+ {
+  "id": "BaozunInc.-QiuWenbin",
+  "name": "Qiu Wenbin",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Baozun Inc.",
+  "holdings": [
+   {
+    "stockCode": "BZUN",
+    "stockName": "Baozun Inc.",
+    "quantity": 1631172
+   }
+  ],
+  "totalNetBuy12m": 299591.5
+ },
+ {
+  "id": "CHARLESRIVERLABORATORIESINTERNATIONAL,INC.-CreamerVictoriaL",
+  "name": "Creamer Victoria L",
+  "type": "insider",
+  "title": "EVP & Chief People Officer",
+  "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+  "holdings": [
+   {
+    "stockCode": "CRL",
+    "stockName": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+    "quantity": 34230
+   }
+  ],
+  "totalNetBuy12m": -4500290.706
+ },
+ {
+  "id": "CHARLESRIVERLABORATORIESINTERNATIONAL,INC.-GirshickBirgit",
+  "name": "Girshick Birgit",
+  "type": "insider",
+  "title": "Chief Executive Officer",
+  "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+  "holdings": [
+   {
+    "stockCode": "CRL",
+    "stockName": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+    "quantity": 42513
+   }
+  ],
+  "totalNetBuy12m": -5314634.5
+ },
+ {
+  "id": "AMCRoboticsCorp-DaShengwei(Sean)",
+  "name": "Da Shengwei (Sean)",
+  "type": "insider",
+  "title": "CEO",
+  "company": "AMC Robotics Corp",
+  "holdings": [
+   {
+    "stockCode": "AMCI",
+    "stockName": "AMC Robotics Corp",
+    "quantity": 1300000
+   }
+  ],
+  "totalNetBuy12m": 563231.6626
+ },
+ {
+  "id": "MAUILAND&PINEAPPLECOINC-CASESTEPHENM",
+  "name": "CASE STEPHEN M",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "MAUI LAND & PINEAPPLE CO INC",
+  "holdings": [
+   {
+    "stockCode": "MLP",
+    "stockName": "MAUI LAND & PINEAPPLE CO INC",
+    "quantity": 11990.334
+   }
+  ],
+  "totalNetBuy12m": 175690
+ },
+ {
+  "id": "SOUTHERNFIRSTBANCSHARESINC-LattimoreRay",
+  "name": "Lattimore Ray",
+  "type": "insider",
+  "title": "Director",
+  "company": "SOUTHERN FIRST BANCSHARES INC",
+  "holdings": [
+   {
+    "stockCode": "SFST",
+    "stockName": "SOUTHERN FIRST BANCSHARES INC",
+    "quantity": 1127
+   }
+  ],
+  "totalNetBuy12m": -29995.8849
+ },
+ {
+  "id": "EMPIREPETROLEUMCORP-EnergyEvolutionMasterFund,Ltd.",
+  "name": "Energy Evolution Master Fund, Ltd.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "EMPIRE PETROLEUM CORP",
+  "holdings": [
+   {
+    "stockCode": "EP",
+    "stockName": "EMPIRE PETROLEUM CORP",
+    "quantity": 11743914
+   }
+  ],
+  "totalNetBuy12m": 681489.4419999999
+ },
+ {
+  "id": "HOSTHOTELS&RESORTS,INC.-OTTINGERJOSEPH",
+  "name": "OTTINGER JOSEPH",
+  "type": "insider",
+  "title": "SVP & Corp. Controller",
+  "company": "HOST HOTELS & RESORTS, INC.",
+  "holdings": [
+   {
+    "stockCode": "HST",
+    "stockName": "HOST HOTELS & RESORTS, INC.",
+    "quantity": 29161
+   }
+  ],
+  "totalNetBuy12m": -393272.2
+ },
+ {
+  "id": "Travel&LeisureCo.-HOLMESSTEPHENP",
+  "name": "HOLMES STEPHEN P",
+  "type": "insider",
+  "title": "Director",
+  "company": "Travel & Leisure Co.",
+  "holdings": [
+   {
+    "stockCode": "TNL",
+    "stockName": "Travel & Leisure Co.",
+    "quantity": 321947
+   }
+  ],
+  "totalNetBuy12m": -2054448.6099999999
+ },
+ {
+  "id": "WYNDHAMHOTELS&RESORTS,INC.-HOLMESSTEPHENP",
+  "name": "HOLMES STEPHEN P",
+  "type": "insider",
+  "title": "Director",
+  "company": "WYNDHAM HOTELS & RESORTS, INC.",
+  "holdings": [
+   {
+    "stockCode": "WH",
+    "stockName": "WYNDHAM HOTELS & RESORTS, INC.",
+    "quantity": 325371
+   }
+  ],
+  "totalNetBuy12m": -2016160.4
+ },
+ {
+  "id": "EPLUSINC-RAIGUELDARRENS",
+  "name": "RAIGUEL DARREN S",
+  "type": "insider",
+  "title": "CHIEF OPERATING OFFICER",
+  "company": "EPLUS INC",
+  "holdings": [
+   {
+    "stockCode": "PLUS",
+    "stockName": "EPLUS INC",
+    "quantity": 71171
+   }
+  ],
+  "totalNetBuy12m": -1771093.3497999997
+ },
+ {
+  "id": "Playboy,Inc.-DoclerHoldingS.ar.l.외3인",
+  "name": "Docler Holding S.a r.l. 외 3인",
+  "type": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Playboy, Inc.",
+  "holdings": [
+   {
+    "stockCode": "PLBY",
+    "stockName": "Playboy, Inc.",
+    "quantity": 19707207
+   }
+  ],
+  "totalNetBuy12m": 10251981.8055
+ },
+ {
+  "id": "RocketCompanies,Inc.-GilbertJenniferL.",
+  "name": "Gilbert Jennifer L.",
+  "type": "insider",
+  "title": "10% Owner",
+  "company": "Rocket Companies, Inc.",
+  "holdings": [
+   {
+    "stockCode": "RKT",
+    "stockName": "Rocket Companies, Inc.",
+    "quantity": 69919384
+   }
+  ],
+  "totalNetBuy12m": -600000000
+ },
+ {
+  "id": "AuraMineralsInc.-FennRichmondLee",
+  "name": "Fenn Richmond Lee",
+  "type": "insider",
+  "title": "Director",
+  "company": "Aura Minerals Inc.",
+  "holdings": [
+   {
+    "stockCode": "AUGO",
+    "stockName": "Aura Minerals Inc.",
+    "quantity": 3500
+   }
+  ],
+  "totalNetBuy12m": 67530
+ },
+ {
+  "id": "NextpowerInc.-BOYNTONCHARLESD",
+  "name": "BOYNTON CHARLES D",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Nextpower Inc.",
+  "holdings": [
+   {
+    "stockCode": "NXT",
+    "stockName": "Nextpower Inc.",
+    "quantity": 354000
+   }
+  ],
+  "totalNetBuy12m": -709875
+ },
+ {
+  "id": "TAKETWOINTERACTIVESOFTWAREINC-EmersonDanielP",
+  "name": "Emerson Daniel P",
+  "type": "insider",
+  "title": "Chief Legal Officer",
+  "company": "TAKE TWO INTERACTIVE SOFTWARE INC",
+  "holdings": [
+   {
+    "stockCode": "TTWO",
+    "stockName": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "quantity": 113071
+   }
+  ],
+  "totalNetBuy12m": -757462.19
+ },
+ {
+  "id": "TAKETWOINTERACTIVESOFTWAREINC-GoldsteinLainie",
+  "name": "Goldstein Lainie",
+  "type": "insider",
+  "title": "Chief Financial Officer",
+  "company": "TAKE TWO INTERACTIVE SOFTWARE INC",
+  "holdings": [
+   {
+    "stockCode": "TTWO",
+    "stockName": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "quantity": 282039
+   }
+  ],
+  "totalNetBuy12m": -613550.99
+ },
+ {
+  "id": "DTEENERGYCO-PaulMatthewT.",
+  "name": "Paul Matthew T.",
+  "type": "insider",
+  "title": "Pres. & COO-DTE Electric Co.",
+  "company": "DTE ENERGY CO",
+  "holdings": [
+   {
+    "stockCode": "DTE",
+    "stockName": "DTE ENERGY CO",
+    "quantity": 8115
+   }
+  ],
+  "totalNetBuy12m": -277160
+ },
+ {
+  "id": "FIRSTCOMMUNITYCORP/SC/-BerryShellKnox",
+  "name": "Berry Shell Knox",
+  "type": "insider",
+  "title": "Director",
+  "company": "FIRST COMMUNITY CORP /SC/",
+  "holdings": [
+   {
+    "stockCode": "FCCO",
+    "stockName": "FIRST COMMUNITY CORP /SC/",
+    "quantity": 758
+   }
+  ],
+  "totalNetBuy12m": 20351.94
+ },
+ {
+  "id": "TrilogyMetalsInc.-HensleyWilliamL.Iggiagruk",
+  "name": "Hensley William L. Iggiagruk",
+  "type": "insider",
+  "title": "Director",
+  "company": "Trilogy Metals Inc.",
+  "holdings": [
+   {
+    "stockCode": "TMQ",
+    "stockName": "Trilogy Metals Inc.",
+    "quantity": 68531
+   }
+  ],
+  "totalNetBuy12m": -82500
+ },
+ {
+  "id": "APTARGROUP,INC.-VinczellerShiela",
+  "name": "Vinczeller Shiela",
+  "type": "insider",
+  "title": "Chief Human Resources Officer",
+  "company": "APTARGROUP, INC.",
+  "holdings": [
+   {
+    "stockCode": "ATR",
+    "stockName": "APTARGROUP, INC.",
+    "quantity": 26313
+   }
+  ],
+  "totalNetBuy12m": -252506.10619999998
+ },
+ {
+  "id": "MatchGroup,Inc.-MCDANIELANN",
+  "name": "MCDANIEL ANN",
+  "type": "insider",
+  "title": "Director",
+  "company": "Match Group, Inc.",
+  "holdings": [
+   {
+    "stockCode": "MTCH",
+    "stockName": "Match Group, Inc.",
+    "quantity": 26839
+   }
+  ],
+  "totalNetBuy12m": -283743.6494
+ },
+ {
+  "id": "GARTNERINC-GenoveseYvonne",
+  "name": "Genovese Yvonne",
+  "type": "insider",
+  "title": "EVP, Bus. & Tech. Insights",
+  "company": "GARTNER INC",
+  "holdings": [
+   {
+    "stockCode": "IT",
+    "stockName": "GARTNER INC",
+    "quantity": 6208
+   }
+  ],
+  "totalNetBuy12m": -471689.8532
+ },
+ {
+  "id": "AVISTACORP-MORRISSCOTTL",
+  "name": "MORRIS SCOTT L",
+  "type": "insider",
+  "title": "Director",
+  "company": "AVISTA CORP",
+  "holdings": [
+   {
+    "stockCode": "AVA",
+    "stockName": "AVISTA CORP",
+    "quantity": 92378
+   }
+  ],
+  "totalNetBuy12m": -680000
+ },
+ {
+  "id": "EVERSOURCEENERGY-BUTLERGREGORYB",
+  "name": "BUTLER GREGORY B",
+  "type": "insider",
+  "title": "Executive VP & General Counsel",
+  "company": "EVERSOURCE ENERGY",
+  "holdings": [
+   {
+    "stockCode": "ES",
+    "stockName": "EVERSOURCE ENERGY",
+    "quantity": 53448
+   }
+  ],
+  "totalNetBuy12m": -217040.99999999997
+ },
+ {
+  "id": "ENTERGYCORP/DE/-FISACKERLYHALEY",
+  "name": "FISACKERLY HALEY",
+  "type": "insider",
+  "title": "",
+  "company": "ENTERGY CORP /DE/",
+  "holdings": [
+   {
+    "stockCode": "ETR",
+    "stockName": "ENTERGY CORP /DE/",
+    "quantity": 12712
+   }
+  ],
+  "totalNetBuy12m": -163905
+ },
+ {
   "id": "UnionPacificCorporationCommonStock-HarrietHageman",
   "name": "Harriet Hageman",
   "type": "politician",
@@ -136,21 +3979,6 @@
    }
   ],
   "totalNetBuy12m": -28208.7437
- },
- {
-  "id": "VestaRealEstateCorporation,S.A.B.deC.V.-BERHOCORONALORENZOMANUEL",
-  "name": "BERHO CORONA LORENZO MANUEL",
-  "type": "insider",
-  "title": "Executive Chairman Board",
-  "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
-  "holdings": [
-   {
-    "stockCode": "VTMX",
-    "stockName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
-    "quantity": 20683228
-   }
-  ],
-  "totalNetBuy12m": -3450217.42
  },
  {
   "id": "NovaBridgeBiosciences-XuCongClaire",
@@ -646,21 +4474,6 @@
    }
   ],
   "totalNetBuy12m": -451787.2587
- },
- {
-  "id": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
-  "name": "JAFFER REHAN",
-  "type": "insider",
-  "title": "Director",
-  "company": "Six Flags Entertainment Corporation/NEW",
-  "holdings": [
-   {
-    "stockCode": "FUN",
-    "stockName": "Six Flags Entertainment Corporation/NEW",
-    "quantity": 5600000
-   }
-  ],
-  "totalNetBuy12m": 38894050
  },
  {
   "id": "NEWMONTCorp/DE/-ViljoenNatascha",
@@ -1833,21 +5646,6 @@
   "totalNetBuy12m": -431249.92
  },
  {
-  "id": "AtlassianCorp-Cannon-BrookesMichael",
-  "name": "Cannon-Brookes Michael",
-  "type": "insider",
-  "title": "CEO, Co-Founder",
-  "company": "Atlassian Corp",
-  "holdings": [
-   {
-    "stockCode": "TEAM",
-    "stockName": "Atlassian Corp",
-    "quantity": 277240
-   }
-  ],
-  "totalNetBuy12m": 29063931.5979
- },
- {
   "id": "BlackstoneRealEstateIncomeTrust,Inc.-HarperRobertGIV",
   "name": "Harper Robert G IV",
   "type": "insider",
@@ -2448,21 +6246,6 @@
   "totalNetBuy12m": -1674957.383
  },
  {
-  "id": "PARKOHIOHOLDINGSCORP-WERTJAMESW",
-  "name": "WERT JAMES W",
-  "type": "insider",
-  "title": "Director",
-  "company": "PARK OHIO HOLDINGS CORP",
-  "holdings": [
-   {
-    "stockCode": "PKOH",
-    "stockName": "PARK OHIO HOLDINGS CORP",
-    "quantity": 95456
-   }
-  ],
-  "totalNetBuy12m": -771245.8999999999
- },
- {
   "id": "GreenPlainsInc.-GRASSICARLJ.",
   "name": "GRASSI CARL J.",
   "type": "insider",
@@ -2988,81 +6771,6 @@
   "totalNetBuy12m": -5482991.65
  },
  {
-  "id": "GabelliHealthcare&WellnessRxTrust-SabaCapitalManagement,L.P.",
-  "name": "Saba Capital Management, L.P.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Gabelli Healthcare & WellnessRx Trust",
-  "holdings": [
-   {
-    "stockCode": "GRX",
-    "stockName": "Gabelli Healthcare & WellnessRx Trust",
-    "quantity": 2118401
-   }
-  ],
-  "totalNetBuy12m": 951560.9
- },
- {
-  "id": "DestinyTech100Inc.-SabaCapitalManagement,L.P.",
-  "name": "Saba Capital Management, L.P.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Destiny Tech100 Inc.",
-  "holdings": [
-   {
-    "stockCode": "DXYZ",
-    "stockName": "Destiny Tech100 Inc.",
-    "quantity": 5018210
-   }
-  ],
-  "totalNetBuy12m": 16498863.020000001
- },
- {
-  "id": "NEWGERMANYFUNDINC-SabaCapitalManagement,L.P.",
-  "name": "Saba Capital Management, L.P.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "NEW GERMANY FUND INC",
-  "holdings": [
-   {
-    "stockCode": "GF",
-    "stockName": "NEW GERMANY FUND INC",
-    "quantity": 3670046
-   }
-  ],
-  "totalNetBuy12m": 3054855.77
- },
- {
-  "id": "MEXICOFUNDINC-SabaCapitalManagement,L.P.",
-  "name": "Saba Capital Management, L.P.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "MEXICO FUND INC",
-  "holdings": [
-   {
-    "stockCode": "MXF",
-    "stockName": "MEXICO FUND INC",
-    "quantity": 2288151
-   }
-  ],
-  "totalNetBuy12m": 12375375.320000002
- },
- {
-  "id": "PIMCODynamicIncomeStrategyFund-SabaCapitalManagement,L.P.",
-  "name": "Saba Capital Management, L.P.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "PIMCO Dynamic Income Strategy Fund",
-  "holdings": [
-   {
-    "stockCode": "PDX",
-    "stockName": "PIMCO Dynamic Income Strategy Fund",
-    "quantity": 6402691
-   }
-  ],
-  "totalNetBuy12m": -17651359.130000003
- },
- {
   "id": "Five9,Inc.-RamakrishnaSudhakar",
   "name": "Ramakrishna Sudhakar",
   "type": "insider",
@@ -3143,21 +6851,6 @@
   "totalNetBuy12m": 39890
  },
  {
-  "id": "VenuHoldingCorp-ROTHJAYW",
-  "name": "ROTH JAY W",
-  "type": "insider",
-  "title": "CEO & Chairman",
-  "company": "Venu Holding Corp",
-  "holdings": [
-   {
-    "stockCode": "VENU",
-    "stockName": "Venu Holding Corp",
-    "quantity": 9267864
-   }
-  ],
-  "totalNetBuy12m": 408377.828
- },
- {
   "id": "BranchOutFoodInc.-JonesByronRiche",
   "name": "Jones Byron Riche",
   "type": "insider",
@@ -3186,21 +6879,6 @@
    }
   ],
   "totalNetBuy12m": 22178.496000000003
- },
- {
-  "id": "UxinLtd-DaiKun",
-  "name": "Dai Kun",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Uxin Ltd",
-  "holdings": [
-   {
-    "stockCode": "UXIN",
-    "stockName": "Uxin Ltd",
-    "quantity": 8440
-   }
-  ],
-  "totalNetBuy12m": 258395.59309999997
  },
  {
   "id": "BITMINEIMMERSIONTECHNOLOGIES,INC.-SechanIIRobertJ",
@@ -3998,21 +7676,6 @@
   "totalNetBuy12m": -410908.47000000003
  },
  {
-  "id": "MotorolaSolutions,Inc.-BROWNGREGORYQ",
-  "name": "BROWN GREGORY Q",
-  "type": "insider",
-  "title": "Chairman and CEO",
-  "company": "Motorola Solutions, Inc.",
-  "holdings": [
-   {
-    "stockCode": "MSI",
-    "stockName": "Motorola Solutions, Inc.",
-    "quantity": 80868.37
-   }
-  ],
-  "totalNetBuy12m": -172312065.37309998
- },
- {
   "id": "WILLAMETTEVALLEYVINEYARDSINC-BERNAUJAMESW",
   "name": "BERNAU JAMES W",
   "type": "insider",
@@ -4491,21 +8154,6 @@
    }
   ],
   "totalNetBuy12m": 269082
- },
- {
-  "id": "PrimisFinancialCorp.-SaundersJasonBrock",
-  "name": "Saunders Jason Brock",
-  "type": "insider",
-  "title": "Director",
-  "company": "Primis Financial Corp.",
-  "holdings": [
-   {
-    "stockCode": "FRST",
-    "stockName": "Primis Financial Corp.",
-    "quantity": 1000
-   }
-  ],
-  "totalNetBuy12m": 20815
  },
  {
   "id": "PaycomSoftware,Inc.-RichisonChadR.",
@@ -5303,21 +8951,6 @@
   "totalNetBuy12m": 917638.9600000001
  },
  {
-  "id": "Sol-GelTechnologiesLtd.-Ben-OrEyal",
-  "name": "Ben-Or Eyal",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Sol-Gel Technologies Ltd.",
-  "holdings": [
-   {
-    "stockCode": "SLGL",
-    "stockName": "Sol-Gel Technologies Ltd.",
-    "quantity": 1600
-   }
-  ],
-  "totalNetBuy12m": -150000
- },
- {
   "id": "Sol-GelTechnologiesLtd.-KochanSharon",
   "name": "Kochan Sharon",
   "type": "insider",
@@ -5781,21 +9414,6 @@
    }
   ],
   "totalNetBuy12m": -21256499.2
- },
- {
-  "id": "AFLACINC-JapanPostHoldingsCo.,Ltd.",
-  "name": "Japan Post Holdings Co., Ltd.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "AFLAC INC",
-  "holdings": [
-   {
-    "stockCode": "AFL",
-    "stockName": "AFLAC INC",
-    "quantity": 50886250
-   }
-  ],
-  "totalNetBuy12m": -117813025.22
  },
  {
   "id": "BaozunInc.-WuJunhua",
@@ -6608,21 +10226,6 @@
   "totalNetBuy12m": -96470.1572
  },
  {
-  "id": "RADWARELTD-TaumanYair",
-  "name": "Tauman Yair",
-  "type": "insider",
-  "title": "Director",
-  "company": "RADWARE LTD",
-  "holdings": [
-   {
-    "stockCode": "RDWR",
-    "stockName": "RADWARE LTD",
-    "quantity": 15000
-   }
-  ],
-  "totalNetBuy12m": -84581.95
- },
- {
   "id": "IBEXLtd-Trofimuk-O'ConnorChristinaAlice",
   "name": "Trofimuk-O'Connor Christina Alice",
   "type": "insider",
@@ -6953,21 +10556,6 @@
   "totalNetBuy12m": -1054227.0618
  },
  {
-  "id": "CrowdStrikeHoldings,Inc.-KurtzGeorge",
-  "name": "Kurtz George",
-  "type": "insider",
-  "title": "PRESIDENT AND CEO",
-  "company": "CrowdStrike Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CRWD",
-    "stockName": "CrowdStrike Holdings, Inc.",
-    "quantity": 8139451
-   }
-  ],
-  "totalNetBuy12m": -238032515.36449996
- },
- {
   "id": "NEUROCRINEBIOSCIENCESINC-CookeJulie",
   "name": "Cooke Julie",
   "type": "insider",
@@ -7086,21 +10674,6 @@
    }
   ],
   "totalNetBuy12m": -152088
- },
- {
-  "id": "VivaniMedical,Inc.-WilliamsGregg",
-  "name": "Williams Gregg",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "Vivani Medical, Inc.",
-  "holdings": [
-   {
-    "stockCode": "VANI",
-    "stockName": "Vivani Medical, Inc.",
-    "quantity": 36960836
-   }
-  ],
-  "totalNetBuy12m": 5980242.472
  },
  {
   "id": "GuardantHealth,Inc.-EltoukhyHelmy",
@@ -7538,36 +11111,6 @@
   "totalNetBuy12m": -3334672
  },
  {
-  "id": "RISKIFIEDLTD.-ShacharErez",
-  "name": "Shachar Erez",
-  "type": "insider",
-  "title": "Director",
-  "company": "RISKIFIED LTD.",
-  "holdings": [
-   {
-    "stockCode": "RSKD",
-    "stockName": "RISKIFIED LTD.",
-    "quantity": 1168795
-   }
-  ],
-  "totalNetBuy12m": -14556353.846099999
- },
- {
-  "id": "PaylocityHoldingCorp-SarowitzStevenI",
-  "name": "Sarowitz Steven I",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "Paylocity Holding Corp",
-  "holdings": [
-   {
-    "stockCode": "PCTY",
-    "stockName": "Paylocity Holding Corp",
-    "quantity": 4540364
-   }
-  ],
-  "totalNetBuy12m": -39892679.29
- },
- {
   "id": "PaylocityHoldingCorp-GlennRyan",
   "name": "Glenn Ryan",
   "type": "insider",
@@ -7761,21 +11304,6 @@
    }
   ],
   "totalNetBuy12m": -85750
- },
- {
-  "id": "Fastly,Inc.-BergmanArtur",
-  "name": "Bergman Artur",
-  "type": "insider",
-  "title": "Chief Technology Officer",
-  "company": "Fastly, Inc.",
-  "holdings": [
-   {
-    "stockCode": "FSLY",
-    "stockName": "Fastly, Inc.",
-    "quantity": 2005191
-   }
-  ],
-  "totalNetBuy12m": -21607300.87
  },
  {
   "id": "BlackRockESGCapitalAllocationTermTrust-SabaCapitalManagement,L.P.",
@@ -8603,21 +12131,6 @@
   "totalNetBuy12m": 170560
  },
  {
-  "id": "ElmetGroupCo.-KnollScottW.",
-  "name": "Knoll Scott W.",
-  "type": "insider",
-  "title": "Executive Vice President",
-  "company": "Elmet Group Co.",
-  "holdings": [
-   {
-    "stockCode": "ELMT",
-    "stockName": "Elmet Group Co.",
-    "quantity": 1573392
-   }
-  ],
-  "totalNetBuy12m": -4233565.0600000005
- },
- {
   "id": "RADCOMLTD-AMITRAM",
   "name": "AMIT RAM",
   "type": "insider",
@@ -9113,21 +12626,6 @@
   "totalNetBuy12m": 330621.8
  },
  {
-  "id": "PENNANTPARKINVESTMENTCORP-PENNARTHURH",
-  "name": "PENN ARTHUR H",
-  "type": "insider",
-  "title": "Chairman",
-  "company": "PENNANTPARK INVESTMENT CORP",
-  "holdings": [
-   {
-    "stockCode": "PNNT",
-    "stockName": "PENNANTPARK INVESTMENT CORP",
-    "quantity": 1158423
-   }
-  ],
-  "totalNetBuy12m": 615428.5
- },
- {
   "id": "ChubbLtd-SteimerOlivier",
   "name": "Steimer Olivier",
   "type": "insider",
@@ -9156,21 +12654,6 @@
    }
   ],
   "totalNetBuy12m": -804084
- },
- {
-  "id": "PennantParkFloatingRateCapitalLtd.-PENNARTHURH",
-  "name": "PENN ARTHUR H",
-  "type": "insider",
-  "title": "Chairman and CEO",
-  "company": "PennantPark Floating Rate Capital Ltd.",
-  "holdings": [
-   {
-    "stockCode": "PFLT",
-    "stockName": "PennantPark Floating Rate Capital Ltd.",
-    "quantity": 364009
-   }
-  ],
-  "totalNetBuy12m": 470483.6
  },
  {
   "id": "CARLSMED,INC.-BertoliniJeffrey",
@@ -9458,21 +12941,6 @@
   "totalNetBuy12m": -5046000
  },
  {
-  "id": "ButterflyNetwork,Inc.-ROTHBERGJONATHANM",
-  "name": "ROTHBERG JONATHAN M",
-  "type": "insider",
-  "title": "Director",
-  "company": "Butterfly Network, Inc.",
-  "holdings": [
-   {
-    "stockCode": "BFLY",
-    "stockName": "Butterfly Network, Inc.",
-    "quantity": 105881
-   }
-  ],
-  "totalNetBuy12m": -9193519.383
- },
- {
   "id": "NetPowerInc.-NPEH,LLC",
   "name": "NPEH, LLC",
   "type": "insider",
@@ -9533,36 +13001,6 @@
   "totalNetBuy12m": -6995770.96
  },
  {
-  "id": "BaozunInc.-QiuWenbin",
-  "name": "Qiu Wenbin",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Baozun Inc.",
-  "holdings": [
-   {
-    "stockCode": "BZUN",
-    "stockName": "Baozun Inc.",
-    "quantity": 1631172
-   }
-  ],
-  "totalNetBuy12m": 259757
- },
- {
-  "id": "MAUILAND&PINEAPPLECOINC-CASESTEPHENM",
-  "name": "CASE STEPHEN M",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "MAUI LAND & PINEAPPLE CO INC",
-  "holdings": [
-   {
-    "stockCode": "MLP",
-    "stockName": "MAUI LAND & PINEAPPLE CO INC",
-    "quantity": 11990.334
-   }
-  ],
-  "totalNetBuy12m": 117410
- },
- {
   "id": "DEXCOMINC-MaladyKyle",
   "name": "Malady Kyle",
   "type": "insider",
@@ -9576,21 +13014,6 @@
    }
   ],
   "totalNetBuy12m": -181115
- },
- {
-  "id": "EMPIREPETROLEUMCORP-EnergyEvolutionMasterFund,Ltd.",
-  "name": "Energy Evolution Master Fund, Ltd.",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "EMPIRE PETROLEUM CORP",
-  "holdings": [
-   {
-    "stockCode": "EP",
-    "stockName": "EMPIRE PETROLEUM CORP",
-    "quantity": 11743914
-   }
-  ],
-  "totalNetBuy12m": 621972.7153
  },
  {
   "id": "CYTOKINETICSINC-MalikFadyIbraham",
@@ -10634,21 +14057,6 @@
   "totalNetBuy12m": -7284.23
  },
  {
-  "id": "NayaxLtd.-AharonYaron",
-  "name": "Aharon Yaron",
-  "type": "insider",
-  "title": "COO",
-  "company": "Nayax Ltd.",
-  "holdings": [
-   {
-    "stockCode": "NYAX",
-    "stockName": "Nayax Ltd.",
-    "quantity": 18794
-   }
-  ],
-  "totalNetBuy12m": -150133
- },
- {
   "id": "NayaxLtd.-ErelTami",
   "name": "Erel Tami",
   "type": "insider",
@@ -11219,21 +14627,6 @@
   "totalNetBuy12m": 4249.62
  },
  {
-  "id": "CommunityWestBancshares-BARTLEINROBERT",
-  "name": "BARTLEIN ROBERT",
-  "type": "insider",
-  "title": "Director",
-  "company": "Community West Bancshares",
-  "holdings": [
-   {
-    "stockCode": "CWBC",
-    "stockName": "Community West Bancshares",
-    "quantity": 443696
-   }
-  ],
-  "totalNetBuy12m": 144522
- },
- {
   "id": "Cricut,Inc.-TuttleMatt",
   "name": "Tuttle Matt",
   "type": "insider",
@@ -11384,21 +14777,6 @@
   "totalNetBuy12m": -485450.11679999996
  },
  {
-  "id": "GLOBALFOUNDRIESInc.-AzarSamakL",
-  "name": "Azar Samak L",
-  "type": "insider",
-  "title": "Chief Legal Officer",
-  "company": "GLOBALFOUNDRIES Inc.",
-  "holdings": [
-   {
-    "stockCode": "GFS",
-    "stockName": "GLOBALFOUNDRIES Inc.",
-    "quantity": 12144
-   }
-  ],
-  "totalNetBuy12m": -293091.5
- },
- {
   "id": "ArcosDoradosHoldingsInc.-VelezCadavidJoseAlberto",
   "name": "Velez Cadavid Jose Alberto",
   "type": "insider",
@@ -11532,21 +14910,6 @@
    }
   ],
   "totalNetBuy12m": -299846.08
- },
- {
-  "id": "DiscMedicine,Inc.-BittermanKevin",
-  "name": "Bitterman Kevin",
-  "type": "insider",
-  "title": "Director",
-  "company": "Disc Medicine, Inc.",
-  "holdings": [
-   {
-    "stockCode": "IRON",
-    "stockName": "Disc Medicine, Inc.",
-    "quantity": 349140
-   }
-  ],
-  "totalNetBuy12m": -13956306.04
  },
  {
   "id": "EnactHoldings,Inc.-GenworthHoldings,Inc.",
@@ -12179,51 +15542,6 @@
   "totalNetBuy12m": -4942578.37
  },
  {
-  "id": "Ceribell,Inc.-WooRaymond",
-  "name": "Woo Raymond",
-  "type": "insider",
-  "title": "Chief Technology Officer",
-  "company": "Ceribell, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CBLL",
-    "stockName": "Ceribell, Inc.",
-    "quantity": 194729
-   }
-  ],
-  "totalNetBuy12m": -596877.07
- },
- {
-  "id": "Ceribell,Inc.-BlumbergScott",
-  "name": "Blumberg Scott",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Ceribell, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CBLL",
-    "stockName": "Ceribell, Inc.",
-    "quantity": 148811
-   }
-  ],
-  "totalNetBuy12m": -1032449.88
- },
- {
-  "id": "Ceribell,Inc.-ChaoXingjuan",
-  "name": "Chao Xingjuan",
-  "type": "insider",
-  "title": "President and CEO",
-  "company": "Ceribell, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CBLL",
-    "stockName": "Ceribell, Inc.",
-    "quantity": 803763
-   }
-  ],
-  "totalNetBuy12m": -3467697.89
- },
- {
   "id": "ValarisLtd-HughesCatherine",
   "name": "Hughes Catherine",
   "type": "insider",
@@ -12342,21 +15660,6 @@
    }
   ],
   "totalNetBuy12m": -16608159.88
- },
- {
-  "id": "BETATechnologies,Inc.-ClarkKyle",
-  "name": "Clark Kyle",
-  "type": "insider",
-  "title": "SEE REMARKS",
-  "company": "BETA Technologies, Inc.",
-  "holdings": [
-   {
-    "stockCode": "BETA",
-    "stockName": "BETA Technologies, Inc.",
-    "quantity": 5474837
-   }
-  ],
-  "totalNetBuy12m": -17311076.8014
  },
  {
   "id": "URBANOUTFITTERSINC-ANTOIANEDWARDN",
@@ -12509,21 +15812,6 @@
   "totalNetBuy12m": 327288.728
  },
  {
-  "id": "RETRACTABLETECHNOLOGIESINC-SHAWTHOMASJ",
-  "name": "SHAW THOMAS J",
-  "type": "insider",
-  "title": "PRESIDENT AND CEO",
-  "company": "RETRACTABLE TECHNOLOGIES INC",
-  "holdings": [
-   {
-    "stockCode": "RVP",
-    "stockName": "RETRACTABLE TECHNOLOGIES INC",
-    "quantity": 15873535
-   }
-  ],
-  "totalNetBuy12m": 8523.832100000001
- },
- {
   "id": "ELUTIAINC.-ColpmanDavid",
   "name": "Colpman David",
   "type": "insider",
@@ -12659,21 +15947,6 @@
   "totalNetBuy12m": 108500
  },
  {
-  "id": "CHARLESRIVERLABORATORIESINTERNATIONAL,INC.-CreamerVictoriaL",
-  "name": "Creamer Victoria L",
-  "type": "insider",
-  "title": "EVP & Chief People Officer",
-  "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-  "holdings": [
-   {
-    "stockCode": "CRL",
-    "stockName": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-    "quantity": 34230
-   }
-  ],
-  "totalNetBuy12m": -3047330.7060000002
- },
- {
   "id": "CHARLESRIVERLABORATORIESINTERNATIONAL,INC.-AndrewsNancyC",
   "name": "Andrews Nancy C",
   "type": "insider",
@@ -12687,21 +15960,6 @@
    }
   ],
   "totalNetBuy12m": -234319.06580000004
- },
- {
-  "id": "AMCRoboticsCorp-DaShengwei(Sean)",
-  "name": "Da Shengwei (Sean)",
-  "type": "insider",
-  "title": "CEO",
-  "company": "AMC Robotics Corp",
-  "holdings": [
-   {
-    "stockCode": "AMCI",
-    "stockName": "AMC Robotics Corp",
-    "quantity": 1300000
-   }
-  ],
-  "totalNetBuy12m": 552250.8326000001
  },
  {
   "id": "DEXCOMINC-SternSadie",
@@ -12792,21 +16050,6 @@
    }
   ],
   "totalNetBuy12m": 5693.629999999999
- },
- {
-  "id": "Playboy,Inc.-DoclerHoldingS.ar.l.외3인",
-  "name": "Docler Holding S.a r.l. 외 3인",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "Playboy, Inc.",
-  "holdings": [
-   {
-    "stockCode": "PLBY",
-    "stockName": "Playboy, Inc.",
-    "quantity": 19707207
-   }
-  ],
-  "totalNetBuy12m": 8647643.3055
  },
  {
   "id": "Infleqtion,Inc.-MAVERICKCAPITALLTD외2인",
@@ -13364,21 +16607,6 @@
   "totalNetBuy12m": -484547.825
  },
  {
-  "id": "ZIMIntegratedShippingServicesLtd.-ElimelechArik",
-  "name": "Elimelech Arik",
-  "type": "insider",
-  "title": "EVP HR & Organization",
-  "company": "ZIM Integrated Shipping Services Ltd.",
-  "holdings": [
-   {
-    "stockCode": "ZIM",
-    "stockName": "ZIM Integrated Shipping Services Ltd.",
-    "quantity": 0
-   }
-  ],
-  "totalNetBuy12m": -26629.7254
- },
- {
   "id": "EQUITYBANCSHARESINC-SemsRichardM",
   "name": "Sems Richard M",
   "type": "insider",
@@ -13814,21 +17042,6 @@
   "totalNetBuy12m": -202844.75
  },
  {
-  "id": "CLOUDASTRUCTURE,INC.-BentleySheldonRichard",
-  "name": "Bentley Sheldon Richard",
-  "type": "insider",
-  "title": "",
-  "company": "CLOUDASTRUCTURE, INC.",
-  "holdings": [
-   {
-    "stockCode": "CSAI",
-    "stockName": "CLOUDASTRUCTURE, INC.",
-    "quantity": 5167
-   }
-  ],
-  "totalNetBuy12m": -17280
- },
- {
   "id": "Aclarion,Inc.-NessBrent",
   "name": "Ness Brent",
   "type": "insider",
@@ -14159,21 +17372,6 @@
   "totalNetBuy12m": -210650.16
  },
  {
-  "id": "PaylocityHoldingCorp-CappotelliAndrew",
-  "name": "Cappotelli Andrew",
-  "type": "insider",
-  "title": "SVP Operations and CCO",
-  "company": "Paylocity Holding Corp",
-  "holdings": [
-   {
-    "stockCode": "PCTY",
-    "stockName": "Paylocity Holding Corp",
-    "quantity": 46734
-   }
-  ],
-  "totalNetBuy12m": -733375.1699999999
- },
- {
   "id": "PINTEREST,INC.-RajaramGokul",
   "name": "Rajaram Gokul",
   "type": "insider",
@@ -14232,21 +17430,6 @@
    }
   ],
   "totalNetBuy12m": -6386804.1
- },
- {
-  "id": "JEWETTCAMERONTRADINGCOLTD-AJBInvestmentFundII,LP외3인",
-  "name": "AJB Investment Fund II, LP 외 3인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "JEWETT CAMERON TRADING CO LTD",
-  "holdings": [
-   {
-    "stockCode": "JCTC",
-    "stockName": "JEWETT CAMERON TRADING CO LTD",
-    "quantity": 430532
-   }
-  ],
-  "totalNetBuy12m": 480258.9047
  },
  {
   "id": "BJ'sWholesaleClubHoldings,Inc.-WernerWilliamC.",
@@ -14624,21 +17807,6 @@
   "totalNetBuy12m": -8297142.9410999995
  },
  {
-  "id": "FOSTERLBCO-KASELJOHNF",
-  "name": "KASEL JOHN F",
-  "type": "insider",
-  "title": "President & Chief Exec Officer",
-  "company": "FOSTER L B CO",
-  "holdings": [
-   {
-    "stockCode": "FSTR",
-    "stockName": "FOSTER L B CO",
-    "quantity": 234811
-   }
-  ],
-  "totalNetBuy12m": -385293.86
- },
- {
   "id": "Matson,Inc.-COXMATTHEWJ",
   "name": "COX MATTHEW J",
   "type": "insider",
@@ -14759,21 +17927,6 @@
   "totalNetBuy12m": -663092.3622000001
  },
  {
-  "id": "DeFiCapitalMarkets,Inc.-AULTMILTONCIII",
-  "name": "AULT MILTON C III",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "DeFi Capital Markets, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DCM",
-    "stockName": "DeFi Capital Markets, Inc.",
-    "quantity": 24667
-   }
-  ],
-  "totalNetBuy12m": 53901.7821
- },
- {
   "id": "XTIAerospace,Inc.-ORNSTEINJONATHANG",
   "name": "ORNSTEIN JONATHAN G",
   "type": "insider",
@@ -14787,21 +17940,6 @@
    }
   ],
   "totalNetBuy12m": 11500
- },
- {
-  "id": "LoopIndustries,Inc.-SolomitaDaniel",
-  "name": "Solomita Daniel",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Loop Industries, Inc.",
-  "holdings": [
-   {
-    "stockCode": "LOOP",
-    "stockName": "Loop Industries, Inc.",
-    "quantity": 1305668
-   }
-  ],
-  "totalNetBuy12m": -27637.0542
  },
  {
   "id": "TempestTherapeutics,Inc.-AngelMatthew",
@@ -15649,21 +18787,6 @@
   "totalNetBuy12m": 3470
  },
  {
-  "id": "EPLUSINC-RAIGUELDARRENS",
-  "name": "RAIGUEL DARREN S",
-  "type": "insider",
-  "title": "CHIEF OPERATING OFFICER",
-  "company": "EPLUS INC",
-  "holdings": [
-   {
-    "stockCode": "PLUS",
-    "stockName": "EPLUS INC",
-    "quantity": 71171
-   }
-  ],
-  "totalNetBuy12m": -1147909.0951
- },
- {
   "id": "QUESTDIAGNOSTICSINC-KUPPUSAMYKARTHIK",
   "name": "KUPPUSAMY KARTHIK",
   "type": "insider",
@@ -16138,36 +19261,6 @@
   "totalNetBuy12m": -1304940
  },
  {
-  "id": "IRSAINVESTMENTS&REPRESENTATIONSINC-ElsztainAlejandroGustavo",
-  "name": "Elsztain Alejandro Gustavo",
-  "type": "insider",
-  "title": "Director",
-  "company": "IRSA INVESTMENTS & REPRESENTATIONS INC",
-  "holdings": [
-   {
-    "stockCode": "IRS",
-    "stockName": "IRSA INVESTMENTS & REPRESENTATIONS INC",
-    "quantity": 5168581
-   }
-  ],
-  "totalNetBuy12m": -132660.31
- },
- {
-  "id": "CRESUDINC-ElsztainAlejandroGustavo",
-  "name": "Elsztain Alejandro Gustavo",
-  "type": "insider",
-  "title": "Director",
-  "company": "CRESUD INC",
-  "holdings": [
-   {
-    "stockCode": "CRESY",
-    "stockName": "CRESUD INC",
-    "quantity": 1234337
-   }
-  ],
-  "totalNetBuy12m": 521345.7621
- },
- {
   "id": "BrasilAgro-BrazilianAgriculturalRealEstateCo-ElsztainAlejandroGustavo",
   "name": "Elsztain Alejandro Gustavo",
   "type": "insider",
@@ -16211,21 +19304,6 @@
    }
   ],
   "totalNetBuy12m": -22350
- },
- {
-  "id": "SHOULDERINNOVATIONS,INC.-AhearnMatthewFraser",
-  "name": "Ahearn Matthew Fraser",
-  "type": "insider",
-  "title": "Chief Operating Officer",
-  "company": "SHOULDER INNOVATIONS, INC.",
-  "holdings": [
-   {
-    "stockCode": "SI",
-    "stockName": "SHOULDER INNOVATIONS, INC.",
-    "quantity": 266676
-   }
-  ],
-  "totalNetBuy12m": -480205.40760000004
  },
  {
   "id": "OREILLYAUTOMOTIVEINC-ODEMSRAMONPARISES",
@@ -16511,21 +19589,6 @@
    }
   ],
   "totalNetBuy12m": -10380.98
- },
- {
-  "id": "AristaNetworks,Inc.-UllalJayshree",
-  "name": "Ullal Jayshree",
-  "type": "insider",
-  "title": "CEO and Chairperson",
-  "company": "Arista Networks, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ANET",
-    "stockName": "Arista Networks, Inc.",
-    "quantity": 5101180
-   }
-  ],
-  "totalNetBuy12m": -511794111.5791
  },
  {
   "id": "ELLSWORTHGROWTH&INCOMEFUNDLTD-SabaCapitalManagement,L.P.",
@@ -17668,21 +20731,6 @@
   "totalNetBuy12m": -39694.2129
  },
  {
-  "id": "RocketLabCorp-RicupatiAgostino",
-  "name": "Ricupati Agostino",
-  "type": "insider",
-  "title": "VP Corp Controller & CAO",
-  "company": "Rocket Lab Corp",
-  "holdings": [
-   {
-    "stockCode": "RKLB",
-    "stockName": "Rocket Lab Corp",
-    "quantity": 26913
-   }
-  ],
-  "totalNetBuy12m": -78063.249
- },
- {
   "id": "RocketLabCorp-ClevengerMarvinBradford",
   "name": "Clevenger Marvin Bradford",
   "type": "insider",
@@ -18163,21 +21211,6 @@
   "totalNetBuy12m": -5610523.143
  },
  {
-  "id": "ANIPHARMACEUTICALSINC-LeonardMatthewJ",
-  "name": "Leonard Matthew J",
-  "type": "insider",
-  "title": "Director",
-  "company": "ANI PHARMACEUTICALS INC",
-  "holdings": [
-   {
-    "stockCode": "ANIP",
-    "stockName": "ANI PHARMACEUTICALS INC",
-    "quantity": 11121
-   }
-  ],
-  "totalNetBuy12m": -141064
- },
- {
   "id": "VERIZONCOMMUNICATIONSINC-MaladyKyle",
   "name": "Malady Kyle",
   "type": "insider",
@@ -18386,21 +21419,6 @@
    }
   ],
   "totalNetBuy12m": -2234400
- },
- {
-  "id": "EyePoint,Inc.-DukerJayS.",
-  "name": "Duker Jay S.",
-  "type": "insider",
-  "title": "President and CEO",
-  "company": "EyePoint, Inc.",
-  "holdings": [
-   {
-    "stockCode": "EYPT",
-    "stockName": "EyePoint, Inc.",
-    "quantity": 146156
-   }
-  ],
-  "totalNetBuy12m": -16291.147500000001
  },
  {
   "id": "BungeGlobalSA-ZenukMarkN",
@@ -19113,36 +22131,6 @@
   "totalNetBuy12m": 1625150
  },
  {
-  "id": "VISAINC.-FabaraPaulD",
-  "name": "Fabara Paul D",
-  "type": "insider",
-  "title": "CHIEF RISK & CLIENT SVCS OFC",
-  "company": "VISA INC.",
-  "holdings": [
-   {
-    "stockCode": "V",
-    "stockName": "VISA INC.",
-    "quantity": 33913
-   }
-  ],
-  "totalNetBuy12m": -2377077.09
- },
- {
-  "id": "VISAINC.-TanejaRajat",
-  "name": "Taneja Rajat",
-  "type": "insider",
-  "title": "PRESIDENT, TECHNOLOGY",
-  "company": "VISA INC.",
-  "holdings": [
-   {
-    "stockCode": "V",
-    "stockName": "VISA INC.",
-    "quantity": 232112
-   }
-  ],
-  "totalNetBuy12m": -38304492.9176
- },
- {
   "id": "BluerockPrivateRealEstateFund-MacDonaldRyanS",
   "name": "MacDonald Ryan S",
   "type": "insider",
@@ -19426,21 +22414,6 @@
    }
   ],
   "totalNetBuy12m": -79286.19309999999
- },
- {
-  "id": "VirtuixHoldingsInc.-GoetgelukJanRoger",
-  "name": "Goetgeluk Jan Roger",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Virtuix Holdings Inc.",
-  "holdings": [
-   {
-    "stockCode": "VTIX",
-    "stockName": "Virtuix Holdings Inc.",
-    "quantity": 4032915
-   }
-  ],
-  "totalNetBuy12m": 58388
  },
  {
   "id": "MEDIFASTINC-KiaiParsa",
@@ -19863,21 +22836,6 @@
   "totalNetBuy12m": -405626.44999999995
  },
  {
-  "id": "GAIA,INC-SutherlandPaulHoward",
-  "name": "Sutherland Paul Howard",
-  "type": "insider",
-  "title": "Director",
-  "company": "GAIA, INC",
-  "holdings": [
-   {
-    "stockCode": "GAIA",
-    "stockName": "GAIA, INC",
-    "quantity": 438573
-   }
-  ],
-  "totalNetBuy12m": 46922.178
- },
- {
   "id": "VistanceNetworks,Inc.-BowenKristaR.",
   "name": "Bowen Krista R.",
   "type": "insider",
@@ -20206,21 +23164,6 @@
    }
   ],
   "totalNetBuy12m": 30819.75
- },
- {
-  "id": "CHARLESRIVERLABORATORIESINTERNATIONAL,INC.-GirshickBirgit",
-  "name": "Girshick Birgit",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-  "holdings": [
-   {
-    "stockCode": "CRL",
-    "stockName": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-    "quantity": 42513
-   }
-  ],
-  "totalNetBuy12m": -4530052.5
  },
  {
   "id": "NOVANTAINC-WilsonFrankAnders",
@@ -21243,21 +24186,6 @@
   "totalNetBuy12m": 97228.5741
  },
  {
-  "id": "DoorDash,Inc.-InukondaRavi",
-  "name": "Inukonda Ravi",
-  "type": "insider",
-  "title": "CHIEF FINANCIAL OFFICER",
-  "company": "DoorDash, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DASH",
-    "stockName": "DoorDash, Inc.",
-    "quantity": 253460
-   }
-  ],
-  "totalNetBuy12m": -11414512.077
- },
- {
   "id": "GroveCollaborativeHoldings,Inc.-KarpJasonH.",
   "name": "Karp Jason H.",
   "type": "insider",
@@ -21301,21 +24229,6 @@
    }
   ],
   "totalNetBuy12m": -3832541.4790000003
- },
- {
-  "id": "DoorDash,Inc.-TangStanley",
-  "name": "Tang Stanley",
-  "type": "insider",
-  "title": "Director",
-  "company": "DoorDash, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DASH",
-    "stockName": "DoorDash, Inc.",
-    "quantity": 40218
-   }
-  ],
-  "totalNetBuy12m": -51189980.036
  },
  {
   "id": "DoorDash,Inc.-FangAndy",
@@ -21678,21 +24591,6 @@
   "totalNetBuy12m": -622060.16
  },
  {
-  "id": "TalenEnergyCorp-PlagensAnthonyJ",
-  "name": "Plagens Anthony J",
-  "type": "insider",
-  "title": "SVP & Chief Accounting Officer",
-  "company": "Talen Energy Corp",
-  "holdings": [
-   {
-    "stockCode": "TLN",
-    "stockName": "Talen Energy Corp",
-    "quantity": 5000
-   }
-  ],
-  "totalNetBuy12m": -685921.48
- },
- {
   "id": "INTUITINC.-DALZELLRICHARDL",
   "name": "DALZELL RICHARD L",
   "type": "insider",
@@ -22021,21 +24919,6 @@
    }
   ],
   "totalNetBuy12m": 32125
- },
- {
-  "id": "Datadog,Inc.-Le-QuocAlexis",
-  "name": "Le-Quoc Alexis",
-  "type": "insider",
-  "title": "Chief Technology Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 553029
-   }
-  ],
-  "totalNetBuy12m": -94583181.5758
  },
  {
   "id": "AMAZONCOMINC-ZapolskyDavid",
@@ -22426,21 +25309,6 @@
    }
   ],
   "totalNetBuy12m": -10307043.8035
- },
- {
-  "id": "Cloudflare,Inc.-LedbetterCarl",
-  "name": "Ledbetter Carl",
-  "type": "insider",
-  "title": "Director",
-  "company": "Cloudflare, Inc.",
-  "holdings": [
-   {
-    "stockCode": "NET",
-    "stockName": "Cloudflare, Inc.",
-    "quantity": 887773
-   }
-  ],
-  "totalNetBuy12m": -7694820.571900001
  },
  {
   "id": "SpectrumBrandsHoldings,Inc.-MauraDavidM",
@@ -22906,21 +25774,6 @@
    }
   ],
   "totalNetBuy12m": -1079842.5040000002
- },
- {
-  "id": "FINANCIALINSTITUTIONSINC-HOLLIDAYSUSANR",
-  "name": "HOLLIDAY SUSAN R",
-  "type": "insider",
-  "title": "Director",
-  "company": "FINANCIAL INSTITUTIONS INC",
-  "holdings": [
-   {
-    "stockCode": "FISI",
-    "stockName": "FINANCIAL INSTITUTIONS INC",
-    "quantity": 42178
-   }
-  ],
-  "totalNetBuy12m": 38775
  },
  {
   "id": "FLYEXCLUSIVEINC.-GarnerBradleyG",
@@ -25863,21 +28716,6 @@
   "totalNetBuy12m": 120000
  },
  {
-  "id": "EmbassyBancorp,Inc.-LobachDavidMJr",
-  "name": "Lobach David M Jr",
-  "type": "insider",
-  "title": "Chairman, President and CEO",
-  "company": "Embassy Bancorp, Inc.",
-  "holdings": [
-   {
-    "stockCode": "EMYB",
-    "stockName": "Embassy Bancorp, Inc.",
-    "quantity": 374531.2475
-   }
-  ],
-  "totalNetBuy12m": 57163.04
- },
- {
   "id": "TWINDISCINC-GiesselmanJanetPlaut",
   "name": "Giesselman Janet Plaut",
   "type": "insider",
@@ -26403,21 +29241,6 @@
   "totalNetBuy12m": 1380172.5
  },
  {
-  "id": "RedViolet,Inc.-DELLJEFFREYALAN",
-  "name": "DELL JEFFREY ALAN",
-  "type": "insider",
-  "title": "Chief Information Officer",
-  "company": "Red Violet, Inc.",
-  "holdings": [
-   {
-    "stockCode": "RDVT",
-    "stockName": "Red Violet, Inc.",
-    "quantity": 152679
-   }
-  ],
-  "totalNetBuy12m": -666052.1199999999
- },
- {
   "id": "U-HaulHoldingCo/NV/-SHOENMARKV",
   "name": "SHOEN MARK V",
   "type": "insider",
@@ -26431,21 +29254,6 @@
    }
   ],
   "totalNetBuy12m": -21184902.1006
- },
- {
-  "id": "VTEX-NaranjoAlvarezSantiago",
-  "name": "Naranjo Alvarez Santiago",
-  "type": "insider",
-  "title": "Chief Revenue Officer",
-  "company": "VTEX",
-  "holdings": [
-   {
-    "stockCode": "VTEX",
-    "stockName": "VTEX",
-    "quantity": 189506
-   }
-  ],
-  "totalNetBuy12m": -236008.15
  },
  {
   "id": "FirstAmericanFinancialCorp-GILYARDREGINALDHAROLD",
@@ -28281,21 +31089,6 @@
   "totalNetBuy12m": 2060165.49
  },
  {
-  "id": "Bakkt,Inc.-BaesNicholas",
-  "name": "Baes Nicholas",
-  "type": "insider",
-  "title": "Chief Operating Officer",
-  "company": "Bakkt, Inc.",
-  "holdings": [
-   {
-    "stockCode": "BKKT",
-    "stockName": "Bakkt, Inc.",
-    "quantity": 104103
-   }
-  ],
-  "totalNetBuy12m": -30171.67
- },
- {
   "id": "InstalledBuildingProducts,Inc.-THOMASMICHAELH",
   "name": "THOMAS MICHAEL H",
   "type": "insider",
@@ -28639,21 +31432,6 @@
    }
   ],
   "totalNetBuy12m": 10011.08
- },
- {
-  "id": "ClickHoldingsLtd.-ChanChunSing",
-  "name": "Chan Chun Sing",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Click Holdings Ltd.",
-  "holdings": [
-   {
-    "stockCode": "CLIK",
-    "stockName": "Click Holdings Ltd.",
-    "quantity": 4611000
-   }
-  ],
-  "totalNetBuy12m": 113725.26199999999
  },
  {
   "id": "VIVOSINC-KorenkoMichaelK",
@@ -29856,51 +32634,6 @@
   "totalNetBuy12m": -223882.61969999998
  },
  {
-  "id": "SELLASLifeSciencesGroup,Inc.-BurnsJohnThomas",
-  "name": "Burns John Thomas",
-  "type": "insider",
-  "title": "CFO",
-  "company": "SELLAS Life Sciences Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SLS",
-    "stockName": "SELLAS Life Sciences Group, Inc.",
-    "quantity": 558893
-   }
-  ],
-  "totalNetBuy12m": -73470.918
- },
- {
-  "id": "SELLASLifeSciencesGroup,Inc.-CICICDRAGAN",
-  "name": "CICIC DRAGAN",
-  "type": "insider",
-  "title": "SVP, Chief Development Officer",
-  "company": "SELLAS Life Sciences Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SLS",
-    "stockName": "SELLAS Life Sciences Group, Inc.",
-    "quantity": 557361
-   }
-  ],
-  "totalNetBuy12m": -132961.074
- },
- {
-  "id": "SELLASLifeSciencesGroup,Inc.-StergiouAngelosM.",
-  "name": "Stergiou Angelos M.",
-  "type": "insider",
-  "title": "President and CEO",
-  "company": "SELLAS Life Sciences Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SLS",
-    "stockName": "SELLAS Life Sciences Group, Inc.",
-    "quantity": 1734896
-   }
-  ],
-  "totalNetBuy12m": -510249.868
- },
- {
   "id": "NetPowerInc.-HorstmanMarc",
   "name": "Horstman Marc",
   "type": "insider",
@@ -30552,21 +33285,6 @@
   "totalNetBuy12m": -274350
  },
  {
-  "id": "PayPalHoldings,Inc.-KereereSuzan",
-  "name": "Kereere Suzan",
-  "type": "insider",
-  "title": "President, Global Markets",
-  "company": "PayPal Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "PYPL",
-    "stockName": "PayPal Holdings, Inc.",
-    "quantity": 31783
-   }
-  ],
-  "totalNetBuy12m": -683226.5257
- },
- {
   "id": "Braze,Inc.-MalikPankaj",
   "name": "Malik Pankaj",
   "type": "insider",
@@ -30610,21 +33328,6 @@
    }
   ],
   "totalNetBuy12m": -473680.4
- },
- {
-  "id": "SailPoint,Inc.-HAGANJAMESMALCOLM",
-  "name": "HAGAN JAMES MALCOLM",
-  "type": "insider",
-  "title": "Director",
-  "company": "SailPoint, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SAIL",
-    "stockName": "SailPoint, Inc.",
-    "quantity": 94125
-   }
-  ],
-  "totalNetBuy12m": -189225
  },
  {
   "id": "RobinhoodMarkets,Inc.-BhattBaiju",
@@ -33997,21 +36700,6 @@
    }
   ],
   "totalNetBuy12m": 2835
- },
- {
-  "id": "Moderna,Inc.-HogeStephen",
-  "name": "Hoge Stephen",
-  "type": "insider",
-  "title": "President",
-  "company": "Moderna, Inc.",
-  "holdings": [
-   {
-    "stockCode": "MRNA",
-    "stockName": "Moderna, Inc.",
-    "quantity": 1566152
-   }
-  ],
-  "totalNetBuy12m": -45604976.94
  },
  {
   "id": "InternationalSeaways,Inc.-ZabrockyLoisK",
@@ -37914,21 +40602,6 @@
   "totalNetBuy12m": -280635
  },
  {
-  "id": "RiminiStreet,Inc.-MaddockKevin",
-  "name": "Maddock Kevin",
-  "type": "insider",
-  "title": "EVP,ChiefRecurringRev.Officer",
-  "company": "Rimini Street, Inc.",
-  "holdings": [
-   {
-    "stockCode": "RMNI",
-    "stockName": "Rimini Street, Inc.",
-    "quantity": 193534
-   }
-  ],
-  "totalNetBuy12m": -116894.704
- },
- {
   "id": "TargetHospitalityCorp.-PATENAUDEPAMELAH.",
   "name": "PATENAUDE PAMELA H.",
   "type": "insider",
@@ -40650,36 +43323,6 @@
   "totalNetBuy12m": -780977.45
  },
  {
-  "id": "ConcentraGroupHoldingsParent,Inc.-GilbertGregM.",
-  "name": "Gilbert Greg M.",
-  "type": "insider",
-  "title": "See Remarks",
-  "company": "Concentra Group Holdings Parent, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CON",
-    "stockName": "Concentra Group Holdings Parent, Inc.",
-    "quantity": 130640
-   }
-  ],
-  "totalNetBuy12m": -780522.6
- },
- {
-  "id": "LifeStanceHealthGroup,Inc.-TPGGPA,LLC외2인",
-  "name": "TPG GP A, LLC 외 2인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "LifeStance Health Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "LFST",
-    "stockName": "LifeStance Health Group, Inc.",
-    "quantity": 98101407
-   }
-  ],
-  "totalNetBuy12m": -855921224.99
- },
- {
   "id": "AuraBiosciences,Inc.-HopkinsJanetJill",
   "name": "Hopkins Janet Jill",
   "type": "insider",
@@ -42240,21 +44883,6 @@
   "totalNetBuy12m": -414634.9924
  },
  {
-  "id": "Septerna,Inc.-FinerJeffrey",
-  "name": "Finer Jeffrey",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Septerna, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SEPN",
-    "stockName": "Septerna, Inc.",
-    "quantity": 852409
-   }
-  ],
-  "totalNetBuy12m": -807014.686
- },
- {
   "id": "BERKSHIREHATHAWAYINC-O'SullivanMichaelJ.",
   "name": "O'Sullivan Michael J.",
   "type": "insider",
@@ -42735,21 +45363,6 @@
   "totalNetBuy12m": -2052120
  },
  {
-  "id": "AMASSBRANDS-LewisMichaelV",
-  "name": "Lewis Michael V",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "AMASS BRANDS",
-  "holdings": [
-   {
-    "stockCode": "AMSS",
-    "stockName": "AMASS BRANDS",
-    "quantity": 1894656
-   }
-  ],
-  "totalNetBuy12m": -1972179.0300000003
- },
- {
   "id": "ClearBridgeEnergyMidstreamOpportunityFundInc.-PRUDENTIALFINANCIALINC외1인",
   "name": "PRUDENTIAL FINANCIAL INC 외 1인",
   "type": "insider",
@@ -42763,36 +45376,6 @@
    }
   ],
   "totalNetBuy12m": 35000000
- },
- {
-  "id": "ClaritevCorp-ARESMANAGEMENTLLC외3인",
-  "name": "ARES MANAGEMENT LLC 외 3인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Claritev Corp",
-  "holdings": [
-   {
-    "stockCode": "CTEV",
-    "stockName": "Claritev Corp",
-    "quantity": 1913105
-   }
-  ],
-  "totalNetBuy12m": 5004138.0772
- },
- {
-  "id": "ClaritevCorp-ARESMANAGEMENTLLC외7인",
-  "name": "ARES MANAGEMENT LLC 외 7인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Claritev Corp",
-  "holdings": [
-   {
-    "stockCode": "CTEV",
-    "stockName": "Claritev Corp",
-    "quantity": 1913105
-   }
-  ],
-  "totalNetBuy12m": 5004138.0772
  },
  {
   "id": "DEEPFISSION,INC.-GoldmanTepperLeslie",
@@ -43896,36 +46479,6 @@
   "totalNetBuy12m": -96611.58
  },
  {
-  "id": "EditasMedicine,Inc.-O'NeillGilmoreNeil",
-  "name": "O'Neill Gilmore Neil",
-  "type": "insider",
-  "title": "CEO",
-  "company": "Editas Medicine, Inc.",
-  "holdings": [
-   {
-    "stockCode": "EDIT",
-    "stockName": "Editas Medicine, Inc.",
-    "quantity": 243189
-   }
-  ],
-  "totalNetBuy12m": -66684.25480000001
- },
- {
-  "id": "EditasMedicine,Inc.-BurklyLinda",
-  "name": "Burkly Linda",
-  "type": "insider",
-  "title": "EVP, CHIEF SCIENTIFIC OFFICER",
-  "company": "Editas Medicine, Inc.",
-  "holdings": [
-   {
-    "stockCode": "EDIT",
-    "stockName": "Editas Medicine, Inc.",
-    "quantity": 62369
-   }
-  ],
-  "totalNetBuy12m": -34185.851800000004
- },
- {
   "id": "MOLINAHEALTHCARE,INC.-SchapiroRichardM",
   "name": "Schapiro Richard M",
   "type": "insider",
@@ -44239,21 +46792,6 @@
    }
   ],
   "totalNetBuy12m": -229692.615
- },
- {
-  "id": "Sinclair,Inc.-WeisbordRobert",
-  "name": "Weisbord Robert",
-  "type": "insider",
-  "title": "COO & President of Local Media",
-  "company": "Sinclair, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SBGI",
-    "stockName": "Sinclair, Inc.",
-    "quantity": 369112
-   }
-  ],
-  "totalNetBuy12m": -150173
  },
  {
   "id": "Compass,Inc.-ReffkinRobertL.",
@@ -44931,21 +47469,6 @@
   "totalNetBuy12m": 0
  },
  {
-  "id": "NEONCTECHNOLOGIESHOLDINGS,INC.-HeshmatpourAmirF",
-  "name": "Heshmatpour Amir F",
-  "type": "insider",
-  "title": "CEO, President",
-  "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-  "holdings": [
-   {
-    "stockCode": "NTHI",
-    "stockName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-    "quantity": 3084000
-   }
-  ],
-  "totalNetBuy12m": 1132965.3
- },
- {
   "id": "Frontdoor,Inc.-COBBWILLIAMC",
   "name": "COBB WILLIAM C",
   "type": "insider",
@@ -45064,21 +47587,6 @@
    }
   ],
   "totalNetBuy12m": -450608
- },
- {
-  "id": "Septerna,Inc.-EzekowitzAlan",
-  "name": "Ezekowitz Alan",
-  "type": "insider",
-  "title": "Director",
-  "company": "Septerna, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SEPN",
-    "stockName": "Septerna, Inc.",
-    "quantity": 110481
-   }
-  ],
-  "totalNetBuy12m": -3934363.253
  },
  {
   "id": "KALTURAINC-NEXUSINDIACAPITALIILP외2인",
@@ -46303,21 +48811,6 @@
    }
   ],
   "totalNetBuy12m": -71814.93
- },
- {
-  "id": "VestaRealEstateCorporation,S.A.B.deC.V.-BerhoCarranzaDiego",
-  "name": "Berho Carranza Diego",
-  "type": "insider",
-  "title": "Chief Portfolio Officer",
-  "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
-  "holdings": [
-   {
-    "stockCode": "VTMX",
-    "stockName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
-    "quantity": 1715475
-   }
-  ],
-  "totalNetBuy12m": -906079.72
  },
  {
   "id": "VestaRealEstateCorporation,S.A.B.deC.V.-SOTTILACHUTEGUIJUANFELIPE",
@@ -50610,21 +53103,6 @@
   "totalNetBuy12m": -5043244.05744
  },
  {
-  "id": "GARTNERINC-GenoveseYvonne",
-  "name": "Genovese Yvonne",
-  "type": "insider",
-  "title": "EVP, Bus. & Tech. Insights",
-  "company": "GARTNER INC",
-  "holdings": [
-   {
-    "stockCode": "IT",
-    "stockName": "GARTNER INC",
-    "quantity": 6208
-   }
-  ],
-  "totalNetBuy12m": -328740.4432
- },
- {
   "id": "STATESTREETCORP-HorganKathrynM",
   "name": "Horgan Kathryn M",
   "type": "insider",
@@ -51663,21 +54141,6 @@
   "totalNetBuy12m": 572.24
  },
  {
-  "id": "JFrogLtd-ShlomiBenHaim",
-  "name": "Shlomi Ben Haim",
-  "type": "insider",
-  "title": "CHIEF EXECUTIVE OFFICER",
-  "company": "JFrog Ltd",
-  "holdings": [
-   {
-    "stockCode": "FROG",
-    "stockName": "JFrog Ltd",
-    "quantity": 4576937
-   }
-  ],
-  "totalNetBuy12m": -11559719.760000002
- },
- {
   "id": "KeelInfrastructureCorp.-HofmeisterEdith",
   "name": "Hofmeister Edith",
   "type": "insider",
@@ -51946,21 +54409,6 @@
    }
   ],
   "totalNetBuy12m": 42639
- },
- {
-  "id": "PhioPharmaceuticalsCorp.-BittermanRobertJ",
-  "name": "Bitterman Robert J",
-  "type": "insider",
-  "title": "Chairman, Pres. & CEO",
-  "company": "Phio Pharmaceuticals Corp.",
-  "holdings": [
-   {
-    "stockCode": "PHIO",
-    "stockName": "Phio Pharmaceuticals Corp.",
-    "quantity": 431421
-   }
-  ],
-  "totalNetBuy12m": 33157.8
  },
  {
   "id": "MotorolaSolutions,Inc.-MOLLOYJOHNP",
@@ -55322,21 +57770,6 @@
   "totalNetBuy12m": 115200
  },
  {
-  "id": "AsteraLabs,Inc.-DyckerhoffStefanA",
-  "name": "Dyckerhoff Stefan A",
-  "type": "insider",
-  "title": "Director",
-  "company": "Astera Labs, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ALAB",
-    "stockName": "Astera Labs, Inc.",
-    "quantity": 56437
-   }
-  ],
-  "totalNetBuy12m": -14677127.54
- },
- {
   "id": "CALIX,INC-RussoCarl",
   "name": "Russo Carl",
   "type": "insider",
@@ -56690,21 +59123,6 @@
   "totalNetBuy12m": -148636.11500000002
  },
  {
-  "id": "ChimeFinancial,Inc.-KingRyanA",
-  "name": "King Ryan A",
-  "type": "insider",
-  "title": "Co-Founder",
-  "company": "Chime Financial, Inc.",
-  "holdings": [
-   {
-    "stockCode": "CHYM",
-    "stockName": "Chime Financial, Inc.",
-    "quantity": 375000
-   }
-  ],
-  "totalNetBuy12m": -16656544.6434
- },
- {
   "id": "SHERWINWILLIAMSCO-LangJamesP.",
   "name": "Lang James P.",
   "type": "insider",
@@ -56943,21 +59361,6 @@
    }
   ],
   "totalNetBuy12m": -2212115.79
- },
- {
-  "id": "908DevicesInc.-BrownChristopherD.",
-  "name": "Brown Christopher D.",
-  "type": "insider",
-  "title": "Director",
-  "company": "908 Devices Inc.",
-  "holdings": [
-   {
-    "stockCode": "MASS",
-    "stockName": "908 Devices Inc.",
-    "quantity": 823359
-   }
-  ],
-  "totalNetBuy12m": -1334805.6
  },
  {
   "id": "NXPSemiconductorsN.V.-FoxxAnthonyR",
@@ -58820,21 +61223,6 @@
   "totalNetBuy12m": -107300
  },
  {
-  "id": "MIAMIINTERNATIONALHOLDINGS,INC.-SchaferDouglasM.JR",
-  "name": "Schafer Douglas M. JR",
-  "type": "insider",
-  "title": "EVP and CIO",
-  "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
-  "holdings": [
-   {
-    "stockCode": "MIAX",
-    "stockName": "MIAMI INTERNATIONAL HOLDINGS, INC.",
-    "quantity": 435414
-   }
-  ],
-  "totalNetBuy12m": -7394000
- },
- {
   "id": "MatadorResourcesCo-ColodneyBenjaminT",
   "name": "Colodney Benjamin T",
   "type": "insider",
@@ -59613,21 +62001,6 @@
    }
   ],
   "totalNetBuy12m": -1184230
- },
- {
-  "id": "RushStreetInteractive,Inc.-SauersKyle",
-  "name": "Sauers Kyle",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Rush Street Interactive, Inc.",
-  "holdings": [
-   {
-    "stockCode": "RSI",
-    "stockName": "Rush Street Interactive, Inc.",
-    "quantity": 629526
-   }
-  ],
-  "totalNetBuy12m": -1966960
  },
  {
   "id": "ZoomCommunications,Inc.-YuanEricS.",
@@ -61040,21 +63413,6 @@
   "totalNetBuy12m": -1350997.9000000004
  },
  {
-  "id": "MIAMIINTERNATIONALHOLDINGS,INC.-ComlyBarbaraJ.",
-  "name": "Comly Barbara J.",
-  "type": "insider",
-  "title": "EVP, GC & Corporate Secretary",
-  "company": "MIAMI INTERNATIONAL HOLDINGS, INC.",
-  "holdings": [
-   {
-    "stockCode": "MIAX",
-    "stockName": "MIAMI INTERNATIONAL HOLDINGS, INC.",
-    "quantity": 927429
-   }
-  ],
-  "totalNetBuy12m": -7045362.779999999
- },
- {
   "id": "C&FFINANCIALCORP-FoxMarkA",
   "name": "Fox Mark A",
   "type": "insider",
@@ -61685,21 +64043,6 @@
   "totalNetBuy12m": -7317433.1438
  },
  {
-  "id": "Rubrik,Inc.-WassenaarYvonne",
-  "name": "Wassenaar Yvonne",
-  "type": "insider",
-  "title": "Director",
-  "company": "Rubrik, Inc.",
-  "holdings": [
-   {
-    "stockCode": "RBRK",
-    "stockName": "Rubrik, Inc.",
-    "quantity": 3917
-   }
-  ],
-  "totalNetBuy12m": -288493.73
- },
- {
   "id": "RobinhoodMarkets,Inc.-BazzanoDara",
   "name": "Bazzano Dara",
   "type": "insider",
@@ -61833,21 +64176,6 @@
    }
   ],
   "totalNetBuy12m": -2820580.9786
- },
- {
-  "id": "ArcutisBiotherapeutics,Inc.-BurnettPatrick",
-  "name": "Burnett Patrick",
-  "type": "insider",
-  "title": "EVP, Chief Medical Officer",
-  "company": "Arcutis Biotherapeutics, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ARQT",
-    "stockName": "Arcutis Biotherapeutics, Inc.",
-    "quantity": 119289
-   }
-  ],
-  "totalNetBuy12m": -495704.5002
  },
  {
   "id": "ArcutisBiotherapeutics,Inc.-WatanabeTodd",
@@ -61998,21 +64326,6 @@
    }
   ],
   "totalNetBuy12m": 1669736.8
- },
- {
-  "id": "Intapp,Inc.-JampolThad",
-  "name": "Jampol Thad",
-  "type": "insider",
-  "title": "Chief Product Officer",
-  "company": "Intapp, Inc.",
-  "holdings": [
-   {
-    "stockCode": "INTA",
-    "stockName": "Intapp, Inc.",
-    "quantity": 914107
-   }
-  ],
-  "totalNetBuy12m": -1639437.4296
  },
  {
   "id": "BJ'sWholesaleClubHoldings,Inc.-FeliceLauraL.",
@@ -62598,21 +64911,6 @@
    }
   ],
   "totalNetBuy12m": 250580
- },
- {
-  "id": "WORLDKINECTCORP-KASBARMICHAELJ",
-  "name": "KASBAR MICHAEL J",
-  "type": "insider",
-  "title": "Executive Chairman",
-  "company": "WORLD KINECT CORP",
-  "holdings": [
-   {
-    "stockCode": "WKC",
-    "stockName": "WORLD KINECT CORP",
-    "quantity": 976450
-   }
-  ],
-  "totalNetBuy12m": -1468903.2912
  },
  {
   "id": "UPBOUNDGROUP,INC.-MARINOGLENNP",
@@ -64184,21 +66482,6 @@
   "totalNetBuy12m": -529942
  },
  {
-  "id": "Alkermesplc.-GaffinDavidJoseph",
-  "name": "Gaffin David Joseph",
-  "type": "insider",
-  "title": "EVP, CLO, Alkermes, Inc.",
-  "company": "Alkermes plc.",
-  "holdings": [
-   {
-    "stockCode": "ALKS",
-    "stockName": "Alkermes plc.",
-    "quantity": 225456
-   }
-  ],
-  "totalNetBuy12m": -373875.03
- },
- {
   "id": "CarGurus,Inc.-ZalesSamuel",
   "name": "Zales Samuel",
   "type": "insider",
@@ -64227,21 +66510,6 @@
    }
   ],
   "totalNetBuy12m": -483036.38
- },
- {
-  "id": "MARAHoldings,Inc.-ThielFrederickG",
-  "name": "Thiel Frederick G",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "MARA Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "MARA",
-    "stockName": "MARA Holdings, Inc.",
-    "quantity": 4335697
-   }
-  ],
-  "totalNetBuy12m": -1063618.35
  },
  {
   "id": "Fortinet,Inc.-XieKen",
@@ -65864,21 +68132,6 @@
   "totalNetBuy12m": 408600
  },
  {
-  "id": "StarEquityHoldings,Inc.-EberweinJeffreyE.",
-  "name": "Eberwein Jeffrey E.",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Star Equity Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "STRR",
-    "stockName": "Star Equity Holdings, Inc.",
-    "quantity": 764937
-   }
-  ],
-  "totalNetBuy12m": -144655.97999999998
- },
- {
   "id": "WasteConnections,Inc.-BlackMatthewStephen",
   "name": "Black Matthew Stephen",
   "type": "insider",
@@ -66645,36 +68898,6 @@
    }
   ],
   "totalNetBuy12m": -604023.01
- },
- {
-  "id": "PayPalHoldings,Inc.-KellerFrank",
-  "name": "Keller Frank",
-  "type": "insider",
-  "title": "Pres., Checkout Sol. & PayPal",
-  "company": "PayPal Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "PYPL",
-    "stockName": "PayPal Holdings, Inc.",
-    "quantity": 41567
-   }
-  ],
-  "totalNetBuy12m": -338716.01649999997
- },
- {
-  "id": "PorchGroup,Inc.-TabakShawn",
-  "name": "Tabak Shawn",
-  "type": "insider",
-  "title": "CHIEF FINANCIAL OFFICER",
-  "company": "Porch Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "PRCH",
-    "stockName": "Porch Group, Inc.",
-    "quantity": 215495
-   }
-  ],
-  "totalNetBuy12m": -1198191.5164
  },
  {
   "id": "PorchGroup,Inc.-KellSeanDavis",
@@ -67587,21 +69810,6 @@
    }
   ],
   "totalNetBuy12m": -618542.3200000001
- },
- {
-  "id": "RADWARELTD-GoldriechRivkah",
-  "name": "Goldriech Rivkah",
-  "type": "insider",
-  "title": "Chief People Officer",
-  "company": "RADWARE LTD",
-  "holdings": [
-   {
-    "stockCode": "RDWR",
-    "stockName": "RADWARE LTD",
-    "quantity": 35814
-   }
-  ],
-  "totalNetBuy12m": -990029.0094
  },
  {
   "id": "RADWARELTD-AvivDavidMeleh",
@@ -72192,21 +74400,6 @@
    }
   ],
   "totalNetBuy12m": -1080579.7352
- },
- {
-  "id": "MastechDigital,Inc.-SHAWSTEVENA",
-  "name": "SHAW STEVEN A",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Mastech Digital, Inc.",
-  "holdings": [
-   {
-    "stockCode": "MHH",
-    "stockName": "Mastech Digital, Inc.",
-    "quantity": 55000
-   }
-  ],
-  "totalNetBuy12m": 67376
  },
  {
   "id": "FBFinancialCorp-INGRAMORRINHII",
@@ -77900,21 +80093,6 @@
   "totalNetBuy12m": -13549062.61
  },
  {
-  "id": "SailPoint,Inc.-MillsMatt",
-  "name": "Mills Matt",
-  "type": "insider",
-  "title": "President",
-  "company": "SailPoint, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SAIL",
-    "stockName": "SailPoint, Inc.",
-    "quantity": 2339695
-   }
-  ],
-  "totalNetBuy12m": -1614672.2177000002
- },
- {
   "id": "SailPoint,Inc.-McClainMarkD.",
   "name": "McClain Mark D.",
   "type": "insider",
@@ -77958,21 +80136,6 @@
    }
   ],
   "totalNetBuy12m": -985396.7321999999
- },
- {
-  "id": "Life360,Inc.-HaroAlex",
-  "name": "Haro Alex",
-  "type": "insider",
-  "title": "Director",
-  "company": "Life360, Inc.",
-  "holdings": [
-   {
-    "stockCode": "LIF",
-    "stockName": "Life360, Inc.",
-    "quantity": 1060303
-   }
-  ],
-  "totalNetBuy12m": -4116061.4
  },
  {
   "id": "Neuraxis,INC-CarricoBrianAllen",
@@ -78078,21 +80241,6 @@
    }
   ],
   "totalNetBuy12m": -2056921.02
- },
- {
-  "id": "SailPoint,Inc.-CAROLANBRIAN",
-  "name": "CAROLAN BRIAN",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "SailPoint, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SAIL",
-    "stockName": "SailPoint, Inc.",
-    "quantity": 1682474
-   }
-  ],
-  "totalNetBuy12m": -1622171.1143000002
  },
  {
   "id": "DARDENRESTAURANTSINC-MartinMelvinJohn",
@@ -81665,21 +83813,6 @@
   "totalNetBuy12m": -1830489.2444
  },
  {
-  "id": "OpusGenetics,Inc.-FoundationFightingBlindnessRetinalDegenerationFund외1인",
-  "name": "Foundation Fighting Blindness Retinal Degeneration Fund 외 1인",
-  "type": "insider",
-  "title": "Director",
-  "company": "Opus Genetics, Inc.",
-  "holdings": [
-   {
-    "stockCode": "IRD",
-    "stockName": "Opus Genetics, Inc.",
-    "quantity": 3236171
-   }
-  ],
-  "totalNetBuy12m": -2755980.8000000003
- },
- {
   "id": "SummitMidstreamCorp-JohnstonJamesDavid",
   "name": "Johnston James David",
   "type": "insider",
@@ -83381,21 +85514,6 @@
   "totalNetBuy12m": 47044.96
  },
  {
-  "id": "CLEANSPARK,INC.-MonnigTaylor",
-  "name": "Monnig Taylor",
-  "type": "insider",
-  "title": "CTO, COO",
-  "company": "CLEANSPARK, INC.",
-  "holdings": [
-   {
-    "stockCode": "CLSK",
-    "stockName": "CLEANSPARK, INC.",
-    "quantity": 168905
-   }
-  ],
-  "totalNetBuy12m": -435395.49409999995
- },
- {
   "id": "KESTRAMEDICALTECHNOLOGIES,LTD.-COHENRAYMONDW",
   "name": "COHEN RAYMOND W",
   "type": "insider",
@@ -84819,21 +86937,6 @@
    }
   ],
   "totalNetBuy12m": -19972776.22
- },
- {
-  "id": "PagayaTechnologiesLtd.-VieiraCory",
-  "name": "Vieira Cory",
-  "type": "insider",
-  "title": "Chief Accounting Officer",
-  "company": "Pagaya Technologies Ltd.",
-  "holdings": [
-   {
-    "stockCode": "PGY",
-    "stockName": "Pagaya Technologies Ltd.",
-    "quantity": 26833
-   }
-  ],
-  "totalNetBuy12m": -106810.04999999999
  },
  {
   "id": "PagayaTechnologiesLtd.-DASSANJIV",
@@ -87629,21 +89732,6 @@
   "totalNetBuy12m": -28549.840000000004
  },
  {
-  "id": "TechTarget,Inc.-MorelliWilliamThomas",
-  "name": "Morelli William Thomas",
-  "type": "insider",
-  "title": "President",
-  "company": "TechTarget, Inc.",
-  "holdings": [
-   {
-    "stockCode": "TTGT",
-    "stockName": "TechTarget, Inc.",
-    "quantity": 11097
-   }
-  ],
-  "totalNetBuy12m": -10505.66
- },
- {
   "id": "TechTarget,Inc.-NugentGaryJohn",
   "name": "Nugent Gary John",
   "type": "insider",
@@ -88154,21 +90242,6 @@
   "totalNetBuy12m": -587234.9375
  },
  {
-  "id": "StubHubHoldings,Inc.-IslamNayaab",
-  "name": "Islam Nayaab",
-  "type": "insider",
-  "title": "See Remarks",
-  "company": "StubHub Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "STUB",
-    "stockName": "StubHub Holdings, Inc.",
-    "quantity": 8232228
-   }
-  ],
-  "totalNetBuy12m": -3068516.8813
- },
- {
   "id": "AbacusGlobalManagement,Inc.-GanovskyMatthew",
   "name": "Ganovsky Matthew",
   "type": "insider",
@@ -88272,21 +90345,6 @@
    }
   ],
   "totalNetBuy12m": -258.7554
- },
- {
-  "id": "Datadog,Inc.-OBSTLERDAVIDM",
-  "name": "OBSTLER DAVID M",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 418067
-   }
-  ],
-  "totalNetBuy12m": -21936232.6394
  },
  {
   "id": "DUOSTECHNOLOGIESGROUP,INC.-ReckerFrankDouglas",
@@ -94907,21 +96965,6 @@
   "totalNetBuy12m": -246224.88
  },
  {
-  "id": "Datadog,Inc.-AcocellaKerry",
-  "name": "Acocella Kerry",
-  "type": "insider",
-  "title": "General Counsel and Secretary",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 120523
-   }
-  ],
-  "totalNetBuy12m": -2771681.1612
- },
- {
   "id": "NEXTNAVINC.-BlackJamesS",
   "name": "Black James S",
   "type": "insider",
@@ -96513,36 +98556,6 @@
    }
   ],
   "totalNetBuy12m": -22104.000000000004
- },
- {
-  "id": "Datadog,Inc.-WaltersSeanMichael",
-  "name": "Walters Sean Michael",
-  "type": "insider",
-  "title": "Chief Revenue Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 244845
-   }
-  ],
-  "totalNetBuy12m": -5478532.0843
- },
- {
-  "id": "Datadog,Inc.-LiYanbing",
-  "name": "Li Yanbing",
-  "type": "insider",
-  "title": "Chief Product Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 263146
-   }
-  ],
-  "totalNetBuy12m": -5195796.3258
  },
  {
   "id": "AscentSolarTechnologies,Inc.-ForrestReynoldsT.",
@@ -100358,21 +102371,6 @@
   "totalNetBuy12m": 23401.17
  },
  {
-  "id": "AN2Therapeutics,Inc.-ReadnourRobinShane",
-  "name": "Readnour Robin Shane",
-  "type": "insider",
-  "title": "Director",
-  "company": "AN2 Therapeutics, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ANTX",
-    "stockName": "AN2 Therapeutics, Inc.",
-    "quantity": 565592
-   }
-  ],
-  "totalNetBuy12m": -316700.34849999996
- },
- {
   "id": "BOXINC-LevieAaron",
   "name": "Levie Aaron",
   "type": "insider",
@@ -101507,21 +103505,6 @@
   "totalNetBuy12m": -119515.20000000001
  },
  {
-  "id": "JFrogLtd-NotmanTali",
-  "name": "Notman Tali",
-  "type": "insider",
-  "title": "CHIEF REVENUE OFFICER",
-  "company": "JFrog Ltd",
-  "holdings": [
-   {
-    "stockCode": "FROG",
-    "stockName": "JFrog Ltd",
-    "quantity": 687472
-   }
-  ],
-  "totalNetBuy12m": -3368560.2300000004
- },
- {
   "id": "HillmanSolutionsCorp.-KitzbergerAmanda",
   "name": "Kitzberger Amanda",
   "type": "insider",
@@ -101835,21 +103818,6 @@
    }
   ],
   "totalNetBuy12m": -778199.9999999999
- },
- {
-  "id": "Datadog,Inc.-PomelOlivier",
-  "name": "Pomel Olivier",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 659801
-   }
-  ],
-  "totalNetBuy12m": -83259663.92210001
  },
  {
   "id": "Arq,Inc.-SteinmetzShimon",
@@ -104510,21 +106478,6 @@
   "totalNetBuy12m": -11682.98
  },
  {
-  "id": "OscarHealth,Inc.-BaltrusVictoria",
-  "name": "Baltrus Victoria",
-  "type": "insider",
-  "title": "Chief Accounting Officer",
-  "company": "Oscar Health, Inc.",
-  "holdings": [
-   {
-    "stockCode": "OSCR",
-    "stockName": "Oscar Health, Inc.",
-    "quantity": 213631
-   }
-  ],
-  "totalNetBuy12m": -30129.1
- },
- {
   "id": "RISKIFIEDLTD.-GalEido",
   "name": "Gal Eido",
   "type": "insider",
@@ -104538,21 +106491,6 @@
    }
   ],
   "totalNetBuy12m": -971910
- },
- {
-  "id": "PayPalHoldings,Inc.-NataliChris",
-  "name": "Natali Chris",
-  "type": "insider",
-  "title": "SVP, Chief Accounting Officer",
-  "company": "PayPal Holdings, Inc.",
-  "holdings": [
-   {
-    "stockCode": "PYPL",
-    "stockName": "PayPal Holdings, Inc.",
-    "quantity": 2216
-   }
-  ],
-  "totalNetBuy12m": -107929.29999999999
  },
  {
   "id": "GameStopCorp.-ChengLawrence",
@@ -104598,36 +106536,6 @@
    }
   ],
   "totalNetBuy12m": -220712.41999999998
- },
- {
-  "id": "OscarHealth,Inc.-SchlosserMario",
-  "name": "Schlosser Mario",
-  "type": "insider",
-  "title": "Director",
-  "company": "Oscar Health, Inc.",
-  "holdings": [
-   {
-    "stockCode": "OSCR",
-    "stockName": "Oscar Health, Inc.",
-    "quantity": 1080866
-   }
-  ],
-  "totalNetBuy12m": -23810721.9
- },
- {
-  "id": "OscarHealth,Inc.-McAnaneyAdam",
-  "name": "McAnaney Adam",
-  "type": "insider",
-  "title": "Chief Legal Officer",
-  "company": "Oscar Health, Inc.",
-  "holdings": [
-   {
-    "stockCode": "OSCR",
-    "stockName": "Oscar Health, Inc.",
-    "quantity": 209004
-   }
-  ],
-  "totalNetBuy12m": -285943.39999999997
  },
  {
   "id": "LiveOakBancshares,Inc.-BradfordTonyaWilliams",
@@ -104930,36 +106838,6 @@
   "totalNetBuy12m": -2390127.018
  },
  {
-  "id": "OscarHealth,Inc.-LiangJanet",
-  "name": "Liang Janet",
-  "type": "insider",
-  "title": "President, Oscar Insurance",
-  "company": "Oscar Health, Inc.",
-  "holdings": [
-   {
-    "stockCode": "OSCR",
-    "stockName": "Oscar Health, Inc.",
-    "quantity": 248697
-   }
-  ],
-  "totalNetBuy12m": -325822
- },
- {
-  "id": "Datadog,Inc.-BlitzerAdam",
-  "name": "Blitzer Adam",
-  "type": "insider",
-  "title": "Chief Operating Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 249959
-   }
-  ],
-  "totalNetBuy12m": -5520006.0282000005
- },
- {
   "id": "KEYTRONICCORP-MackleitDuaneD",
   "name": "Mackleit Duane D",
   "type": "insider",
@@ -105020,21 +106898,6 @@
   "totalNetBuy12m": -610720
  },
  {
-  "id": "OscarHealth,Inc.-BlackleyRichardScott",
-  "name": "Blackley Richard Scott",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Oscar Health, Inc.",
-  "holdings": [
-   {
-    "stockCode": "OSCR",
-    "stockName": "Oscar Health, Inc.",
-    "quantity": 1074977
-   }
-  ],
-  "totalNetBuy12m": -1503055.0499999998
- },
- {
   "id": "DSS,INC.-ChanHengFaiAmbrose",
   "name": "Chan Heng Fai Ambrose",
   "type": "insider",
@@ -105048,21 +106911,6 @@
    }
   ],
   "totalNetBuy12m": -17918.64
- },
- {
-  "id": "NeweggCommerce,Inc.-HeZhitao",
-  "name": "He Zhitao",
-  "type": "insider",
-  "title": "Director · 10% Owner",
-  "company": "Newegg Commerce, Inc.",
-  "holdings": [
-   {
-    "stockCode": "NEGG",
-    "stockName": "Newegg Commerce, Inc.",
-    "quantity": 11101930
-   }
-  ],
-  "totalNetBuy12m": -650463.5
  },
  {
   "id": "TONStrategyCo-RivardBillJohn",
@@ -106211,21 +108059,6 @@
   "totalNetBuy12m": -357183.9767
  },
  {
-  "id": "ButterflyNetwork,Inc.-CaezzaNicholas",
-  "name": "Caezza Nicholas",
-  "type": "insider",
-  "title": "Deputy General Counsel",
-  "company": "Butterfly Network, Inc.",
-  "holdings": [
-   {
-    "stockCode": "BFLY",
-    "stockName": "Butterfly Network, Inc.",
-    "quantity": 300307
-   }
-  ],
-  "totalNetBuy12m": -111426.641
- },
- {
   "id": "EditasMedicine,Inc.-ParisonAmy",
   "name": "Parison Amy",
   "type": "insider",
@@ -106254,21 +108087,6 @@
    }
   ],
   "totalNetBuy12m": -435639.52749999997
- },
- {
-  "id": "JFrogLtd-GrabscheidEduard",
-  "name": "Grabscheid Eduard",
-  "type": "insider",
-  "title": "CHIEF FINANCIAL OFFICER",
-  "company": "JFrog Ltd",
-  "holdings": [
-   {
-    "stockCode": "FROG",
-    "stockName": "JFrog Ltd",
-    "quantity": 200496
-   }
-  ],
-  "totalNetBuy12m": -1567397.28
  },
  {
   "id": "LogisticPropertiesoftheAmericas-MarquinaJavier",
@@ -106359,21 +108177,6 @@
    }
   ],
   "totalNetBuy12m": -301055.75
- },
- {
-  "id": "VERACYTE,INC.-ChambersRebecca",
-  "name": "Chambers Rebecca",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "VERACYTE, INC.",
-  "holdings": [
-   {
-    "stockCode": "VCYT",
-    "stockName": "VERACYTE, INC.",
-    "quantity": 169677
-   }
-  ],
-  "totalNetBuy12m": -157394.1643
  },
  {
   "id": "DONEGALGROUPINC-VIOZZIVINCENTANTHONY",
@@ -106571,21 +108374,6 @@
   "totalNetBuy12m": -2937889.1887000003
  },
  {
-  "id": "VERACYTE,INC.-FebboPhillipG.",
-  "name": "Febbo Phillip G.",
-  "type": "insider",
-  "title": "Chief Scientific & Med Officer",
-  "company": "VERACYTE, INC.",
-  "holdings": [
-   {
-    "stockCode": "VCYT",
-    "stockName": "VERACYTE, INC.",
-    "quantity": 146158
-   }
-  ],
-  "totalNetBuy12m": -564409.9555
- },
- {
   "id": "Gevo,Inc.-BowronKimberlyT",
   "name": "Bowron Kimberly T",
   "type": "insider",
@@ -106629,36 +108417,6 @@
    }
   ],
   "totalNetBuy12m": -379487.0318
- },
- {
-  "id": "ZILLOWGROUP,INC.-BLACHFORDERIKC",
-  "name": "BLACHFORD ERIK C",
-  "type": "insider",
-  "title": "Director",
-  "company": "ZILLOW GROUP, INC.",
-  "holdings": [
-   {
-    "stockCode": "ZG",
-    "stockName": "ZILLOW GROUP, INC.",
-    "quantity": 34160
-   }
-  ],
-  "totalNetBuy12m": -28282.32
- },
- {
-  "id": "ZILLOWGROUP,INC.-CormierThielkeClaire",
-  "name": "Cormier Thielke Claire",
-  "type": "insider",
-  "title": "Director",
-  "company": "ZILLOW GROUP, INC.",
-  "holdings": [
-   {
-    "stockCode": "ZG",
-    "stockName": "ZILLOW GROUP, INC.",
-    "quantity": 3562
-   }
-  ],
-  "totalNetBuy12m": -81665.6
  },
  {
   "id": "IQVIAHOLDINGSINC.-BerkshireJamesG.",
@@ -106779,21 +108537,6 @@
    }
   ],
   "totalNetBuy12m": -28930
- },
- {
-  "id": "Datadog,Inc.-GalloreeseDavid",
-  "name": "Galloreese David",
-  "type": "insider",
-  "title": "Chief People Officer",
-  "company": "Datadog, Inc.",
-  "holdings": [
-   {
-    "stockCode": "DDOG",
-    "stockName": "Datadog, Inc.",
-    "quantity": 121200
-   }
-  ],
-  "totalNetBuy12m": -1246055.2795
  },
  {
   "id": "MSCIInc.-TanejaRajat",
@@ -107071,51 +108814,6 @@
   "totalNetBuy12m": -744297.2899999999
  },
  {
-  "id": "Alector,Inc.-Wong-SaradGrace",
-  "name": "Wong-Sarad Grace",
-  "type": "insider",
-  "title": "Principal Accounting Officer",
-  "company": "Alector, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ALEC",
-    "stockName": "Alector, Inc.",
-    "quantity": 114805
-   }
-  ],
-  "totalNetBuy12m": -24665.7075
- },
- {
-  "id": "Alector,Inc.-RosenthalArnon",
-  "name": "Rosenthal Arnon",
-  "type": "insider",
-  "title": "Chief Executive Officer",
-  "company": "Alector, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ALEC",
-    "stockName": "Alector, Inc.",
-    "quantity": 2294600
-   }
-  ],
-  "totalNetBuy12m": -193473.2082
- },
- {
-  "id": "Alector,Inc.-BerkleyNeilLindsay",
-  "name": "Berkley Neil Lindsay",
-  "type": "insider",
-  "title": "CFO & Chief Business Officer",
-  "company": "Alector, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ALEC",
-    "stockName": "Alector, Inc.",
-    "quantity": 350649
-   }
-  ],
-  "totalNetBuy12m": -77948.06480000001
- },
- {
   "id": "VistanceNetworks,Inc.-KRAUSELWILLIAM",
   "name": "KRAUSE L WILLIAM",
   "type": "insider",
@@ -107296,21 +108994,6 @@
   "totalNetBuy12m": -5200
  },
  {
-  "id": "DARLINGINGREDIENTSINC.-STUEWERANDALLC",
-  "name": "STUEWE RANDALL C",
-  "type": "insider",
-  "title": "Chairman and CEO",
-  "company": "DARLING INGREDIENTS INC.",
-  "holdings": [
-   {
-    "stockCode": "DAR",
-    "stockName": "DARLING INGREDIENTS INC.",
-    "quantity": 1143467
-   }
-  ],
-  "totalNetBuy12m": -981250
- },
- {
   "id": "CSBBancorp,Inc.-SchilligStephenE",
   "name": "Schillig Stephen E",
   "type": "insider",
@@ -107474,36 +109157,6 @@
    }
   ],
   "totalNetBuy12m": -86378.74119999999
- },
- {
-  "id": "TAKETWOINTERACTIVESOFTWAREINC-EmersonDanielP",
-  "name": "Emerson Daniel P",
-  "type": "insider",
-  "title": "Chief Legal Officer",
-  "company": "TAKE TWO INTERACTIVE SOFTWARE INC",
-  "holdings": [
-   {
-    "stockCode": "TTWO",
-    "stockName": "TAKE TWO INTERACTIVE SOFTWARE INC",
-    "quantity": 113071
-   }
-  ],
-  "totalNetBuy12m": -361055.37
- },
- {
-  "id": "TAKETWOINTERACTIVESOFTWAREINC-GoldsteinLainie",
-  "name": "Goldstein Lainie",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "TAKE TWO INTERACTIVE SOFTWARE INC",
-  "holdings": [
-   {
-    "stockCode": "TTWO",
-    "stockName": "TAKE TWO INTERACTIVE SOFTWARE INC",
-    "quantity": 282039
-   }
-  ],
-  "totalNetBuy12m": -290562.75
  },
  {
   "id": "RESMEDINC-FARRELLPETERC",
@@ -108886,21 +110539,6 @@
   "totalNetBuy12m": 6549688.289999999
  },
  {
-  "id": "TENETHEALTHCARECORP-WestNadja",
-  "name": "West Nadja",
-  "type": "insider",
-  "title": "Director",
-  "company": "TENET HEALTHCARE CORP",
-  "holdings": [
-   {
-    "stockCode": "THC",
-    "stockName": "TENET HEALTHCARE CORP",
-    "quantity": 23653
-   }
-  ],
-  "totalNetBuy12m": -298137.60000000003
- },
- {
   "id": "OOMAINC-HamamatsuShigeyuki",
   "name": "Hamamatsu Shigeyuki",
   "type": "insider",
@@ -109246,21 +110884,6 @@
   "totalNetBuy12m": -17637361.650000002
  },
  {
-  "id": "ReformationInc.-RefoSCSp외3인",
-  "name": "Refo SCSp 외 3인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Reformation Inc.",
-  "holdings": [
-   {
-    "stockCode": "REF",
-    "stockName": "Reformation Inc.",
-    "quantity": 29091749
-   }
-  ],
-  "totalNetBuy12m": -43758290.25
- },
- {
   "id": "AerSaleCorp-TschirhartBenjaminThomas",
   "name": "Tschirhart Benjamin Thomas",
   "type": "insider",
@@ -109441,21 +111064,6 @@
   "totalNetBuy12m": -36682.35
  },
  {
-  "id": "APTARGROUP,INC.-VinczellerShiela",
-  "name": "Vinczeller Shiela",
-  "type": "insider",
-  "title": "Chief Human Resources Officer",
-  "company": "APTARGROUP, INC.",
-  "holdings": [
-   {
-    "stockCode": "ATR",
-    "stockName": "APTARGROUP, INC.",
-    "quantity": 26313
-   }
-  ],
-  "totalNetBuy12m": -99732.5145
- },
- {
   "id": "TRANSCATINC-DominachOksanaS.",
   "name": "Dominach Oksana S.",
   "type": "insider",
@@ -109469,21 +111077,6 @@
    }
   ],
   "totalNetBuy12m": -625876.4896
- },
- {
-  "id": "MatchGroup,Inc.-MCDANIELANN",
-  "name": "MCDANIEL ANN",
-  "type": "insider",
-  "title": "Director",
-  "company": "Match Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "MTCH",
-    "stockName": "Match Group, Inc.",
-    "quantity": 26839
-   }
-  ],
-  "totalNetBuy12m": -149811.1494
  },
  {
   "id": "FirstCashHoldings,Inc.-GRAVESJAMESH",
@@ -110831,21 +112424,6 @@
    }
   ],
   "totalNetBuy12m": -400500
- },
- {
-  "id": "NextpowerInc.-BOYNTONCHARLESD",
-  "name": "BOYNTON CHARLES D",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Nextpower Inc.",
-  "holdings": [
-   {
-    "stockCode": "NXT",
-    "stockName": "Nextpower Inc.",
-    "quantity": 354000
-   }
-  ],
-  "totalNetBuy12m": -359910
  },
  {
   "id": "NationalEnergyServicesReunitedCorp.-FodaSherif",
@@ -114787,21 +116365,6 @@
   "totalNetBuy12m": -201172.356
  },
  {
-  "id": "GenDigitalInc.-VlcekOndrej",
-  "name": "Vlcek Ondrej",
-  "type": "insider",
-  "title": "Director",
-  "company": "Gen Digital Inc.",
-  "holdings": [
-   {
-    "stockCode": "GEN",
-    "stockName": "Gen Digital Inc.",
-    "quantity": 3732724
-   }
-  ],
-  "totalNetBuy12m": -14594804.7282
- },
- {
   "id": "UTGINC-FIRSTSOUTHERNFUNDINGLLC",
   "name": "FIRST SOUTHERN FUNDING LLC",
   "type": "insider",
@@ -116680,21 +118243,6 @@
   "totalNetBuy12m": 511000.00000000006
  },
  {
-  "id": "FigureTechnologySolutions,Inc.-KgilMinchung",
-  "name": "Kgil Minchung",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "Figure Technology Solutions, Inc.",
-  "holdings": [
-   {
-    "stockCode": "FIGR",
-    "stockName": "Figure Technology Solutions, Inc.",
-    "quantity": 498119
-   }
-  ],
-  "totalNetBuy12m": -542148.4704
- },
- {
   "id": "SYNTECOPTICSHOLDINGS,INC.-ManzoneAlbert",
   "name": "Manzone Albert",
   "type": "insider",
@@ -117877,21 +119425,6 @@
   "totalNetBuy12m": -41419.2491
  },
  {
-  "id": "SpireGlobal,Inc.-MesserStephen",
-  "name": "Messer Stephen",
-  "type": "insider",
-  "title": "Director",
-  "company": "Spire Global, Inc.",
-  "holdings": [
-   {
-    "stockCode": "SPIR",
-    "stockName": "Spire Global, Inc.",
-    "quantity": 83667
-   }
-  ],
-  "totalNetBuy12m": -252883.16
- },
- {
   "id": "RestaurantBrandsInternationalInc.-CURTISTHOMASBENJAMIN",
   "name": "CURTIS THOMAS BENJAMIN",
   "type": "insider",
@@ -118490,21 +120023,6 @@
    }
   ],
   "totalNetBuy12m": -399410.32779999997
- },
- {
-  "id": "ExpediaGroup,Inc.-DzielakRobertJ",
-  "name": "Dzielak Robert J",
-  "type": "insider",
-  "title": "Chief Legal Officer & Sec'y",
-  "company": "Expedia Group, Inc.",
-  "holdings": [
-   {
-    "stockCode": "EXPE",
-    "stockName": "Expedia Group, Inc.",
-    "quantity": 103829
-   }
-  ],
-  "totalNetBuy12m": -1943285
  },
  {
   "id": "EssentGroupLtd.-PAULSDOUGLASJ",
@@ -120910,21 +122428,6 @@
   "totalNetBuy12m": -320162.968
  },
  {
-  "id": "TexasRoadhouse,Inc.-MorganGeraldL.",
-  "name": "Morgan Gerald L.",
-  "type": "insider",
-  "title": "CEO, EXECUTIVE VICE CHAIRMAN",
-  "company": "Texas Roadhouse, Inc.",
-  "holdings": [
-   {
-    "stockCode": "TXRH",
-    "stockName": "Texas Roadhouse, Inc.",
-    "quantity": 80970
-   }
-  ],
-  "totalNetBuy12m": -3032550
- },
- {
   "id": "KeelInfrastructureCorp.-GagnonBenjamin",
   "name": "Gagnon Benjamin",
   "type": "insider",
@@ -121853,21 +123356,6 @@
    }
   ],
   "totalNetBuy12m": -36521215.24
- },
- {
-  "id": "NBBancorp,Inc.-CAMPANELLIJOSEPHP",
-  "name": "CAMPANELLI JOSEPH P",
-  "type": "insider",
-  "title": "President & CEO",
-  "company": "NB Bancorp, Inc.",
-  "holdings": [
-   {
-    "stockCode": "NBBK",
-    "stockName": "NB Bancorp, Inc.",
-    "quantity": 379790
-   }
-  ],
-  "totalNetBuy12m": 43500
  },
  {
   "id": "LiquidiaCorp-Rielly-GauvinKatherine",
@@ -123218,21 +124706,6 @@
    }
   ],
   "totalNetBuy12m": 995696.3059
- },
- {
-  "id": "ViridianTherapeutics,Inc.\\DE-TousignantJennifer",
-  "name": "Tousignant Jennifer",
-  "type": "insider",
-  "title": "Chief Legal Officer",
-  "company": "Viridian Therapeutics, Inc.\\DE",
-  "holdings": [
-   {
-    "stockCode": "VRDN",
-    "stockName": "Viridian Therapeutics, Inc.\\DE",
-    "quantity": 0
-   }
-  ],
-  "totalNetBuy12m": -348194
  },
  {
   "id": "MEDICALPROPERTIESTRUSTINC-HannaJamesKevin",
@@ -129895,21 +131368,6 @@
   "totalNetBuy12m": -751351.704
  },
  {
-  "id": "ChironRealEstateInc.-WhitlockMatthewFitzsimmons",
-  "name": "Whitlock Matthew Fitzsimmons",
-  "type": "insider",
-  "title": "Chief Investment Officer",
-  "company": "Chiron Real Estate Inc.",
-  "holdings": [
-   {
-    "stockCode": "XRN",
-    "stockName": "Chiron Real Estate Inc.",
-    "quantity": 1500
-   }
-  ],
-  "totalNetBuy12m": 36795
- },
- {
   "id": "SaversValueVillage,Inc.-ARESMANAGEMENTLLC외6인",
   "name": "ARES MANAGEMENT LLC 외 6인",
   "type": "insider",
@@ -133540,21 +134998,6 @@
   "totalNetBuy12m": -1725006.5281999998
  },
  {
-  "id": "ChironRealEstateInc.-DeckerMarkOkeyJr",
-  "name": "Decker Mark Okey Jr",
-  "type": "insider",
-  "title": "CEO and President",
-  "company": "Chiron Real Estate Inc.",
-  "holdings": [
-   {
-    "stockCode": "XRN",
-    "stockName": "Chiron Real Estate Inc.",
-    "quantity": 67774
-   }
-  ],
-  "totalNetBuy12m": 553790
- },
- {
   "id": "ChironRealEstateInc.-RosethAaronRobert",
   "name": "Roseth Aaron Robert",
   "type": "insider",
@@ -133613,21 +135056,6 @@
    }
   ],
   "totalNetBuy12m": -8261223.8688
- },
- {
-  "id": "ChironRealEstateInc.-FitzgeraldCharles",
-  "name": "Fitzgerald Charles",
-  "type": "insider",
-  "title": "Director",
-  "company": "Chiron Real Estate Inc.",
-  "holdings": [
-   {
-    "stockCode": "XRN",
-    "stockName": "Chiron Real Estate Inc.",
-    "quantity": 124893
-   }
-  ],
-  "totalNetBuy12m": 1492864
  },
  {
   "id": "SOUTHERNFIRSTBANCSHARESINC-SEAVERRARTHURJR",
@@ -141325,21 +142753,6 @@
   "totalNetBuy12m": -1001091.8416
  },
  {
-  "id": "NEWMONTCorp/DE/-TaboltBrian",
-  "name": "Tabolt Brian",
-  "type": "insider",
-  "title": "Chief Financial Officer",
-  "company": "NEWMONT Corp /DE/",
-  "holdings": [
-   {
-    "stockCode": "NEM",
-    "stockName": "NEWMONT Corp /DE/",
-    "quantity": 29324
-   }
-  ],
-  "totalNetBuy12m": -1202755.05
- },
- {
   "id": "SouthStateBankCorp-BrooksDavidR",
   "name": "Brooks David R",
   "type": "insider",
@@ -141803,21 +143216,6 @@
    }
   ],
   "totalNetBuy12m": -43565
- },
- {
-  "id": "DimeCommercialBancshares,Inc./NY/-NIELSENRAYMONDA",
-  "name": "NIELSEN RAYMOND A",
-  "type": "insider",
-  "title": "Director",
-  "company": "Dime Commercial Bancshares, Inc. /NY/",
-  "holdings": [
-   {
-    "stockCode": "DCOM",
-    "stockName": "Dime Commercial Bancshares, Inc. /NY/",
-    "quantity": 32400
-   }
-  ],
-  "totalNetBuy12m": -75112.74
  },
  {
   "id": "LEARCORP-MALLETTCONRADLJR",
@@ -142568,21 +143966,6 @@
    }
   ],
   "totalNetBuy12m": -1006800.0000000001
- },
- {
-  "id": "PTCTHERAPEUTICS,INC.-KleinMatthewB.",
-  "name": "Klein Matthew B.",
-  "type": "insider",
-  "title": "CHIEF EXECUTIVE OFFICER",
-  "company": "PTC THERAPEUTICS, INC.",
-  "holdings": [
-   {
-    "stockCode": "PTCT",
-    "stockName": "PTC THERAPEUTICS, INC.",
-    "quantity": 383868
-   }
-  ],
-  "totalNetBuy12m": -705722.44
  },
  {
   "id": "PROGHoldings,Inc.-SewellGeorgeM",
@@ -149143,36 +150526,6 @@
   "totalNetBuy12m": -1212640.4052
  },
  {
-  "id": "NeptuneInsuranceHoldingsInc.-BSIVHold101,LP외4인",
-  "name": "BSIV Hold 101, LP 외 4인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Neptune Insurance Holdings Inc.",
-  "holdings": [
-   {
-    "stockCode": "NP",
-    "stockName": "Neptune Insurance Holdings Inc.",
-    "quantity": 12620558
-   }
-  ],
-  "totalNetBuy12m": -54220355.199999996
- },
- {
-  "id": "NeptuneInsuranceHoldingsInc.-FTVVII,L.P.외3인",
-  "name": "FTV VII, L.P. 외 3인",
-  "type": "insider",
-  "title": "10% Owner",
-  "company": "Neptune Insurance Holdings Inc.",
-  "holdings": [
-   {
-    "stockCode": "NP",
-    "stockName": "Neptune Insurance Holdings Inc.",
-    "quantity": 14442941
-   }
-  ],
-  "totalNetBuy12m": -62049644.8
- },
- {
   "id": "GARMINLTD-BiddlecombeSean",
   "name": "Biddlecombe Sean",
   "type": "insider",
@@ -149696,21 +151049,6 @@
    }
   ],
   "totalNetBuy12m": -286090
- },
- {
-  "id": "AtriCure,Inc.-DoraiswamyVinayak",
-  "name": "Doraiswamy Vinayak",
-  "type": "insider",
-  "title": "Chief Scientific Officer",
-  "company": "AtriCure, Inc.",
-  "holdings": [
-   {
-    "stockCode": "ATRC",
-    "stockName": "AtriCure, Inc.",
-    "quantity": 86511
-   }
-  ],
-  "totalNetBuy12m": -233280.00000000003
  },
  {
   "id": "CarterBankshares,Inc.-LangsBradfordN.",
@@ -150598,21 +151936,6 @@
   "totalNetBuy12m": -404673.83
  },
  {
-  "id": "WEXInc.-DrewAnnElena",
-  "name": "Drew Ann Elena",
-  "type": "insider",
-  "title": "Chief Risk and Compliance",
-  "company": "WEX Inc.",
-  "holdings": [
-   {
-    "stockCode": "WEX",
-    "stockName": "WEX Inc.",
-    "quantity": 7988
-   }
-  ],
-  "totalNetBuy12m": -598468
- },
- {
   "id": "AMERIPRISEFINANCIALINC-WilliamsWilliamJerryl",
   "name": "Williams William Jerryl",
   "type": "insider",
@@ -151181,21 +152504,6 @@
    }
   ],
   "totalNetBuy12m": -120
- },
- {
-  "id": "SOUTHERNFIRSTBANCSHARESINC-LattimoreRay",
-  "name": "Lattimore Ray",
-  "type": "insider",
-  "title": "Director",
-  "company": "SOUTHERN FIRST BANCSHARES INC",
-  "holdings": [
-   {
-    "stockCode": "SFST",
-    "stockName": "SOUTHERN FIRST BANCSHARES INC",
-    "quantity": 1127
-   }
-  ],
-  "totalNetBuy12m": -14997.0304
  },
  {
   "id": "QUESTDIAGNOSTICSINC-DELANEYMARKE",
