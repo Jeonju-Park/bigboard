@@ -1,95 +1,6 @@
 {
  "netBuy": {
-  "7": [
-   {
-    "rank": 1,
-    "personId": "LomaNegraCompaniaIndustrialArgentinaSociedadAnonima-MindlinMarcosMarcelo",
-    "personName": "Mindlin Marcos Marcelo",
-    "personType": "insider",
-    "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
-    "amount": 31441166.700000003
-   },
-   {
-    "rank": 2,
-    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
-    "personName": "JAFFER REHAN",
-    "personType": "insider",
-    "company": "Six Flags Entertainment Corporation/NEW",
-    "amount": 1841400.0000000002
-   },
-   {
-    "rank": 3,
-    "personId": "Playboy,Inc.-DoclerHoldingS.ar.l.외3인",
-    "personName": "Docler Holding S.a r.l. 외 3인",
-    "personType": "insider",
-    "company": "Playboy, Inc.",
-    "amount": 1604338.5
-   },
-   {
-    "rank": 4,
-    "personId": "NEONCTECHNOLOGIESHOLDINGS,INC.-HeshmatpourAmirF",
-    "personName": "Heshmatpour Amir F",
-    "personType": "insider",
-    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-    "amount": 106608.368
-   },
-   {
-    "rank": 5,
-    "personId": "EMPIREPETROLEUMCORP-EnergyEvolutionMasterFund,Ltd.",
-    "personName": "Energy Evolution Master Fund, Ltd.",
-    "personType": "insider",
-    "company": "EMPIRE PETROLEUM CORP",
-    "amount": 59516.72670000001
-   },
-   {
-    "rank": 6,
-    "personId": "WinchesterBancorp,Inc./MD/-SnowJohnIngallsIII",
-    "personName": "Snow John Ingalls III",
-    "personType": "insider",
-    "company": "Winchester Bancorp, Inc./MD/",
-    "amount": 39066.4
-   },
-   {
-    "rank": 7,
-    "personId": "ChironRealEstateInc.-WhitlockMatthewFitzsimmons",
-    "personName": "Whitlock Matthew Fitzsimmons",
-    "personType": "insider",
-    "company": "Chiron Real Estate Inc.",
-    "amount": 33530
-   },
-   {
-    "rank": 8,
-    "personId": "PrimisFinancialCorp.-SaundersJasonBrock",
-    "personName": "Saunders Jason Brock",
-    "personType": "insider",
-    "company": "Primis Financial Corp.",
-    "amount": 13555
-   },
-   {
-    "rank": 9,
-    "personId": "VirtuixHoldingsInc.-GoetgelukJanRoger",
-    "personName": "Goetgeluk Jan Roger",
-    "personType": "insider",
-    "company": "Virtuix Holdings Inc.",
-    "amount": 6355.5
-   },
-   {
-    "rank": 10,
-    "personId": "EmbassyBancorp,Inc.-LobachDavidMJr",
-    "personName": "Lobach David M Jr",
-    "personType": "insider",
-    "company": "Embassy Bancorp, Inc.",
-    "amount": 2050
-   },
-   {
-    "rank": 11,
-    "personId": "FigureTechnologySolutions,Inc.-KgilMinchung",
-    "personName": "Kgil Minchung",
-    "personType": "insider",
-    "company": "Figure Technology Solutions, Inc.",
-    "amount": 99.999375
-   }
-  ],
+  "7": [],
   "30": [
    {
     "rank": 1,
@@ -157,19 +68,19 @@
    },
    {
     "rank": 9,
-    "personId": "AtlassianCorp-Cannon-BrookesMichael",
-    "personName": "Cannon-Brookes Michael",
-    "personType": "insider",
-    "company": "Atlassian Corp",
-    "amount": 30937956.6279
-   },
-   {
-    "rank": 10,
     "personId": "WINDWARDBIOGROUPAG-StampacchiaOtello",
     "personName": "Stampacchia Otello",
     "personType": "insider",
     "company": "WINDWARD BIO GROUP AG",
     "amount": 29750000
+   },
+   {
+    "rank": 10,
+    "personId": "AtlassianCorp-Cannon-BrookesMichael",
+    "personName": "Cannon-Brookes Michael",
+    "personType": "insider",
+    "company": "Atlassian Corp",
+    "amount": 28923966.451500002
    },
    {
     "rank": 11,
@@ -416,168 +327,7 @@
   ]
  },
  "netSell": {
-  "7": [
-   {
-    "rank": 1,
-    "personId": "ReformationInc.-RefoSCSp외3인",
-    "personName": "Refo SCSp 외 3인",
-    "personType": "insider",
-    "company": "Reformation Inc.",
-    "amount": 123768000.00000001
-   },
-   {
-    "rank": 2,
-    "personId": "GenDigitalInc.-VlcekOndrej",
-    "personName": "Vlcek Ondrej",
-    "personType": "insider",
-    "company": "Gen Digital Inc.",
-    "amount": 7950021.199999999
-   },
-   {
-    "rank": 3,
-    "personId": "ButterflyNetwork,Inc.-ROTHBERGJONATHANM",
-    "personName": "ROTHBERG JONATHAN M",
-    "personType": "insider",
-    "company": "Butterfly Network, Inc.",
-    "amount": 2718618.6944
-   },
-   {
-    "rank": 4,
-    "personId": "Alkermesplc.-GaffinDavidJoseph",
-    "personName": "Gaffin David Joseph",
-    "personType": "insider",
-    "company": "Alkermes plc.",
-    "amount": 2215181.705
-   },
-   {
-    "rank": 5,
-    "personId": "StubHubHoldings,Inc.-IslamNayaab",
-    "personName": "Islam Nayaab",
-    "personType": "insider",
-    "company": "StubHub Holdings, Inc.",
-    "amount": 2192689.7144
-   },
-   {
-    "rank": 6,
-    "personId": "RedViolet,Inc.-MacLachlanDaniel",
-    "personName": "MacLachlan Daniel",
-    "personType": "insider",
-    "company": "Red Violet, Inc.",
-    "amount": 1837500
-   },
-   {
-    "rank": 7,
-    "personId": "RedViolet,Inc.-DubnerDerek",
-    "personName": "Dubner Derek",
-    "personType": "insider",
-    "company": "Red Violet, Inc.",
-    "amount": 1837500
-   },
-   {
-    "rank": 8,
-    "personId": "RedViolet,Inc.-ReillyJamesPatrick",
-    "personName": "Reilly James Patrick",
-    "personType": "insider",
-    "company": "Red Violet, Inc.",
-    "amount": 1837500
-   },
-   {
-    "rank": 9,
-    "personId": "SoteraHealthCo-ChenRuoxi",
-    "personName": "Chen Ruoxi",
-    "personType": "insider",
-    "company": "Sotera Health Co",
-    "amount": 1350658.3199999998
-   },
-   {
-    "rank": 10,
-    "personId": "AN2Therapeutics,Inc.-ReadnourRobinShane",
-    "personName": "Readnour Robin Shane",
-    "personType": "insider",
-    "company": "AN2 Therapeutics, Inc.",
-    "amount": 1047996.9111
-   },
-   {
-    "rank": 11,
-    "personId": "TexasRoadhouse,Inc.-MorganGeraldL.",
-    "personName": "Morgan Gerald L.",
-    "personType": "insider",
-    "company": "Texas Roadhouse, Inc.",
-    "amount": 990000
-   },
-   {
-    "rank": 12,
-    "personId": "ExpediaGroup,Inc.-DzielakRobertJ",
-    "personName": "Dzielak Robert J",
-    "personType": "insider",
-    "company": "Expedia Group, Inc.",
-    "amount": 894030
-   },
-   {
-    "rank": 13,
-    "personId": "BETATechnologies,Inc.-ClarkKyle",
-    "personName": "Clark Kyle",
-    "personType": "insider",
-    "company": "BETA Technologies, Inc.",
-    "amount": 835999.5
-   },
-   {
-    "rank": 14,
-    "personId": "AVISTACORP-MORRISSCOTTL",
-    "personName": "MORRIS SCOTT L",
-    "personType": "insider",
-    "company": "AVISTA CORP",
-    "amount": 680000
-   },
-   {
-    "rank": 15,
-    "personId": "VERACYTE,INC.-ChambersRebecca",
-    "personName": "Chambers Rebecca",
-    "personType": "insider",
-    "company": "VERACYTE, INC.",
-    "amount": 655922.2381
-   },
-   {
-    "rank": 16,
-    "personId": "RedViolet,Inc.-DELLJEFFREYALAN",
-    "personName": "DELL JEFFREY ALAN",
-    "personType": "insider",
-    "company": "Red Violet, Inc.",
-    "amount": 404250
-   },
-   {
-    "rank": 17,
-    "personId": "VERACYTE,INC.-FebboPhillipG.",
-    "personName": "Febbo Phillip G.",
-    "personType": "insider",
-    "company": "VERACYTE, INC.",
-    "amount": 285761.17459999997
-   },
-   {
-    "rank": 18,
-    "personId": "Sol-GelTechnologiesLtd.-Ben-OrEyal",
-    "personName": "Ben-Or Eyal",
-    "personType": "insider",
-    "company": "Sol-Gel Technologies Ltd.",
-    "amount": 282390.6
-   },
-   {
-    "rank": 19,
-    "personId": "SELLASLifeSciencesGroup,Inc.-SCHEINBERGDAVIDA",
-    "personName": "SCHEINBERG DAVID A",
-    "personType": "insider",
-    "company": "SELLAS Life Sciences Group, Inc.",
-    "amount": 250530
-   },
-   {
-    "rank": 20,
-    "personId": "CoastalSouthBancshares,Inc.-StoneStephenR.",
-    "personName": "Stone Stephen R.",
-    "personType": "insider",
-    "company": "CoastalSouth Bancshares, Inc.",
-    "amount": 167319
-   }
-  ],
+  "7": [],
   "30": [
    {
     "rank": 1,

@@ -1,6 +1,6 @@
 {
  "market": "us",
- "lastUpdated": "2026-12-11T10:50:31.232Z",
+ "lastUpdated": "2026-12-12T10:56:55.837Z",
  "sources": [
   "미국 증권거래위원회(SEC) EDGAR — Form 4 임원·주요주주 소유변동 신고",
   "미국 증권거래위원회(SEC) EDGAR — 13F-HR 기관투자자 분기 보유 신고",
@@ -8,7 +8,7 @@
   "Finnhub — 미국 주식 시세·기업정보 (PER·PBR 은 Finnhub 산출값)"
  ],
  "counts": {
-  "disclosures": 21796,
+  "disclosures": 21799,
   "persons": 11268,
   "stocks": 3479
  },
@@ -16,7 +16,7 @@
  "priceDataAvailable": true,
  "sparklineAvailable": false,
  "skipped": {
-  "total": 144025,
+  "total": 146263,
   "reasons": {
    "시장 거래(P/S) 없음": 219,
    "순증감 0 (매수·매도 상쇄)": 1,
@@ -43,7 +43,7 @@
    "자산 종류 AB": 1,
    "자산 종류 RS": 2,
    "자산 종류 VA": 6,
-   "PDF 에 텍스트 없음 (스캔 제출)": 67,
+   "PDF 에 텍스트 없음 (스캔 제출)": 68,
    "거래일이 신고일보다 뒤 (제출자 오타 의심)": 1,
    "시장 거래 아님 — 코드 I": 6,
    "시장 거래 아님 — 코드 W": 1,
