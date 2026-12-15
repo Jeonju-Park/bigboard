@@ -1,6 +1,167 @@
 {
  "netBuy": {
-  "7": [],
+  "7": [
+   {
+    "rank": 1,
+    "personId": "SkydanceCorp-CardinaleGeraldJ.",
+    "personName": "Cardinale Gerald J.",
+    "personType": "insider",
+    "company": "Skydance Corp",
+    "amount": 15161648.4382
+   },
+   {
+    "rank": 2,
+    "personId": "NEWGERMANYFUNDINC-SabaCapitalManagement,L.P.",
+    "personName": "Saba Capital Management, L.P.",
+    "personType": "insider",
+    "company": "NEW GERMANY FUND INC",
+    "amount": 3776980.72
+   },
+   {
+    "rank": 3,
+    "personId": "AtlassianCorp-Cannon-BrookesMichael",
+    "personName": "Cannon-Brookes Michael",
+    "personType": "insider",
+    "company": "Atlassian Corp",
+    "amount": 3444662.7142
+   },
+   {
+    "rank": 4,
+    "personId": "SymboticInc.-PAGLIUCASTEPHENG",
+    "personName": "PAGLIUCA STEPHEN G",
+    "personType": "insider",
+    "company": "Symbotic Inc.",
+    "amount": 3196451.5984
+   },
+   {
+    "rank": 5,
+    "personId": "LENZTherapeutics,Inc.-LeonardBradenMichael",
+    "personName": "Leonard Braden Michael",
+    "personType": "insider",
+    "company": "LENZ Therapeutics, Inc.",
+    "amount": 2517172.4768000003
+   },
+   {
+    "rank": 6,
+    "personId": "Superplanet,Inc.-MetaplanetHoldings,Inc.외1인",
+    "personName": "Metaplanet Holdings, Inc. 외 1인",
+    "personType": "insider",
+    "company": "Superplanet, Inc.",
+    "amount": 2500000
+   },
+   {
+    "rank": 7,
+    "personId": "ContextLogicHoldingsInc.-LEVYPAULS",
+    "personName": "LEVY PAUL S",
+    "personType": "insider",
+    "company": "ContextLogic Holdings Inc.",
+    "amount": 2025625.9623
+   },
+   {
+    "rank": 8,
+    "personId": "NaviosMaritimePartnersL.P.-FrangouAngeliki",
+    "personName": "Frangou Angeliki",
+    "personType": "insider",
+    "company": "Navios Maritime Partners L.P.",
+    "amount": 1481286.1284
+   },
+   {
+    "rank": 9,
+    "personId": "BlackRockTCPCapitalCorp.-SabaCapitalManagement,L.P.",
+    "personName": "Saba Capital Management, L.P.",
+    "personType": "insider",
+    "company": "BlackRock TCP Capital Corp.",
+    "amount": 1473454.67
+   },
+   {
+    "rank": 10,
+    "personId": "ECARXHoldingsInc.-ShenZiyu",
+    "personName": "Shen Ziyu",
+    "personType": "insider",
+    "company": "ECARX Holdings Inc.",
+    "amount": 1466432.66
+   },
+   {
+    "rank": 11,
+    "personId": "STIFELFINANCIALCORP-KRUSZEWSKIRONALDJ",
+    "personName": "KRUSZEWSKI RONALD J",
+    "personType": "insider",
+    "company": "STIFEL FINANCIAL CORP",
+    "amount": 1000000
+   },
+   {
+    "rank": 12,
+    "personId": "Quantum-SiInc-KummethCharlesR.",
+    "personName": "Kummeth Charles R.",
+    "personType": "insider",
+    "company": "Quantum-Si Inc",
+    "amount": 981545.896
+   },
+   {
+    "rank": 13,
+    "personId": "SilvercrestAssetManagementGroupInc.-EquinoxPartnersInvestmentManagementLLC외1인",
+    "personName": "Equinox Partners Investment Management LLC 외 1인",
+    "personType": "insider",
+    "company": "Silvercrest Asset Management Group Inc.",
+    "amount": 907897.1200000001
+   },
+   {
+    "rank": 14,
+    "personId": "BlackStoneMinerals,L.P.-CarterThomasLJr",
+    "personName": "Carter Thomas L Jr",
+    "personType": "insider",
+    "company": "Black Stone Minerals, L.P.",
+    "amount": 746092.9
+   },
+   {
+    "rank": 15,
+    "personId": "TerraInnovatumGlobalN.V.-PetruzziAlessandro외1인",
+    "personName": "Petruzzi Alessandro 외 1인",
+    "personType": "insider",
+    "company": "Terra Innovatum Global N.V.",
+    "amount": 740583.3728
+   },
+   {
+    "rank": 16,
+    "personId": "MatadorResourcesCo-ForanJosephWm",
+    "personName": "Foran Joseph Wm",
+    "personType": "insider",
+    "company": "Matador Resources Co",
+    "amount": 641640
+   },
+   {
+    "rank": 17,
+    "personId": "Stride,Inc.-ShepherdBrianA.",
+    "personName": "Shepherd Brian A.",
+    "personType": "insider",
+    "company": "Stride, Inc.",
+    "amount": 614550
+   },
+   {
+    "rank": 18,
+    "personId": "FulcrumTherapeutics,Inc.-ADAR1CapitalManagement,LLC외1인",
+    "personName": "ADAR1 Capital Management, LLC 외 1인",
+    "personType": "insider",
+    "company": "Fulcrum Therapeutics, Inc.",
+    "amount": 583454.4786
+   },
+   {
+    "rank": 19,
+    "personId": "CECOENVIRONMENTALCORP-WALLMANRICHARDF",
+    "personName": "WALLMAN RICHARD F",
+    "personType": "insider",
+    "company": "CECO ENVIRONMENTAL CORP",
+    "amount": 546826
+   },
+   {
+    "rank": 20,
+    "personId": "LAKELANDFINANCIALCORP-WELCHMSCOTT",
+    "personName": "WELCH M SCOTT",
+    "personType": "insider",
+    "company": "LAKELAND FINANCIAL CORP",
+    "amount": 542897
+   }
+  ],
   "30": [
    {
     "rank": 1,
@@ -28,14 +189,6 @@
    },
    {
     "rank": 4,
-    "personId": "PepGenInc.-RACAPITALMANAGEMENT,L.P.외4인",
-    "personName": "RA CAPITAL MANAGEMENT, L.P. 외 4인",
-    "personType": "insider",
-    "company": "PepGen Inc.",
-    "amount": 43125000
-   },
-   {
-    "rank": 5,
     "personId": "BorrDrillingLtd-TroimTorOlav",
     "personName": "Troim Tor Olav",
     "personType": "insider",
@@ -43,15 +196,7 @@
     "amount": 36476650
    },
    {
-    "rank": 6,
-    "personId": "ClearBridgeEnergyMidstreamOpportunityFundInc.-PRUDENTIALFINANCIALINC외1인",
-    "personName": "PRUDENTIAL FINANCIAL INC 외 1인",
-    "personType": "insider",
-    "company": "ClearBridge Energy Midstream Opportunity Fund Inc.",
-    "amount": 35000000
-   },
-   {
-    "rank": 7,
+    "rank": 5,
     "personId": "KNOTOffshorePartnersLP-SeglemTrygve",
     "personName": "Seglem Trygve",
     "personType": "insider",
@@ -59,7 +204,7 @@
     "amount": 34863375
    },
    {
-    "rank": 8,
+    "rank": 6,
     "personId": "LomaNegraCompaniaIndustrialArgentinaSociedadAnonima-MindlinMarcosMarcelo",
     "personName": "Mindlin Marcos Marcelo",
     "personType": "insider",
@@ -67,7 +212,7 @@
     "amount": 31441166.700000003
    },
    {
-    "rank": 9,
+    "rank": 7,
     "personId": "WINDWARDBIOGROUPAG-StampacchiaOtello",
     "personName": "Stampacchia Otello",
     "personType": "insider",
@@ -75,31 +220,15 @@
     "amount": 29750000
    },
    {
-    "rank": 10,
+    "rank": 8,
     "personId": "AtlassianCorp-Cannon-BrookesMichael",
     "personName": "Cannon-Brookes Michael",
     "personType": "insider",
     "company": "Atlassian Corp",
-    "amount": 28923966.451500002
+    "amount": 28353414.0374
    },
    {
-    "rank": 11,
-    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
-    "personName": "JAFFER REHAN",
-    "personType": "insider",
-    "company": "Six Flags Entertainment Corporation/NEW",
-    "amount": 25806450
-   },
-   {
-    "rank": 12,
-    "personId": "BiglariHoldingsInc.-BIGLARI,SARDAR외2인",
-    "personName": "BIGLARI, SARDAR 외 2인",
-    "personType": "insider",
-    "company": "Biglari Holdings Inc.",
-    "amount": 24786074.620000005
-   },
-   {
-    "rank": 13,
+    "rank": 9,
     "personId": "NATUZZISPA-NATUZZIPASQUALE",
     "personName": "NATUZZI PASQUALE",
     "personType": "insider",
@@ -107,7 +236,7 @@
     "amount": 20196462.192
    },
    {
-    "rank": 14,
+    "rank": 10,
     "personId": "DestinyTech100Inc.-SabaCapitalManagement,L.P.",
     "personName": "Saba Capital Management, L.P.",
     "personType": "insider",
@@ -115,7 +244,7 @@
     "amount": 20004156.77
    },
    {
-    "rank": 15,
+    "rank": 11,
     "personId": "WINDWARDBIOGROUPAG-BonitaDavidP",
     "personName": "Bonita David P",
     "personType": "insider",
@@ -123,7 +252,7 @@
     "amount": 20000007
    },
    {
-    "rank": 16,
+    "rank": 12,
     "personId": "WINDWARDBIOGROUPAG-ORBIMEDADVISORSLLC외1인",
     "personName": "ORBIMED ADVISORS LLC 외 1인",
     "personType": "insider",
@@ -131,7 +260,7 @@
     "amount": 20000007
    },
    {
-    "rank": 17,
+    "rank": 13,
     "personId": "ANAPTYSBIO,INC-EcoR1Capital,LLC외1인",
     "personName": "EcoR1 Capital, LLC 외 1인",
     "personType": "insider",
@@ -139,7 +268,15 @@
     "amount": 19401520.5197
    },
    {
-    "rank": 18,
+    "rank": 14,
+    "personId": "BiglariHoldingsInc.-BIGLARI,SARDAR외2인",
+    "personName": "BIGLARI, SARDAR 외 2인",
+    "personType": "insider",
+    "company": "Biglari Holdings Inc.",
+    "amount": 19248950.090000004
+   },
+   {
+    "rank": 15,
     "personId": "EnergyTransferLP-WARRENKELCYL",
     "personName": "WARREN KELCY L",
     "personType": "insider",
@@ -147,7 +284,23 @@
     "amount": 18816000
    },
    {
-    "rank": 19,
+    "rank": 16,
+    "personId": "SixFlagsEntertainmentCorporation/NEW-JAFFERREHAN",
+    "personName": "JAFFER REHAN",
+    "personType": "insider",
+    "company": "Six Flags Entertainment Corporation/NEW",
+    "amount": 16560450
+   },
+   {
+    "rank": 17,
+    "personId": "SkydanceCorp-CardinaleGeraldJ.",
+    "personName": "Cardinale Gerald J.",
+    "personType": "insider",
+    "company": "Skydance Corp",
+    "amount": 16507680.1062
+   },
+   {
+    "rank": 18,
     "personId": "RobinhoodMarkets,Inc.-MalkaMeyer",
     "personName": "Malka Meyer",
     "personType": "insider",
@@ -155,12 +308,20 @@
     "amount": 14996970.4642
    },
    {
-    "rank": 20,
-    "personId": "STARWOODPROPERTYTRUST,INC.-STERNLICHTBARRYS",
-    "personName": "STERNLICHT BARRY S",
+    "rank": 19,
+    "personId": "PampaEnergyInc.-MindlinMarcosMarcelo",
+    "personName": "Mindlin Marcos Marcelo",
     "personType": "insider",
-    "company": "STARWOOD PROPERTY TRUST, INC.",
-    "amount": 14697681.5
+    "company": "Pampa Energy Inc.",
+    "amount": 11328915.899999999
+   },
+   {
+    "rank": 20,
+    "personId": "ClearlakePrivateMarketsFund-ClearlakeCapitalRICManagement,LLC",
+    "personName": "Clearlake Capital RIC Management, LLC",
+    "personType": "insider",
+    "company": "Clearlake Private Markets Fund",
+    "amount": 9900000
    }
   ],
   "90": [
@@ -202,7 +363,7 @@
     "personName": "NIPPON LIFE INSURANCE CO",
     "personType": "insider",
     "company": "Corebridge Financial, Inc.",
-    "amount": 359213861.33250004
+    "amount": 341509406.68140006
    },
    {
     "rank": 6,
@@ -327,18 +488,171 @@
   ]
  },
  "netSell": {
-  "7": [],
-  "30": [
+  "7": [
    {
     "rank": 1,
-    "personId": "LifeStanceHealthGroup,Inc.-TPGGPA,LLC외2인",
-    "personName": "TPG GP A, LLC 외 2인",
+    "personId": "StandardAero,Inc.-CarlyleGroupInc.외9인",
+    "personName": "Carlyle Group Inc. 외 9인",
     "personType": "insider",
-    "company": "LifeStance Health Group, Inc.",
-    "amount": 1074100349.16
+    "company": "StandardAero, Inc.",
+    "amount": 452454355.665
    },
    {
     "rank": 2,
+    "personId": "Chewy,Inc.-ArgosHoldingsGPLLC외4인",
+    "personName": "Argos Holdings GP LLC 외 4인",
+    "personType": "insider",
+    "company": "Chewy, Inc.",
+    "amount": 400000008
+   },
+   {
+    "rank": 3,
+    "personId": "AllianceLaundryHoldingsInc.-BDTCAPITALPARTNERS,LLC외6인",
+    "personName": "BDT CAPITAL PARTNERS, LLC 외 6인",
+    "personType": "insider",
+    "company": "Alliance Laundry Holdings Inc.",
+    "amount": 346500000
+   },
+   {
+    "rank": 4,
+    "personId": "BrightViewHoldings,Inc.-KKRGroupPartnershipL.P.외6인",
+    "personName": "KKR Group Partnership L.P. 외 6인",
+    "personType": "insider",
+    "company": "BrightView Holdings, Inc.",
+    "amount": 194444100.69
+   },
+   {
+    "rank": 5,
+    "personId": "BrightViewHoldings,Inc.-KKRBrightViewAggregatorL.P.외4인",
+    "personName": "KKR BrightView Aggregator L.P. 외 4인",
+    "personType": "insider",
+    "company": "BrightView Holdings, Inc.",
+    "amount": 194444100.69
+   },
+   {
+    "rank": 6,
+    "personId": "LiAutoInc.-WangXing",
+    "personName": "Wang Xing",
+    "personType": "insider",
+    "company": "Li Auto Inc.",
+    "amount": 20017993
+   },
+   {
+    "rank": 7,
+    "personId": "Workday,Inc.-DUFFIELDDAVIDA",
+    "personName": "DUFFIELD DAVID A",
+    "personType": "insider",
+    "company": "Workday, Inc.",
+    "amount": 18331403.7119
+   },
+   {
+    "rank": 8,
+    "personId": "AdaptiveBiotechnologiesCorp-ROBINSCHADM",
+    "personName": "ROBINS CHAD M",
+    "personType": "insider",
+    "company": "Adaptive Biotechnologies Corp",
+    "amount": 14841581
+   },
+   {
+    "rank": 9,
+    "personId": "TALOSENERGYINC.-ControlEmpresarialdeCapitalesS.A.deC.V.",
+    "personName": "Control Empresarial de Capitales S.A. de C.V.",
+    "personType": "insider",
+    "company": "TALOS ENERGY INC.",
+    "amount": 12001760
+   },
+   {
+    "rank": 10,
+    "personId": "Navan,Inc.-LightspeedVenturePartnersSelectII,L.P.외6인",
+    "personName": "Lightspeed Venture Partners Select II, L.P. 외 6인",
+    "personType": "insider",
+    "company": "Navan, Inc.",
+    "amount": 11729157.87
+   },
+   {
+    "rank": 11,
+    "personId": "Navan,Inc.-LightspeedVenturePartnersX,L.P.외8인",
+    "personName": "Lightspeed Venture Partners X, L.P. 외 8인",
+    "personType": "insider",
+    "company": "Navan, Inc.",
+    "amount": 11729157.87
+   },
+   {
+    "rank": 12,
+    "personId": "Everpure,Inc.-ColgroveJohn",
+    "personName": "Colgrove John",
+    "personType": "insider",
+    "company": "Everpure, Inc.",
+    "amount": 11037264.669999998
+   },
+   {
+    "rank": 13,
+    "personId": "HewlettPackardEnterpriseCo-RUSSOFIDELMA",
+    "personName": "RUSSO FIDELMA",
+    "personType": "insider",
+    "company": "Hewlett Packard Enterprise Co",
+    "amount": 10911250.798
+   },
+   {
+    "rank": 14,
+    "personId": "HewlettPackardEnterpriseCo-MacDonaldNeilB",
+    "personName": "MacDonald Neil B",
+    "personType": "insider",
+    "company": "Hewlett Packard Enterprise Co",
+    "amount": 8331540.4714
+   },
+   {
+    "rank": 15,
+    "personId": "RISKIFIEDLTD.-FeldmanAssaf",
+    "personName": "Feldman Assaf",
+    "personType": "insider",
+    "company": "RISKIFIED LTD.",
+    "amount": 8213106.926100001
+   },
+   {
+    "rank": 16,
+    "personId": "CARVANACO.-HUSTONBENJAMINE.",
+    "personName": "HUSTON BENJAMIN E.",
+    "personType": "insider",
+    "company": "CARVANA CO.",
+    "amount": 8190568.04
+   },
+   {
+    "rank": 17,
+    "personId": "VIVMARKRESIDENTIAL-NEITHERCUTDAVIDJ",
+    "personName": "NEITHERCUT DAVID J",
+    "personType": "insider",
+    "company": "VIVMARK RESIDENTIAL",
+    "amount": 6553500
+   },
+   {
+    "rank": 18,
+    "personId": "ApolloGlobalManagement,Inc.-BelardiJamesRichard",
+    "personName": "Belardi James Richard",
+    "personType": "insider",
+    "company": "Apollo Global Management, Inc.",
+    "amount": 6262122.9054000005
+   },
+   {
+    "rank": 19,
+    "personId": "AmerSports,Inc.-HaseldenStuart",
+    "personName": "Haselden Stuart",
+    "personType": "insider",
+    "company": "Amer Sports, Inc.",
+    "amount": 5891469.72
+   },
+   {
+    "rank": 20,
+    "personId": "AveryDennisonCorp-ButierMitchellR",
+    "personName": "Butier Mitchell R",
+    "personType": "insider",
+    "company": "Avery Dennison Corp",
+    "amount": 5665367.3196
+   }
+  ],
+  "30": [
+   {
+    "rank": 1,
     "personId": "MedlineInc.-BCP8HoldingsMozartManagerL.L.C.외6인",
     "personName": "BCP 8 Holdings Mozart Manager L.L.C. 외 6인",
     "personType": "insider",
@@ -346,7 +660,7 @@
     "amount": 821598166.8642
    },
    {
-    "rank": 3,
+    "rank": 2,
     "personId": "MedlineInc.-BXMozartML-2HoldcoL.P.외8인",
     "personName": "BX Mozart ML-2 Holdco L.P. 외 8인",
     "personType": "insider",
@@ -354,7 +668,7 @@
     "amount": 821598166.8642
    },
    {
-    "rank": 4,
+    "rank": 3,
     "personId": "MedlineInc.-Hellman&FriedmanCapitalPartnersX(Parallel),L.P.외8인",
     "personName": "Hellman & Friedman Capital Partners X (Parallel), L.P. 외 8인",
     "personType": "insider",
@@ -362,7 +676,7 @@
     "amount": 789520705.8441
    },
    {
-    "rank": 5,
+    "rank": 4,
     "personId": "INNSUITESHOSPITALITYTRUST-WIRTHJAMESF",
     "personName": "WIRTH JAMES F",
     "personType": "insider",
@@ -370,7 +684,7 @@
     "amount": 625375000
    },
    {
-    "rank": 6,
+    "rank": 5,
     "personId": "PrimoBrandsCorp-ORCPIIIDETopCoGP,LLC외4인",
     "personName": "ORCP III DE TopCo GP, LLC 외 4인",
     "personType": "insider",
@@ -378,7 +692,7 @@
     "amount": 614873915.92
    },
    {
-    "rank": 7,
+    "rank": 6,
     "personId": "PrimoBrandsCorp-LeeTonyW",
     "personName": "Lee Tony W",
     "personType": "insider",
@@ -386,7 +700,7 @@
     "amount": 614873915.92
    },
    {
-    "rank": 8,
+    "rank": 7,
     "personId": "IntegerHoldingsCorp-KKRGroupPartnershipL.P.외6인",
     "personName": "KKR Group Partnership L.P. 외 6인",
     "personType": "insider",
@@ -394,7 +708,7 @@
     "amount": 603716979
    },
    {
-    "rank": 9,
+    "rank": 8,
     "personId": "IntegerHoldingsCorp-TarheelInvestorsIIIL.P.외6인",
     "personName": "Tarheel Investors III L.P. 외 6인",
     "personType": "insider",
@@ -402,7 +716,7 @@
     "amount": 603716979
    },
    {
-    "rank": 10,
+    "rank": 9,
     "personId": "RocketCompanies,Inc.-GilbertJenniferL.",
     "personName": "Gilbert Jennifer L.",
     "personType": "insider",
@@ -410,7 +724,23 @@
     "amount": 600000000
    },
    {
+    "rank": 10,
+    "personId": "LifeStanceHealthGroup,Inc.-TPGGPA,LLC외2인",
+    "personName": "TPG GP A, LLC 외 2인",
+    "personType": "insider",
+    "company": "LifeStance Health Group, Inc.",
+    "amount": 589325256.96
+   },
+   {
     "rank": 11,
+    "personId": "StandardAero,Inc.-CarlyleGroupInc.외9인",
+    "personName": "Carlyle Group Inc. 외 9인",
+    "personType": "insider",
+    "company": "StandardAero, Inc.",
+    "amount": 452454355.665
+   },
+   {
+    "rank": 12,
     "personId": "BLACKBAUDINC-CLEARLAKECAPITALGROUP,L.P.외2인",
     "personName": "CLEARLAKE CAPITAL GROUP, L.P. 외 2인",
     "personType": "insider",
@@ -418,7 +748,15 @@
     "amount": 414160000
    },
    {
-    "rank": 12,
+    "rank": 13,
+    "personId": "Chewy,Inc.-ArgosHoldingsGPLLC외4인",
+    "personName": "Argos Holdings GP LLC 외 4인",
+    "personType": "insider",
+    "company": "Chewy, Inc.",
+    "amount": 400000008
+   },
+   {
+    "rank": 14,
     "personId": "MedlineInc.-CarlyleMozartCoinvestmentHoldings,L.P.외4인",
     "personName": "Carlyle Mozart Coinvestment Holdings, L.P. 외 4인",
     "personType": "insider",
@@ -426,7 +764,7 @@
     "amount": 384576795.7506
    },
    {
-    "rank": 13,
+    "rank": 15,
     "personId": "MedlineInc.-CarlyleGroupInc.외8인",
     "personName": "Carlyle Group Inc. 외 8인",
     "personType": "insider",
@@ -434,7 +772,7 @@
     "amount": 384576795.7506
    },
    {
-    "rank": 14,
+    "rank": 16,
     "personId": "MedlineInc.-CPCircleMLHoldcoGP,LLC외8인",
     "personName": "CP Circle ML Holdco GP, LLC 외 8인",
     "personType": "insider",
@@ -442,7 +780,7 @@
     "amount": 384576795.7506
    },
    {
-    "rank": 15,
+    "rank": 17,
     "personId": "MedlineInc.-TCGroupCaymanInvestmentHoldings,L.P.외5인",
     "personName": "TC Group Cayman Investment Holdings, L.P. 외 5인",
     "personType": "insider",
@@ -450,15 +788,15 @@
     "amount": 384576795.7506
    },
    {
-    "rank": 16,
-    "personId": "FIRSTADVANTAGECORP-SLTAV(GP),L.L.C.외5인",
-    "personName": "SLTA V (GP), L.L.C. 외 5인",
+    "rank": 18,
+    "personId": "AllianceLaundryHoldingsInc.-BDTCAPITALPARTNERS,LLC외6인",
+    "personName": "BDT CAPITAL PARTNERS, LLC 외 6인",
     "personType": "insider",
-    "company": "FIRST ADVANTAGE CORP",
-    "amount": 324000000
+    "company": "Alliance Laundry Holdings Inc.",
+    "amount": 346500000
    },
    {
-    "rank": 17,
+    "rank": 19,
     "personId": "Anthropic,PBC-AmodeiDaniela",
     "personName": "Amodei Daniela",
     "personType": "insider",
@@ -466,28 +804,12 @@
     "amount": 280405374
    },
    {
-    "rank": 18,
+    "rank": 20,
     "personId": "Anthropic,PBC-AmodeiDario",
     "personName": "Amodei Dario",
     "personType": "insider",
     "company": "Anthropic, PBC",
     "amount": 280405374
-   },
-   {
-    "rank": 19,
-    "personId": "Moderna,Inc.-HogeStephen",
-    "personName": "Hoge Stephen",
-    "personType": "insider",
-    "company": "Moderna, Inc.",
-    "amount": 237061198.90999997
-   },
-   {
-    "rank": 20,
-    "personId": "LoarHoldingsInc.-CarpenitoAnthony",
-    "personName": "Carpenito Anthony",
-    "personType": "insider",
-    "company": "Loar Holdings Inc.",
-    "amount": 182851202.59600002
    }
   ],
   "90": [
@@ -605,6 +927,14 @@
    },
    {
     "rank": 15,
+    "personId": "StandardAero,Inc.-CarlyleGroupInc.외9인",
+    "personName": "Carlyle Group Inc. 외 9인",
+    "personType": "insider",
+    "company": "StandardAero, Inc.",
+    "amount": 452454355.665
+   },
+   {
+    "rank": 16,
     "personId": "BLACKBAUDINC-CLEARLAKECAPITALGROUP,L.P.외2인",
     "personName": "CLEARLAKE CAPITAL GROUP, L.P. 외 2인",
     "personType": "insider",
@@ -612,15 +942,23 @@
     "amount": 414160000
    },
    {
-    "rank": 16,
+    "rank": 17,
+    "personId": "Chewy,Inc.-ArgosHoldingsGPLLC외4인",
+    "personName": "Argos Holdings GP LLC 외 4인",
+    "personType": "insider",
+    "company": "Chewy, Inc.",
+    "amount": 400000008
+   },
+   {
+    "rank": 18,
     "personId": "TALOSENERGYINC.-ControlEmpresarialdeCapitalesS.A.deC.V.",
     "personName": "Control Empresarial de Capitales S.A. de C.V.",
     "personType": "insider",
     "company": "TALOS ENERGY INC.",
-    "amount": 405015773.8429
+    "amount": 391437912.1429
    },
    {
-    "rank": 17,
+    "rank": 19,
     "personId": "MedlineInc.-CarlyleMozartCoinvestmentHoldings,L.P.외4인",
     "personName": "Carlyle Mozart Coinvestment Holdings, L.P. 외 4인",
     "personType": "insider",
@@ -628,25 +966,9 @@
     "amount": 384576795.7506
    },
    {
-    "rank": 18,
+    "rank": 20,
     "personId": "MedlineInc.-CarlyleGroupInc.외8인",
     "personName": "Carlyle Group Inc. 외 8인",
-    "personType": "insider",
-    "company": "Medline Inc.",
-    "amount": 384576795.7506
-   },
-   {
-    "rank": 19,
-    "personId": "MedlineInc.-CPCircleMLHoldcoGP,LLC외8인",
-    "personName": "CP Circle ML Holdco GP, LLC 외 8인",
-    "personType": "insider",
-    "company": "Medline Inc.",
-    "amount": 384576795.7506
-   },
-   {
-    "rank": 20,
-    "personId": "MedlineInc.-TCGroupCaymanInvestmentHoldings,L.P.외5인",
-    "personName": "TC Group Cayman Investment Holdings, L.P. 외 5인",
     "personType": "insider",
     "company": "Medline Inc.",
     "amount": 384576795.7506
