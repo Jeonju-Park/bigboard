@@ -1,5 +1,6781 @@
 [
  {
+  "id": "house-20038106-0",
+  "personName": "Dwight Evans",
+  "personType": "politician",
+  "title": "하원의원 · PA03",
+  "company": "NVIDIA Corporation - Common Stock",
+  "stockCode": "NVDA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": null,
+  "totalAmount": null,
+  "tradeDate": "2026-12-11",
+  "discloseDate": "2026-12-23",
+  "reportReason": "주식 거래",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": null,
+  "holdingAfter": null,
+  "details": [],
+  "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+  "isAmended": false,
+  "amountRange": {
+   "min": 1001,
+   "max": 15000
+  },
+  "ownerType": "self",
+  "transactionCode": "S",
+  "assetType": "ST",
+  "filingLagDays": 12
+ },
+ {
+  "id": "0002169531-26-000002",
+  "personName": "Oshana Robert",
+  "personType": "insider",
+  "title": "Chief of Software Digital & AI",
+  "company": "ANALOG DEVICES INC",
+  "stockCode": "ADI",
+  "direction": "buy",
+  "unitPrice": 364.096,
+  "quantity": 15.856,
+  "totalAmount": 5773.106176,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 16666.61,
+  "holdingAfter": 16682.466,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 364.096,
+    "qty": 15.856
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6281/000216953126000002/0002169531-26-000002-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002169442-26-000004",
+  "personName": "Powell Deborah Williams",
+  "personType": "insider",
+  "title": "SVP, Utility Operations",
+  "company": "PORTLAND GENERAL ELECTRIC CO /OR/",
+  "stockCode": "POR",
+  "direction": "sell",
+  "unitPrice": 44.1,
+  "quantity": 325,
+  "totalAmount": 14332.5,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 12234,
+  "holdingAfter": 11909,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 44.1,
+    "qty": -325
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/784977/000216944226000004/0002169442-26-000004-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002162082-26-000010",
+  "personName": "Carson, LLC 외 6인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "GAIA, INC",
+  "stockCode": "GAIA",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 285810,
+  "totalAmount": 354586.757,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1965918,
+  "holdingAfter": 2251728,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 1.2312,
+    "qty": 70000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 1.2312,
+    "qty": 70000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 1.2497,
+    "qty": 72905
+   },
+   {
+    "date": "2026-12-22",
+    "price": 1.2497,
+    "qty": 72905
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2165158/000216208226000010/0002162082-26-000010-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002150747-26-000005",
+  "personName": "Jewell Renee Marie-Bentley",
+  "personType": "insider",
+  "title": "Chief Accounting Officer",
+  "company": "PINTEREST, INC.",
+  "stockCode": "PINS",
+  "direction": "sell",
+  "unitPrice": 20.65,
+  "quantity": 2042,
+  "totalAmount": 42167.299999999996,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 101154,
+  "holdingAfter": 99112,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 20.65,
+    "qty": -2042
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2150747/000215074726000005/0002150747-26-000005-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002119764-26-000073",
+  "personName": "Elsztain Alejandro Gustavo",
+  "personType": "insider",
+  "title": "Director",
+  "company": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+  "stockCode": "LND",
+  "direction": "buy",
+  "unitPrice": 2.8246,
+  "quantity": 13381,
+  "totalAmount": 37795.9726,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 828965,
+  "holdingAfter": 842346,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 2.8246,
+    "qty": 13381
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1499849/000211976426000073/0002119764-26-000073-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002117342-26-000004",
+  "personName": "Staubo Karl Fredrik",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "GOLAR LNG LTD",
+  "stockCode": "GLNG",
+  "direction": "buy",
+  "unitPrice": 45,
+  "quantity": 15000,
+  "totalAmount": 675000,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 32000,
+  "holdingAfter": 47000,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 45,
+    "qty": 15000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1207179/000211734226000004/0002117342-26-000004-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002114118-26-000002",
+  "personName": "WANG HSIANG CHIH",
+  "personType": "insider",
+  "title": "Director",
+  "company": "OBOOK HOLDINGS INC.",
+  "stockCode": "OWLS",
+  "direction": "buy",
+  "unitPrice": 0.5211,
+  "quantity": 10000,
+  "totalAmount": 5211,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 242500,
+  "holdingAfter": 252500,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.5211,
+    "qty": 10000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2025416/000211411826000002/0002114118-26-000002-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002106873-26-000019",
+  "personName": "Brown Claude Leonard",
+  "personType": "insider",
+  "title": "Chief Business Officer",
+  "company": "PINTEREST, INC.",
+  "stockCode": "PINS",
+  "direction": "sell",
+  "unitPrice": 20.6445,
+  "quantity": 12893,
+  "totalAmount": 266169.5385,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1030170,
+  "holdingAfter": 1017277,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 20.6445,
+    "qty": -12893
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2106873/000210687326000019/0002106873-26-000019-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002099916-26-000016",
+  "personName": "Colendich Katie Marie",
+  "personType": "insider",
+  "title": "GC, Corporate Secretary",
+  "company": "Asana, Inc.",
+  "stockCode": "ASAN",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 21227,
+  "totalAmount": 161158.4284,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 169162,
+  "holdingAfter": 147935,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 7.4231,
+    "qty": -7436
+   },
+   {
+    "date": "2026-12-22",
+    "price": 7.69,
+    "qty": -8473
+   },
+   {
+    "date": "2026-12-22",
+    "price": 7.6726,
+    "qty": -5318
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1477720/000209991626000016/0002099916-26-000016-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002082930-26-000028",
+  "personName": "Rogers Chris",
+  "personType": "insider",
+  "title": "President and CEO",
+  "company": "Maplebear Inc.",
+  "stockCode": "CART",
+  "direction": "sell",
+  "unitPrice": 56.3,
+  "quantity": 8987,
+  "totalAmount": 505968.1,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 811937,
+  "holdingAfter": 802950,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 56.3,
+    "qty": -8987
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1579091/000208293026000028/0002082930-26-000028-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002075006-26-000012",
+  "personName": "Rogers Daniel Mark",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Asana, Inc.",
+  "stockCode": "ASAN",
+  "direction": "sell",
+  "unitPrice": 7.4231,
+  "quantity": 75519,
+  "totalAmount": 560585.0889,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1437022,
+  "holdingAfter": 1361503,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 7.4231,
+    "qty": -75519
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1477720/000207500626000012/0002075006-26-000012-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0002048497-26-000042",
+  "personName": "Hopman Mark",
+  "personType": "insider",
+  "title": "Chief Commercial Officer",
+  "company": "Beta Bionics, Inc.",
+  "stockCode": "BBNX",
+  "direction": "sell",
+  "unitPrice": 25.17,
+  "quantity": 1203,
+  "totalAmount": 30279.510000000002,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 103943,
+  "holdingAfter": 102740,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 25.17,
+    "qty": -1203
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1674632/000204849726000042/0002048497-26-000042-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001990106-26-000033",
+  "personName": "Fong Morgan",
+  "personType": "insider",
+  "title": "Chief Legal Officer",
+  "company": "Maplebear Inc.",
+  "stockCode": "CART",
+  "direction": "sell",
+  "unitPrice": 56.2911,
+  "quantity": 18390,
+  "totalAmount": 1035193.329,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 552524,
+  "holdingAfter": 534134,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 56.2911,
+    "qty": -18390
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1990106/000199010626000033/0001990106-26-000033-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001983112-26-000014",
+  "personName": "Zugelder Dan",
+  "personType": "insider",
+  "title": "EVP, Chief Revenue Officer",
+  "company": "Dynatrace, Inc.",
+  "stockCode": "DT",
+  "direction": "sell",
+  "unitPrice": 51.45,
+  "quantity": 5153,
+  "totalAmount": 265121.85000000003,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 78171,
+  "holdingAfter": 73018,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 51.45,
+    "qty": -5153
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1773383/000198311226000014/0001983112-26-000014-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001976408-26-001068",
+  "personName": "Erel Tami",
+  "personType": "insider",
+  "title": "CBO",
+  "company": "Nayax Ltd.",
+  "stockCode": "NYAX",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 6881,
+  "totalAmount": 346694.3312,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 52596,
+  "holdingAfter": 45715,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 49.2049,
+    "qty": -3500
+   },
+   {
+    "date": "2026-12-22",
+    "price": 51.6052,
+    "qty": -3381
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2081586/000197640826001068/0001976408-26-001068-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001968270-26-000017",
+  "personName": "Sentonas Michael",
+  "personType": "insider",
+  "title": "PRESIDENT",
+  "company": "CrowdStrike Holdings, Inc.",
+  "stockCode": "CRWD",
+  "direction": "sell",
+  "unitPrice": 256.41,
+  "quantity": 48860,
+  "totalAmount": 12528192.600000001,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1245520,
+  "holdingAfter": 1196660,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 256.41,
+    "qty": -48860
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000196827026000017/0001968270-26-000017-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001967575-26-000020",
+  "personName": "Scott Jacob",
+  "personType": "insider",
+  "title": "GENERAL COUNSEL AND CORP. SEC.",
+  "company": "Sprinklr, Inc.",
+  "stockCode": "CXM",
+  "direction": "sell",
+  "unitPrice": 5.88,
+  "quantity": 685,
+  "totalAmount": 4027.7999999999997,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 507605,
+  "holdingAfter": 506920,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 5.88,
+    "qty": -685
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967575/000196757526000020/0001967575-26-000020-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001921602-26-000014",
+  "personName": "Saha Anurag",
+  "personType": "insider",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "company": "CrowdStrike Holdings, Inc.",
+  "stockCode": "CRWD",
+  "direction": "sell",
+  "unitPrice": 256.41,
+  "quantity": 6062,
+  "totalAmount": 1554357.4200000002,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 181103,
+  "holdingAfter": 175041,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 256.41,
+    "qty": -6062
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000014/0001921602-26-000014-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001920484-26-000016",
+  "personName": "SROKA DIANA",
+  "personType": "insider",
+  "title": "Director",
+  "company": "SOUNDHOUND AI, INC.",
+  "stockCode": "SOUN",
+  "direction": "sell",
+  "unitPrice": 2.75,
+  "quantity": 1552,
+  "totalAmount": 4268,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 171719,
+  "holdingAfter": 170167,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 2.75,
+    "qty": -1552
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1840856/000192048426000016/0001920484-26-000016-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001887616-26-000028",
+  "personName": "Kelly Patrick Arthur",
+  "personType": "insider",
+  "title": "Co-President and COO",
+  "company": "Cipher Digital Inc.",
+  "stockCode": "CIFR",
+  "direction": "sell",
+  "unitPrice": 7.46,
+  "quantity": 100000,
+  "totalAmount": 746000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2309252,
+  "holdingAfter": 2209252,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 7.46,
+    "qty": -100000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1819989/000188761626000028/0001887616-26-000028-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001870974-26-000038",
+  "personName": "Ghamsari Nima",
+  "personType": "insider",
+  "title": "HEAD OF BLEND",
+  "company": "Blend Labs, Inc.",
+  "stockCode": "BLND",
+  "direction": "sell",
+  "unitPrice": 0.695,
+  "quantity": 37016,
+  "totalAmount": 25726.12,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 7534389,
+  "holdingAfter": 7497373,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.695,
+    "qty": -37016
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1855747/000187097426000038/0001870974-26-000038-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001858398-26-000014",
+  "personName": "Mehrotra Parth",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Privia Health Group, Inc.",
+  "stockCode": "PRVA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 118670,
+  "totalAmount": 3207637.3,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 218670,
+  "holdingAfter": 100000,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 27,
+    "qty": -100000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 27.19,
+    "qty": -18670
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1858398/000185839826000014/0001858398-26-000014-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001846069-26-000201",
+  "personName": "How Antoinette",
+  "personType": "insider",
+  "title": "Chief Accounting Officer",
+  "company": "Nextdoor Holdings, Inc.",
+  "stockCode": "NXDR",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 51158,
+  "totalAmount": 141421.2438,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 91344,
+  "holdingAfter": 40186,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.7383,
+    "qty": -40186
+   },
+   {
+    "date": "2026-12-22",
+    "price": 2.86,
+    "qty": -10972
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2083093/000184606926000201/0001846069-26-000201-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001839799-26-000164",
+  "personName": "Gillespie Charles",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "GRANDSTAND Ltd",
+  "stockCode": "GRSD",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 760940,
+  "totalAmount": null,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3207234,
+  "holdingAfter": 3968174,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": null,
+    "qty": 249998
+   },
+   {
+    "date": "2026-12-22",
+    "price": null,
+    "qty": 122192
+   },
+   {
+    "date": "2026-12-23",
+    "price": null,
+    "qty": 388750
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839799/000183979926000164/0001839799-26-000164-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001835040-26-000033",
+  "personName": "STETZ MATTIAS",
+  "personType": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Rush Street Interactive, Inc.",
+  "stockCode": "RSI",
+  "direction": "sell",
+  "unitPrice": 14.0062,
+  "quantity": 20000,
+  "totalAmount": 280124,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 137874,
+  "holdingAfter": 117874,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 14.0062,
+    "qty": -20000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1793659/000183504026000033/0001835040-26-000033-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001818383-26-000303",
+  "personName": "Yi Steven",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "MediaAlpha, Inc.",
+  "stockCode": "MAX",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 64629,
+  "totalAmount": 912240.0985000001,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1888390,
+  "holdingAfter": 1823761,
+  "details": [
+   {
+    "date": "2026-12-18",
+    "price": 14.0443,
+    "qty": -19946
+   },
+   {
+    "date": "2026-12-21",
+    "price": 14.1481,
+    "qty": -30131
+   },
+   {
+    "date": "2026-12-22",
+    "price": 14.1465,
+    "qty": -14144
+   },
+   {
+    "date": "2026-12-23",
+    "price": 14.0392,
+    "qty": -408
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1818383/000181838326000303/0001818383-26-000303-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001818383-26-000302",
+  "personName": "Cramer Keith",
+  "personType": "insider",
+  "title": "Chief Revenue Officer",
+  "company": "MediaAlpha, Inc.",
+  "stockCode": "MAX",
+  "direction": "sell",
+  "unitPrice": 14.1121,
+  "quantity": 12000,
+  "totalAmount": 169345.2,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 237078,
+  "holdingAfter": 225078,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 14.1121,
+    "qty": -12000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829989/000181838326000302/0001818383-26-000302-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001785329-26-000019",
+  "personName": "KELLOGG CLARK C",
+  "personType": "insider",
+  "title": "Director",
+  "company": "FIRST MERCHANTS CORP",
+  "stockCode": "FRME",
+  "direction": "buy",
+  "unitPrice": 32.84,
+  "quantity": 450,
+  "totalAmount": 14778.000000000002,
+  "tradeDate": "2026-12-17",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 16503.496,
+  "holdingAfter": 16953.496,
+  "details": [
+   {
+    "date": "2026-12-17",
+    "price": 32.84,
+    "qty": 450
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/712534/000178532926000019/0001785329-26-000019-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 6,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001783108-26-000042",
+  "personName": "Pursley James",
+  "personType": "insider",
+  "title": "President",
+  "company": "Hinge Health, Inc.",
+  "stockCode": "HNGE",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 25000,
+  "totalAmount": 3312468.9188,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 656833,
+  "holdingAfter": 631833,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 131.1304,
+    "qty": -2088
+   },
+   {
+    "date": "2026-12-21",
+    "price": 132.0872,
+    "qty": -7286
+   },
+   {
+    "date": "2026-12-21",
+    "price": 132.8694,
+    "qty": -15526
+   },
+   {
+    "date": "2026-12-21",
+    "price": 133.51,
+    "qty": -100
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1673743/000178310826000042/0001783108-26-000042-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001780660-26-000026",
+  "personName": "LO FRANCIS",
+  "personType": "insider",
+  "title": "Chief People Officer",
+  "company": "Adaptive Biotechnologies Corp",
+  "stockCode": "ADPT",
+  "direction": "sell",
+  "unitPrice": 32.81,
+  "quantity": 2500,
+  "totalAmount": 82025,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2500,
+  "holdingAfter": 0,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 32.81,
+    "qty": -2500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1478320/000178066026000026/0001780660-26-000026-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001778610-26-000031",
+  "personName": "Podbere Burt W.",
+  "personType": "insider",
+  "title": "CHIEF FINANCIAL OFFICER",
+  "company": "CrowdStrike Holdings, Inc.",
+  "stockCode": "CRWD",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 33742,
+  "totalAmount": 8660237.18,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 355919,
+  "holdingAfter": 322177,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 255.71,
+    "qty": -13049
+   },
+   {
+    "date": "2026-12-21",
+    "price": 256.56,
+    "qty": -5114
+   },
+   {
+    "date": "2026-12-21",
+    "price": 257.45,
+    "qty": -14879
+   },
+   {
+    "date": "2026-12-21",
+    "price": 258.33,
+    "qty": -700
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/0001778610-26-000031-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001778564-26-000239",
+  "personName": "Kurtz George",
+  "personType": "insider",
+  "title": "PRESIDENT AND CEO",
+  "company": "CrowdStrike Holdings, Inc.",
+  "stockCode": "CRWD",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 84740,
+  "totalAmount": 21650324.45,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 7046535,
+  "holdingAfter": 6961795,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 251.06,
+    "qty": -1317
+   },
+   {
+    "date": "2026-12-21",
+    "price": 251.98,
+    "qty": -3067
+   },
+   {
+    "date": "2026-12-21",
+    "price": 253.03,
+    "qty": -4249
+   },
+   {
+    "date": "2026-12-21",
+    "price": 254.04,
+    "qty": -4956
+   },
+   {
+    "date": "2026-12-21",
+    "price": 254.9,
+    "qty": -1140
+   },
+   {
+    "date": "2026-12-21",
+    "price": 256.34,
+    "qty": -50543
+   },
+   {
+    "date": "2026-12-21",
+    "price": 256.91,
+    "qty": -6210
+   },
+   {
+    "date": "2026-12-21",
+    "price": 257.82,
+    "qty": -2640
+   },
+   {
+    "date": "2026-12-21",
+    "price": 258.95,
+    "qty": -518
+   },
+   {
+    "date": "2026-12-21",
+    "price": 259.8,
+    "qty": -100
+   },
+   {
+    "date": "2026-12-22",
+    "price": 251,
+    "qty": -720
+   },
+   {
+    "date": "2026-12-22",
+    "price": 252.02,
+    "qty": -1861
+   },
+   {
+    "date": "2026-12-22",
+    "price": 252.89,
+    "qty": -4062
+   },
+   {
+    "date": "2026-12-22",
+    "price": 253.72,
+    "qty": -2557
+   },
+   {
+    "date": "2026-12-22",
+    "price": 254.78,
+    "qty": -600
+   },
+   {
+    "date": "2026-12-22",
+    "price": 255.8,
+    "qty": -200
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/0001778564-26-000239-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001773914-26-000053",
+  "personName": "Silbermann Benjamin",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "PINTEREST, INC.",
+  "stockCode": "PINS",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 93750,
+  "totalAmount": 1922545.3125,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 140625,
+  "holdingAfter": 46875,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 20.3807,
+    "qty": -46875
+   },
+   {
+    "date": "2026-12-23",
+    "price": 20.6336,
+    "qty": -46875
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1506293/000177391426000053/0001773914-26-000053-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001769628-26-000504",
+  "personName": "Agrawal Nitin",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "CoreWeave, Inc.",
+  "stockCode": "CRWV",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 57483,
+  "totalAmount": 3000023.8377,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 149408,
+  "holdingAfter": 91925,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 51.6113,
+    "qty": -21300
+   },
+   {
+    "date": "2026-12-22",
+    "price": 52.4374,
+    "qty": -32102
+   },
+   {
+    "date": "2026-12-22",
+    "price": 53.2609,
+    "qty": -4081
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058038/000176962826000504/0001769628-26-000504-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001730168-26-000104",
+  "personName": "O'Toole Amie Thuener",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Broadcom Inc.",
+  "stockCode": "AVGO",
+  "direction": "sell",
+  "unitPrice": 394.19,
+  "quantity": 787,
+  "totalAmount": 310227.52999999997,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 47047.036,
+  "holdingAfter": 46260.036,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 394.19,
+    "qty": -787
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/0001730168-26-000104-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001730168-26-000102",
+  "personName": "TAN HOCK E",
+  "personType": "insider",
+  "title": "President and CEO",
+  "company": "Broadcom Inc.",
+  "stockCode": "AVGO",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 43836,
+  "totalAmount": 17212646.74,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 135836,
+  "holdingAfter": 92000,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 395.965,
+    "qty": -18836
+   },
+   {
+    "date": "2026-12-23",
+    "price": 390.17,
+    "qty": -25000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/0001730168-26-000102-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001730168-26-000100",
+  "personName": "Brazeal Mark David",
+  "personType": "insider",
+  "title": "Chief Legal & Corp Affairs Ofc",
+  "company": "Broadcom Inc.",
+  "stockCode": "AVGO",
+  "direction": "sell",
+  "unitPrice": 398.77,
+  "quantity": 12657,
+  "totalAmount": 5047231.89,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 184185,
+  "holdingAfter": 171528,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 398.77,
+    "qty": -12657
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1627720/000173016826000100/0001730168-26-000100-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001717861-26-000028",
+  "personName": "Lyskawa Nancy",
+  "personType": "insider",
+  "title": "EVP & Chief Client Officer",
+  "company": "Rimini Street, Inc.",
+  "stockCode": "RMNI",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 14730,
+  "totalAmount": 74143.421,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 41474,
+  "holdingAfter": 26744,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 5.027,
+    "qty": -2300
+   },
+   {
+    "date": "2026-12-22",
+    "price": 5.0347,
+    "qty": -12430
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1717861/000171786126000028/0001717861-26-000028-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001716018-26-000008",
+  "personName": "Wells David K.",
+  "personType": "insider",
+  "title": "Vice President-CFO & Treasurer",
+  "company": "APPLIED INDUSTRIAL TECHNOLOGIES INC",
+  "stockCode": "AIT",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 4999,
+  "totalAmount": 1448174.3699999999,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 36924,
+  "holdingAfter": 31925,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 293.18,
+    "qty": -125
+   },
+   {
+    "date": "2026-12-21",
+    "price": 292.07,
+    "qty": -256
+   },
+   {
+    "date": "2026-12-21",
+    "price": 290.97,
+    "qty": -467
+   },
+   {
+    "date": "2026-12-21",
+    "price": 289.95,
+    "qty": -1406
+   },
+   {
+    "date": "2026-12-21",
+    "price": 289.04,
+    "qty": -2503
+   },
+   {
+    "date": "2026-12-21",
+    "price": 288.17,
+    "qty": -242
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/109563/000171601826000008/0001716018-26-000008-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001709630-26-000007",
+  "personName": "Troim Tor Olav",
+  "personType": "insider",
+  "title": "Director",
+  "company": "GOLAR LNG LTD",
+  "stockCode": "GLNG",
+  "direction": "buy",
+  "unitPrice": 45.22,
+  "quantity": 100000,
+  "totalAmount": 4522000,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3050000,
+  "holdingAfter": 3150000,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 45.22,
+    "qty": 100000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1207179/000170963026000007/0001709630-26-000007-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001700626-26-000010",
+  "personName": "McKinnon Todd",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Okta, Inc.",
+  "stockCode": "OKTA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 10338,
+  "totalAmount": 2300274.4303,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 18884,
+  "holdingAfter": 8546,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 219.6326,
+    "qty": -1792
+   },
+   {
+    "date": "2026-12-22",
+    "price": 220.4839,
+    "qty": -2130
+   },
+   {
+    "date": "2026-12-22",
+    "price": 221.2453,
+    "qty": -526
+   },
+   {
+    "date": "2026-12-22",
+    "price": 222.0223,
+    "qty": -823
+   },
+   {
+    "date": "2026-12-22",
+    "price": 223.0359,
+    "qty": -683
+   },
+   {
+    "date": "2026-12-22",
+    "price": 224.2516,
+    "qty": -1298
+   },
+   {
+    "date": "2026-12-22",
+    "price": 224.9202,
+    "qty": -2637
+   },
+   {
+    "date": "2026-12-22",
+    "price": 225.9155,
+    "qty": -449
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1700626/000170062626000010/0001700626-26-000010-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001692747-26-000006",
+  "personName": "Leverone Jason A.",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "OnKure Therapeutics, Inc.",
+  "stockCode": "OKUR",
+  "direction": "sell",
+  "unitPrice": 2.399,
+  "quantity": 309,
+  "totalAmount": 741.291,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 18500,
+  "holdingAfter": 18191,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.399,
+    "qty": -309
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1692747/000169274726000006/0001692747-26-000006-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001669866-26-000012",
+  "personName": "Garcia Marino",
+  "personType": "insider",
+  "title": "CEO AND PRESIDENT",
+  "company": "Dianthus Therapeutics, Inc. /DE/",
+  "stockCode": "DNTH",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 200000,
+  "totalAmount": 20257314.83,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 265333,
+  "holdingAfter": 65333,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 101.55,
+    "qty": -27042
+   },
+   {
+    "date": "2026-12-21",
+    "price": 102.72,
+    "qty": -31025
+   },
+   {
+    "date": "2026-12-22",
+    "price": 100.36,
+    "qty": -73241
+   },
+   {
+    "date": "2026-12-22",
+    "price": 101.53,
+    "qty": -23043
+   },
+   {
+    "date": "2026-12-23",
+    "price": 100.75,
+    "qty": -10000
+   },
+   {
+    "date": "2026-12-23",
+    "price": 101.53,
+    "qty": -26350
+   },
+   {
+    "date": "2026-12-23",
+    "price": 102.32,
+    "qty": -9299
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1690585/000166986626000012/0001669866-26-000012-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001666121-26-000046",
+  "personName": "Farquhar Scott",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Atlassian Corp",
+  "stockCode": "TEAM",
+  "direction": "sell",
+  "unitPrice": 128.709,
+  "quantity": 7574,
+  "totalAmount": 974841.966,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 165478,
+  "holdingAfter": 157904,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 128.709,
+    "qty": -7574
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1650372/000166612126000046/0001666121-26-000046-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001666120-26-000061",
+  "personName": "Cannon-Brookes Michael",
+  "personType": "insider",
+  "title": "CEO, Co-Founder",
+  "company": "Atlassian Corp",
+  "stockCode": "TEAM",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 13400,
+  "totalAmount": 1717108.0051999998,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 644146,
+  "holdingAfter": 657546,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 127.6463,
+    "qty": 6406
+   },
+   {
+    "date": "2026-12-22",
+    "price": 128.4821,
+    "qty": 6194
+   },
+   {
+    "date": "2026-12-22",
+    "price": 129.4846,
+    "qty": 800
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000061/0001666120-26-000061-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001662205-26-000028",
+  "personName": "Radakovich Lynn Vojvodich",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Dell Technologies Inc.",
+  "stockCode": "DELL",
+  "direction": "sell",
+  "unitPrice": 338.64,
+  "quantity": 2022,
+  "totalAmount": 684730.08,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 29730,
+  "holdingAfter": 27708,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 338.64,
+    "qty": -2022
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000166220526000028/0001662205-26-000028-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001651747-26-000003",
+  "personName": "HAMMER DAVID S",
+  "personType": "insider",
+  "title": "",
+  "company": "PIMCO MUNICIPAL INCOME FUND II",
+  "stockCode": "PML",
+  "direction": "buy",
+  "unitPrice": 6.425,
+  "quantity": 50000,
+  "totalAmount": 321250,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 0,
+  "holdingAfter": 50000,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 6.425,
+    "qty": 50000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1651747/000165174726000003/0001651747-26-000003-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001633897-26-000018",
+  "personName": "Mauch Robert P.",
+  "personType": "insider",
+  "title": "President & CEO",
+  "company": "Cencora, Inc.",
+  "stockCode": "COR",
+  "direction": "sell",
+  "unitPrice": 354,
+  "quantity": 1500,
+  "totalAmount": 531000,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 94795,
+  "holdingAfter": 93295,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 354,
+    "qty": -1500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1140859/000163389726000018/0001633897-26-000018-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081191",
+  "personName": "Cacioppo James",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Jushi Holdings Inc.",
+  "stockCode": "JUSH",
+  "direction": "buy",
+  "unitPrice": 0.246,
+  "quantity": 500000,
+  "totalAmount": 123000,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 5398968,
+  "holdingAfter": 5898968,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 0.246,
+    "qty": 500000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1455939/000162828026081191/0001628280-26-081191-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081187",
+  "personName": "BERMAN STEVEN L",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Dorman Products, Inc.",
+  "stockCode": "DORM",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 21437,
+  "totalAmount": 2766531.309,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 771153,
+  "holdingAfter": 749716,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 125.72,
+    "qty": -35
+   },
+   {
+    "date": "2026-12-21",
+    "price": 127.8162,
+    "qty": -3908
+   },
+   {
+    "date": "2026-12-21",
+    "price": 128.3884,
+    "qty": -8013
+   },
+   {
+    "date": "2026-12-22",
+    "price": 128.5301,
+    "qty": -668
+   },
+   {
+    "date": "2026-12-22",
+    "price": 129.425,
+    "qty": -1832
+   },
+   {
+    "date": "2026-12-23",
+    "price": 130.4778,
+    "qty": -6945
+   },
+   {
+    "date": "2026-12-23",
+    "price": 131.0034,
+    "qty": -36
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026081187/0001628280-26-081187-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081179",
+  "personName": "STAUB W RICHARD",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "IQVIA HOLDINGS INC.",
+  "stockCode": "IQV",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 7868,
+  "totalAmount": 2136165.4,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 13952,
+  "holdingAfter": 6084,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 271.45,
+    "qty": -7228
+   },
+   {
+    "date": "2026-12-22",
+    "price": 272.07,
+    "qty": -640
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1478242/000162828026081179/0001628280-26-081179-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081178",
+  "personName": "Kleinerman Christian",
+  "personType": "insider",
+  "title": "EVP, Product Management",
+  "company": "Snowflake Inc.",
+  "stockCode": "SNOW",
+  "direction": "sell",
+  "unitPrice": 293.37,
+  "quantity": 2621,
+  "totalAmount": 768922.77,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 233411,
+  "holdingAfter": 230790,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 293.37,
+    "qty": -2621
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1979088/000162828026081178/0001628280-26-081178-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081177",
+  "personName": "Grenfell Alistair",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "IQVIA HOLDINGS INC.",
+  "stockCode": "IQV",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 13000,
+  "totalAmount": 3541420,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 27124,
+  "holdingAfter": 14124,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 272.23,
+    "qty": -10000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 273.04,
+    "qty": -3000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2104640/000162828026081177/0001628280-26-081177-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081166",
+  "personName": "Raghunathan Vivek",
+  "personType": "insider",
+  "title": "SVP, Engineering",
+  "company": "Snowflake Inc.",
+  "stockCode": "SNOW",
+  "direction": "sell",
+  "unitPrice": 299.926,
+  "quantity": 6700,
+  "totalAmount": 2009504.2,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 226092,
+  "holdingAfter": 219392,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 299.926,
+    "qty": -6700
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2038740/000162828026081166/0001628280-26-081166-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081159",
+  "personName": "Krempa David",
+  "personType": "insider",
+  "title": "Chief Business Officer",
+  "company": "Eton Pharmaceuticals, Inc.",
+  "stockCode": "ETON",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 156614,
+  "totalAmount": 11039005.496000001,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 204995,
+  "holdingAfter": 48381,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 75,
+    "qty": -5000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 70.7919,
+    "qty": -84310
+   },
+   {
+    "date": "2026-12-21",
+    "price": 71.8747,
+    "qty": -14789
+   },
+   {
+    "date": "2026-12-21",
+    "price": 74.6088,
+    "qty": -901
+   },
+   {
+    "date": "2026-12-22",
+    "price": 69.5537,
+    "qty": -21228
+   },
+   {
+    "date": "2026-12-22",
+    "price": 70.5471,
+    "qty": -2364
+   },
+   {
+    "date": "2026-12-22",
+    "price": 71.5449,
+    "qty": -183
+   },
+   {
+    "date": "2026-12-23",
+    "price": 68.2048,
+    "qty": -18306
+   },
+   {
+    "date": "2026-12-23",
+    "price": 69.2808,
+    "qty": -9533
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1710340/000162828026081159/0001628280-26-081159-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081151",
+  "personName": "Boehme Alan",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Lovesac Co",
+  "stockCode": "LOVE",
+  "direction": "buy",
+  "unitPrice": 6.16,
+  "quantity": 4000,
+  "totalAmount": 24640,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 5238,
+  "holdingAfter": 9238,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 6.16,
+    "qty": 4000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2084751/000162828026081151/0001628280-26-081151-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081128",
+  "personName": "Leach Bryan",
+  "personType": "insider",
+  "title": "CEO AND PRESIDENT",
+  "company": "Ibotta, Inc.",
+  "stockCode": "IBTA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 15142,
+  "totalAmount": 843074.828,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 811571,
+  "holdingAfter": 796429,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 55.3744,
+    "qty": -8901
+   },
+   {
+    "date": "2026-12-21",
+    "price": 56.0904,
+    "qty": -6084
+   },
+   {
+    "date": "2026-12-21",
+    "price": 56.9,
+    "qty": -157
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1538379/000162828026081128/0001628280-26-081128-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081120",
+  "personName": "Juvenal Tobin W",
+  "personType": "insider",
+  "title": "Chief Commercial Officer",
+  "company": "CASTLE BIOSCIENCES INC",
+  "stockCode": "CSTL",
+  "direction": "sell",
+  "unitPrice": 36.5,
+  "quantity": 6577,
+  "totalAmount": 240060.5,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 19122,
+  "holdingAfter": 12545,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 36.5,
+    "qty": -6577
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1447362/000162828026081120/0001628280-26-081120-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001628280-26-081118",
+  "personName": "Hotz Lauren D",
+  "personType": "insider",
+  "title": "SVP, Chief Accounting Officer",
+  "company": "INTUIT INC.",
+  "stockCode": "INTU",
+  "direction": "sell",
+  "unitPrice": 276.1573,
+  "quantity": 1628,
+  "totalAmount": 449584.08440000005,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3276.8902,
+  "holdingAfter": 1648.8902,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 276.1573,
+    "qty": -1628
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1911779/000162828026081118/0001628280-26-081118-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001609284-26-000006",
+  "personName": "Saccomano Nicholas A",
+  "personType": "insider",
+  "title": "President and CEO",
+  "company": "OnKure Therapeutics, Inc.",
+  "stockCode": "OKUR",
+  "direction": "sell",
+  "unitPrice": 2.399,
+  "quantity": 90,
+  "totalAmount": 215.91,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 15160,
+  "holdingAfter": 15070,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.399,
+    "qty": -90
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1637715/000160928426000006/0001609284-26-000006-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001608425-26-000004",
+  "personName": "Kawwas Charlie B",
+  "personType": "insider",
+  "title": "President, SSG",
+  "company": "Broadcom Inc.",
+  "stockCode": "AVGO",
+  "direction": "sell",
+  "unitPrice": 395.6112,
+  "quantity": 9190,
+  "totalAmount": 3635666.928,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 787184,
+  "holdingAfter": 777994,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 395.6112,
+    "qty": -9190
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/0001608425-26-000004-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001596532-26-000342",
+  "personName": "Nightingale Todd",
+  "personType": "insider",
+  "title": "President and COO",
+  "company": "Arista Networks, Inc.",
+  "stockCode": "ANET",
+  "direction": "sell",
+  "unitPrice": 230,
+  "quantity": 1250,
+  "totalAmount": 287500,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 81754,
+  "holdingAfter": 80504,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 230,
+    "qty": -1250
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000342/0001596532-26-000342-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001596532-26-000341",
+  "personName": "Duda Kenneth",
+  "personType": "insider",
+  "title": "President and CTO",
+  "company": "Arista Networks, Inc.",
+  "stockCode": "ANET",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 43333,
+  "totalAmount": 9958531.123600002,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 73642,
+  "holdingAfter": 30309,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 227.8974,
+    "qty": -2160
+   },
+   {
+    "date": "2026-12-21",
+    "price": 228.7905,
+    "qty": -4858
+   },
+   {
+    "date": "2026-12-21",
+    "price": 229.8591,
+    "qty": -2462
+   },
+   {
+    "date": "2026-12-21",
+    "price": 230.8836,
+    "qty": -6757
+   },
+   {
+    "date": "2026-12-21",
+    "price": 231.4303,
+    "qty": -1096
+   },
+   {
+    "date": "2026-12-21",
+    "price": 227.8974,
+    "qty": -1993
+   },
+   {
+    "date": "2026-12-21",
+    "price": 228.7905,
+    "qty": -4484
+   },
+   {
+    "date": "2026-12-21",
+    "price": 229.8591,
+    "qty": -2272
+   },
+   {
+    "date": "2026-12-21",
+    "price": 230.8836,
+    "qty": -6239
+   },
+   {
+    "date": "2026-12-21",
+    "price": 231.4303,
+    "qty": -1012
+   },
+   {
+    "date": "2026-12-21",
+    "price": 227.8974,
+    "qty": -1246
+   },
+   {
+    "date": "2026-12-21",
+    "price": 228.7905,
+    "qty": -2802
+   },
+   {
+    "date": "2026-12-21",
+    "price": 229.8591,
+    "qty": -1420
+   },
+   {
+    "date": "2026-12-21",
+    "price": 230.8836,
+    "qty": -3900
+   },
+   {
+    "date": "2026-12-21",
+    "price": 231.4303,
+    "qty": -632
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/0001596532-26-000341-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001565687-26-000193",
+  "personName": "HALL JOHN T",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Intapp, Inc.",
+  "stockCode": "INTA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 3000,
+  "totalAmount": 123047.1,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 5820808,
+  "holdingAfter": 5817808,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 40.82,
+    "qty": -1455
+   },
+   {
+    "date": "2026-12-21",
+    "price": 41.2,
+    "qty": -1545
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1106566/000156568726000193/0001565687-26-000193-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001565687-26-000192",
+  "personName": "Baxter Ralph",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Intapp, Inc.",
+  "stockCode": "INTA",
+  "direction": "sell",
+  "unitPrice": 41.17,
+  "quantity": 4769,
+  "totalAmount": 196339.73,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 28353,
+  "holdingAfter": 23584,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 41.17,
+    "qty": -4769
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1869580/000156568726000192/0001565687-26-000192-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001554597-26-000009",
+  "personName": "Ferro Christopher G.",
+  "personType": "insider",
+  "title": "Chief Legal Officer",
+  "company": "PagerDuty, Inc.",
+  "stockCode": "PD",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 24679,
+  "totalAmount": 413021.23639999994,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 254367,
+  "holdingAfter": 229688,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 16.7352,
+    "qty": -23538
+   },
+   {
+    "date": "2026-12-22",
+    "price": 16.7468,
+    "qty": -1141
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554597/000155459726000009/0001554597-26-000009-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001548312-26-000069",
+  "personName": "Eberwein Jeffrey E.",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Star Equity Holdings, Inc.",
+  "stockCode": "STRR",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 3000,
+  "totalAmount": 27090,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 735863,
+  "holdingAfter": 732863,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 9.04,
+    "qty": -1000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 9.02,
+    "qty": -1000
+   },
+   {
+    "date": "2026-12-23",
+    "price": 9.03,
+    "qty": -1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1548312/000154831226000069/0001548312-26-000069-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001517413-26-000410",
+  "personName": "Bergman Artur",
+  "personType": "insider",
+  "title": "Chief Technology Officer",
+  "company": "Fastly, Inc.",
+  "stockCode": "FSLY",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 18519,
+  "totalAmount": 388222.88,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 968783,
+  "holdingAfter": 950264,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 20.96,
+    "qty": -18418
+   },
+   {
+    "date": "2026-12-21",
+    "price": 21.6,
+    "qty": -101
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1769490/000151741326000410/0001517413-26-000410-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001510281-26-000571",
+  "personName": "Saba Capital Management, L.P.",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "NEW GERMANY FUND INC",
+  "stockCode": "GF",
+  "direction": "buy",
+  "unitPrice": 9.9,
+  "quantity": 10268,
+  "totalAmount": 101653.2,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 4725921,
+  "holdingAfter": 4736189,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 9.9,
+    "qty": 10268
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/858706/000151028126000571/0001510281-26-000571-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001510281-26-000570",
+  "personName": "Saba Capital Management, L.P.",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "MEXICO FUND INC",
+  "stockCode": "MXF",
+  "direction": "buy",
+  "unitPrice": 19.86,
+  "quantity": 34963,
+  "totalAmount": 694365.1799999999,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3076817,
+  "holdingAfter": 3111780,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 19.86,
+    "qty": 34963
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/65433/000151028126000570/0001510281-26-000570-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001496862-26-000019",
+  "personName": "Ponder L Barbee IV",
+  "personType": "insider",
+  "title": "General Counsel",
+  "company": "Globalstar, Inc.",
+  "stockCode": "GSAT",
+  "direction": "sell",
+  "unitPrice": 87.6451,
+  "quantity": 19311,
+  "totalAmount": 1692514.5261,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 106446,
+  "holdingAfter": 87135,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 87.6451,
+    "qty": -19311
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1366868/000149686226000019/0001496862-26-000019-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058263",
+  "personName": "CHAN JIMMY",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "NightFood Holdings, Inc.",
+  "stockCode": "NGTF",
+  "direction": "buy",
+  "unitPrice": 0.01,
+  "quantity": 1000,
+  "totalAmount": 10,
+  "tradeDate": "2025-07-25",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 0,
+  "holdingAfter": 1000,
+  "details": [
+   {
+    "date": "2025-07-25",
+    "price": 0.01,
+    "qty": 1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1637454/000149315226058263/0001493152-26-058263-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 516,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058218",
+  "personName": "Gillespie Edward Oliver",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+  "stockCode": "AGIG",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 12627,
+  "totalAmount": 7915.92,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 217648,
+  "holdingAfter": 230275,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.56,
+    "qty": 3027
+   },
+   {
+    "date": "2026-12-22",
+    "price": 0.648,
+    "qty": 9600
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1156041/000149315226058218/0001493152-26-058218-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058198",
+  "personName": "Hong Zhifang",
+  "personType": "insider",
+  "title": "CEO",
+  "company": "DarkIris Inc.",
+  "stockCode": "DKI",
+  "direction": "buy",
+  "unitPrice": 1.2,
+  "quantity": 420000,
+  "totalAmount": 504000,
+  "tradeDate": "2026-11-25",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1786,
+  "holdingAfter": 421786,
+  "details": [
+   {
+    "date": "2026-11-25",
+    "price": 1.2,
+    "qty": 420000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226058198/0001493152-26-058198-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 28,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058192",
+  "personName": "Glickman Marc H.",
+  "personType": "insider",
+  "title": "SVP & Chief Medical Officer",
+  "company": "enVVeno Medical Corp",
+  "stockCode": "NVNO",
+  "direction": "sell",
+  "unitPrice": 5.5327,
+  "quantity": 45,
+  "totalAmount": 248.97150000000002,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 45,
+  "holdingAfter": 0,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 5.5327,
+    "qty": -45
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730171/000149315226058192/0001493152-26-058192-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058163",
+  "personName": "ZENTMAN SAMUEL M",
+  "personType": "insider",
+  "title": "Director",
+  "company": "ACORN ENERGY, INC.",
+  "stockCode": "ACFN",
+  "direction": "sell",
+  "unitPrice": 15.95,
+  "quantity": 1093,
+  "totalAmount": 17433.35,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 7242,
+  "holdingAfter": 6149,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 15.95,
+    "qty": -1093
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/880984/000149315226058163/0001493152-26-058163-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058134",
+  "personName": "Lewis Jon Slade",
+  "personType": "insider",
+  "title": "Director",
+  "company": "FibroBiologics, Inc.",
+  "stockCode": "FBLG",
+  "direction": "buy",
+  "unitPrice": 0.0553,
+  "quantity": 2851711,
+  "totalAmount": 157699.6183,
+  "tradeDate": "2026-12-17",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 0,
+  "holdingAfter": 2851711,
+  "details": [
+   {
+    "date": "2026-12-17",
+    "price": 0.0553,
+    "qty": 2851711
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 6,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058094",
+  "personName": "Kunz Hans Rudolf",
+  "personType": "insider",
+  "title": "Director",
+  "company": "RedCloud Holdings plc",
+  "stockCode": "RCT",
+  "direction": "buy",
+  "unitPrice": 3.5,
+  "quantity": 13682,
+  "totalAmount": 47887,
+  "tradeDate": "2026-12-10",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 75253,
+  "holdingAfter": 88935,
+  "details": [
+   {
+    "date": "2026-12-10",
+    "price": 3.5,
+    "qty": 13682
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2070779/000149315226058094/0001493152-26-058094-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 13,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058093",
+  "personName": "Senn Nikolaus Beat",
+  "personType": "insider",
+  "title": "Director",
+  "company": "RedCloud Holdings plc",
+  "stockCode": "RCT",
+  "direction": "buy",
+  "unitPrice": 3.5,
+  "quantity": 113781,
+  "totalAmount": 398233.5,
+  "tradeDate": "2026-12-10",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 118514,
+  "holdingAfter": 232295,
+  "details": [
+   {
+    "date": "2026-12-10",
+    "price": 3.5,
+    "qty": 113781
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 13,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-058023",
+  "personName": "A-6684 Ltd. 외 3인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "TOFUTTI BRANDS INC",
+  "stockCode": "TOFB",
+  "direction": "buy",
+  "unitPrice": 0.23,
+  "quantity": 27000,
+  "totalAmount": 6210,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 108000,
+  "holdingAfter": 135000,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 0.23,
+    "qty": 27000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167852/000149315226058023/0001493152-26-058023-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001493152-26-057972",
+  "personName": "Hallock Kenneth",
+  "personType": "insider",
+  "title": "CEO and CFO",
+  "company": "Greenwich LifeSciences, Inc.",
+  "stockCode": "GLSI",
+  "direction": "buy",
+  "unitPrice": 16.05,
+  "quantity": 62305,
+  "totalAmount": 999995.25,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 397333,
+  "holdingAfter": 459638,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 16.05,
+    "qty": 62305
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/0001493152-26-057972-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001477720-26-000072",
+  "personName": "Megji Aziz",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Asana, Inc.",
+  "stockCode": "ASAN",
+  "direction": "sell",
+  "unitPrice": 7.4231,
+  "quantity": 46363,
+  "totalAmount": 344157.1853,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 726721,
+  "holdingAfter": 680358,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 7.4231,
+    "qty": -46363
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1477720/000147772026000072/0001477720-26-000072-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001475597-26-000268",
+  "personName": "HRT FINANCIAL LP",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "Co-Diagnostics, Inc.",
+  "stockCode": "CODX",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 3518,
+  "totalAmount": null,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수·매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 59211,
+  "holdingAfter": 55693,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.5736,
+    "qty": 2954
+   },
+   {
+    "date": "2026-12-21",
+    "price": 0.5542,
+    "qty": -6472
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1692415/000147559726000268/0001475597-26-000268-index.htm",
+  "isAmended": false,
+  "transactionCode": "P/S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001437749-26-040682",
+  "personName": "LaPenta Robert V Jr",
+  "personType": "insider",
+  "title": "Director",
+  "company": "M-tron Industries, Inc.",
+  "stockCode": "MPTI",
+  "direction": "buy",
+  "unitPrice": 66.98,
+  "quantity": 500,
+  "totalAmount": 33490,
+  "tradeDate": "2026-12-17",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1052,
+  "holdingAfter": 1552,
+  "details": [
+   {
+    "date": "2026-12-17",
+    "price": 66.98,
+    "qty": 500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1543405/000143774926040682/0001437749-26-040682-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 6,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001437749-26-040673",
+  "personName": "Mikes Suzanne N",
+  "personType": "insider",
+  "title": "EVP, Chief Credit Officer",
+  "company": "CONSUMERS BANCORP INC /OH/",
+  "stockCode": "CBKM",
+  "direction": "buy",
+  "unitPrice": 31.68,
+  "quantity": 83,
+  "totalAmount": 2629.44,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 10188.843,
+  "holdingAfter": 10271.843,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 31.68,
+    "qty": 83
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1006830/000143774926040673/0001437749-26-040673-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001437749-26-040668",
+  "personName": "Lober Ralph J II",
+  "personType": "insider",
+  "title": "CEO & President",
+  "company": "CONSUMERS BANCORP INC /OH/",
+  "stockCode": "CBKM",
+  "direction": "buy",
+  "unitPrice": 31.66,
+  "quantity": 500,
+  "totalAmount": 15830,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 82227.739,
+  "holdingAfter": 82727.739,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 31.66,
+    "qty": 500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1006830/000143774926040668/0001437749-26-040668-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001434647-26-000101",
+  "personName": "McFarlane Neil F.",
+  "personType": "insider",
+  "title": "President and CEO",
+  "company": "ZEVRA THERAPEUTICS, INC.",
+  "stockCode": "ZVRA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 52202,
+  "totalAmount": 503988.9003,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 515602,
+  "holdingAfter": 463400,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 9.6823,
+    "qty": -26325
+   },
+   {
+    "date": "2026-12-22",
+    "price": 9.6264,
+    "qty": -25877
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1681098/000143464726000101/0001434647-26-000101-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001434647-26-000100",
+  "personName": "Thompson Rahsaan",
+  "personType": "insider",
+  "title": "Chief Legal & Compliance",
+  "company": "ZEVRA THERAPEUTICS, INC.",
+  "stockCode": "ZVRA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 9814,
+  "totalAmount": 94750.13870000001,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 62434,
+  "holdingAfter": 52620,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 9.6823,
+    "qty": -4949
+   },
+   {
+    "date": "2026-12-22",
+    "price": 9.6264,
+    "qty": -4865
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1788524/000143464726000100/0001434647-26-000100-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001434647-26-000099",
+  "personName": "Schafer Joshua",
+  "personType": "insider",
+  "title": "CCO",
+  "company": "ZEVRA THERAPEUTICS, INC.",
+  "stockCode": "ZVRA",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 15223,
+  "totalAmount": 146971.8315,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 89824,
+  "holdingAfter": 74601,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 9.6823,
+    "qty": -7677
+   },
+   {
+    "date": "2026-12-22",
+    "price": 9.6264,
+    "qty": -7546
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1945557/000143464726000099/0001434647-26-000099-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001418953-26-000011",
+  "personName": "Nersesian Ronald S.",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Keysight Technologies, Inc.",
+  "stockCode": "KEYS",
+  "direction": "sell",
+  "unitPrice": 333.84,
+  "quantity": 9533,
+  "totalAmount": 3182496.7199999997,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 161796.739,
+  "holdingAfter": 152263.739,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 333.84,
+    "qty": -9533
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601046/000141895326000011/0001418953-26-000011-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001398344-26-022224",
+  "personName": "KAMFAR RAMIN",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Bluerock Private Real Estate Fund",
+  "stockCode": "BPRE",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 215000,
+  "totalAmount": 2482805.5,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 4282986,
+  "holdingAfter": 4497986,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 11.5447,
+    "qty": 75000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 11.5869,
+    "qty": 75000
+   },
+   {
+    "date": "2026-12-23",
+    "price": 11.5067,
+    "qty": 65000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426022224/0001398344-26-022224-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001373604-26-000095",
+  "personName": "Leonard Braden Michael",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "LENZ Therapeutics, Inc.",
+  "stockCode": "LENZ",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 66747,
+  "totalAmount": 171957.5301,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 4303272,
+  "holdingAfter": 4370019,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.5743,
+    "qty": 65707
+   },
+   {
+    "date": "2026-12-22",
+    "price": 2.7,
+    "qty": 1040
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000095/0001373604-26-000095-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001363092-26-000008",
+  "personName": "Baughman Michael J",
+  "personType": "insider",
+  "title": "Exec VP, CFO & CAO",
+  "company": "EMERSON ELECTRIC CO",
+  "stockCode": "EMR",
+  "direction": "sell",
+  "unitPrice": 164,
+  "quantity": 3884,
+  "totalAmount": 636976,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 154700,
+  "holdingAfter": 150816,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 164,
+    "qty": -3884
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1363092/000136309226000008/0001363092-26-000008-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001354116-26-000004",
+  "personName": "Wright MaryAnn",
+  "personType": "insider",
+  "title": "Director",
+  "company": "MICRON TECHNOLOGY INC",
+  "stockCode": "MU",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 5000,
+  "totalAmount": 3916185,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 26333,
+  "holdingAfter": 21333,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 798.96,
+    "qty": -2000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 776.51,
+    "qty": -1500
+   },
+   {
+    "date": "2026-12-23",
+    "price": 769,
+    "qty": -1500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/0001354116-26-000004-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001339396-26-000106",
+  "personName": "Global GP LLC",
+  "personType": "insider",
+  "title": "",
+  "company": "GLOBAL PARTNERS LP",
+  "stockCode": "GLP",
+  "direction": "buy",
+  "unitPrice": 43.68,
+  "quantity": 2416,
+  "totalAmount": 105530.88,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 230447,
+  "holdingAfter": 232863,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 43.68,
+    "qty": 2416
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1323468/000133939626000106/0001339396-26-000106-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001245883-26-000005",
+  "personName": "ZEVNIK PAUL A",
+  "personType": "insider",
+  "title": "Director",
+  "company": "ENTRAVISION COMMUNICATIONS CORP",
+  "stockCode": "EVC",
+  "direction": "sell",
+  "unitPrice": 11,
+  "quantity": 70000,
+  "totalAmount": 770000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2127582,
+  "holdingAfter": 2057582,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 11,
+    "qty": -50000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 11,
+    "qty": -20000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1109116/000124588326000005/0001245883-26-000005-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001225208-26-009844",
+  "personName": "Gilchrist Malcolm Ian Grant",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Liberty Media Corp",
+  "stockCode": "FWONK",
+  "direction": "sell",
+  "unitPrice": 111.915,
+  "quantity": 894,
+  "totalAmount": 100052.01000000001,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1867,
+  "holdingAfter": 973,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 111.915,
+    "qty": -894
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1469449/000122520826009844/0001225208-26-009844-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001220479-26-000009",
+  "personName": "SUGARMAN JAY",
+  "personType": "insider",
+  "title": "CHAIRMAN AND CEO",
+  "company": "Safehold Inc.",
+  "stockCode": "SAFE",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 255000,
+  "totalAmount": 2164972.5064000003,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1962266,
+  "holdingAfter": 1707266,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 8.6644,
+    "qty": -123017
+   },
+   {
+    "date": "2026-12-22",
+    "price": 8.6552,
+    "qty": -4483
+   },
+   {
+    "date": "2026-12-23",
+    "price": 8.3161,
+    "qty": -127500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1220479/000122047926000009/0001220479-26-000009-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001214659-26-015770",
+  "personName": "Leproust Emily M.",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Twist Bioscience Corp",
+  "stockCode": "TWST",
+  "direction": "sell",
+  "unitPrice": 139.5771,
+  "quantity": 1614,
+  "totalAmount": 225277.4394,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 662166,
+  "holdingAfter": 660552,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 139.5771,
+    "qty": -1614
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1753655/000121465926015770/0001214659-26-015770-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001214659-26-015769",
+  "personName": "Green Paula",
+  "personType": "insider",
+  "title": "SVP of Human Resources",
+  "company": "Twist Bioscience Corp",
+  "stockCode": "TWST",
+  "direction": "sell",
+  "unitPrice": 139.5771,
+  "quantity": 272,
+  "totalAmount": 37964.9712,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 125939,
+  "holdingAfter": 125667,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 139.5771,
+    "qty": -272
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1753672/000121465926015769/0001214659-26-015769-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001214659-26-015768",
+  "personName": "Cho Dennis",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "Twist Bioscience Corp",
+  "stockCode": "TWST",
+  "direction": "sell",
+  "unitPrice": 139.5771,
+  "quantity": 323,
+  "totalAmount": 45083.4033,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 85362,
+  "holdingAfter": 85039,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 139.5771,
+    "qty": -323
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1883451/000121465926015768/0001214659-26-015768-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001214659-26-015738",
+  "personName": "Shah Vivek",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "ZIFF DAVIS, INC.",
+  "stockCode": "ZD",
+  "direction": "sell",
+  "unitPrice": 50.07,
+  "quantity": 2650,
+  "totalAmount": 132685.5,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 344382,
+  "holdingAfter": 341732,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 50.07,
+    "qty": -2650
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1491021/000121465926015738/0001214659-26-015738-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132665",
+  "personName": "Cattan Ezra Jack",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "NEXTNRG, INC.",
+  "stockCode": "NXXT",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 14100,
+  "totalAmount": 13224.5,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 350000,
+  "holdingAfter": 335900,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.945,
+    "qty": -4100
+   },
+   {
+    "date": "2026-12-21",
+    "price": 0.935,
+    "qty": -10000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2165493/000121390026132665/0001213900-26-132665-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132562",
+  "personName": "Kearns Sean",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Primark Meketa Private Equity Investments Fund",
+  "stockCode": "PMPEX",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 15553.47,
+  "totalAmount": 178205.56373,
+  "tradeDate": "2023-12-29",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 0,
+  "holdingAfter": 2841.645,
+  "details": [
+   {
+    "date": "2023-08-31",
+    "price": 11.44,
+    "qty": 2841.645
+   },
+   {
+    "date": "2023-08-31",
+    "price": 11.43,
+    "qty": 5347.069
+   },
+   {
+    "date": "2023-09-06",
+    "price": 11.34,
+    "qty": 908.657
+   },
+   {
+    "date": "2023-09-06",
+    "price": 11.33,
+    "qty": 2348.322
+   },
+   {
+    "date": "2023-09-06",
+    "price": 11.34,
+    "qty": 1304.24
+   },
+   {
+    "date": "2023-10-06",
+    "price": 11.44,
+    "qty": 1323.905
+   },
+   {
+    "date": "2023-11-17",
+    "price": 11.94,
+    "qty": 1298.658
+   },
+   {
+    "date": "2023-12-29",
+    "price": 12.27,
+    "qty": 173.642
+   },
+   {
+    "date": "2023-12-29",
+    "price": 13.28,
+    "qty": 7.332
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1816972/000121390026132562/0001213900-26-132562-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1090,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132293",
+  "personName": "Zimmerman Ofir",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "BRENX LTD.",
+  "stockCode": "BRNX",
+  "direction": "buy",
+  "unitPrice": 0.8346,
+  "quantity": 2000,
+  "totalAmount": 1669.2,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 8125,
+  "holdingAfter": 10125,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 0.8346,
+    "qty": 2000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132293/0001213900-26-132293-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132291",
+  "personName": "Brenmiller Nir",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "BRENX LTD.",
+  "stockCode": "BRNX",
+  "direction": "buy",
+  "unitPrice": 0.81,
+  "quantity": 1876,
+  "totalAmount": 1519.5600000000002,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 18298,
+  "holdingAfter": 20174,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 0.81,
+    "qty": 1876
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132291/0001213900-26-132291-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132290",
+  "personName": "Brenmiller Doron",
+  "personType": "insider",
+  "title": "Chief Business Officer",
+  "company": "BRENX LTD.",
+  "stockCode": "BRNX",
+  "direction": "buy",
+  "unitPrice": 0.82,
+  "quantity": 3554,
+  "totalAmount": 2914.2799999999997,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 7794,
+  "holdingAfter": 11348,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 0.82,
+    "qty": 3554
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132290/0001213900-26-132290-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001213900-26-132289",
+  "personName": "Sasson Avi",
+  "personType": "insider",
+  "title": "Chief Operations Officer",
+  "company": "BRENX LTD.",
+  "stockCode": "BRNX",
+  "direction": "buy",
+  "unitPrice": 0.84,
+  "quantity": 3529,
+  "totalAmount": 2964.3599999999997,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 8066,
+  "holdingAfter": 11595,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 0.84,
+    "qty": 3529
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1901215/000121390026132289/0001213900-26-132289-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001204816-26-000076",
+  "personName": "BIDZOS D JAMES",
+  "personType": "insider",
+  "title": "Exec. Chairman, Pres, & CEO",
+  "company": "VERISIGN INC/CA",
+  "stockCode": "VRSN",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 3300,
+  "totalAmount": 1107172.1940000001,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 344591.0151,
+  "holdingAfter": 341291.0151,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 334.2883,
+    "qty": -1600
+   },
+   {
+    "date": "2026-12-22",
+    "price": 335.1938,
+    "qty": -320
+   },
+   {
+    "date": "2026-12-22",
+    "price": 336.3681,
+    "qty": -680
+   },
+   {
+    "date": "2026-12-22",
+    "price": 337.186,
+    "qty": -400
+   },
+   {
+    "date": "2026-12-22",
+    "price": 338.1473,
+    "qty": -300
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1204816/000120481626000076/0001204816-26-000076-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508981",
+  "personName": "Wang Yanjun",
+  "personType": "insider",
+  "title": "CCO and GC",
+  "company": "Sea Ltd",
+  "stockCode": "SE",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 800,
+  "totalAmount": 60521.75,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 41145,
+  "holdingAfter": 40345,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 75.31,
+    "qty": -435
+   },
+   {
+    "date": "2026-12-23",
+    "price": 76.06,
+    "qty": -365
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703399/000119312526508981/0001193125-26-508981-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508951",
+  "personName": "Zhao Bin",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Agora, Inc.",
+  "stockCode": "API",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 23672,
+  "totalAmount": 95181.8008,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2944015,
+  "holdingAfter": 2967687,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 3.9914,
+    "qty": 13822
+   },
+   {
+    "date": "2026-12-23",
+    "price": 4.0622,
+    "qty": 9850
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526508951/0001193125-26-508951-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508939",
+  "personName": "UECKER DARRIN",
+  "personType": "insider",
+  "title": "Chief Technology Officer",
+  "company": "PULSE BIOSCIENCES, INC.",
+  "stockCode": "PLSE",
+  "direction": "sell",
+  "unitPrice": 46.01,
+  "quantity": 200000,
+  "totalAmount": 9202000,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 684829,
+  "holdingAfter": 484829,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 46.01,
+    "qty": -200000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1625101/000119312526508939/0001193125-26-508939-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508921",
+  "personName": "Briers Zachary M",
+  "personType": "insider",
+  "title": "General Counsel",
+  "company": "Snap Inc",
+  "stockCode": "SNAP",
+  "direction": "sell",
+  "unitPrice": 6,
+  "quantity": 11354,
+  "totalAmount": 68124,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2310232,
+  "holdingAfter": 2298878,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 6,
+    "qty": -11354
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2096196/000119312526508921/0001193125-26-508921-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508884",
+  "personName": "Foster Mark E.",
+  "personType": "insider",
+  "title": "EVP, GC & Secretary",
+  "company": "American Healthcare REIT, Inc.",
+  "stockCode": "AHR",
+  "direction": "sell",
+  "unitPrice": 64.94,
+  "quantity": 1000,
+  "totalAmount": 64940,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 48117,
+  "holdingAfter": 47117,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 64.94,
+    "qty": -1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526508884/0001193125-26-508884-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508810",
+  "personName": "Keyes Jeffry R.",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Quantum-Si Inc",
+  "stockCode": "QSI",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 8008,
+  "totalAmount": 9032.2461,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1718381,
+  "holdingAfter": 1710373,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 1.1339,
+    "qty": -6311
+   },
+   {
+    "date": "2026-12-22",
+    "price": 1.1056,
+    "qty": -1697
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1557736/000119312526508810/0001193125-26-508810-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508776",
+  "personName": "Hawkins Jeffrey Alan",
+  "personType": "insider",
+  "title": "President & CEO",
+  "company": "Quantum-Si Inc",
+  "stockCode": "QSI",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 31202,
+  "totalAmount": 35192.7999,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3646563,
+  "holdingAfter": 3615361,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 1.1339,
+    "qty": -24589
+   },
+   {
+    "date": "2026-12-22",
+    "price": 1.1056,
+    "qty": -6613
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1505034/000119312526508776/0001193125-26-508776-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508726",
+  "personName": "Baker Daniel G.",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Artiva Biotherapeutics, Inc.",
+  "stockCode": "ARTV",
+  "direction": "sell",
+  "unitPrice": 4.4869,
+  "quantity": 5064,
+  "totalAmount": 22721.661600000003,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 18814,
+  "holdingAfter": 13750,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 4.4869,
+    "qty": -5064
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1817241/000119312526508726/0001193125-26-508726-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508576",
+  "personName": "Webster Brian Daniel",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+  "stockCode": "KMTS",
+  "direction": "sell",
+  "unitPrice": 23.1346,
+  "quantity": 15000,
+  "totalAmount": 347019,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 430215,
+  "holdingAfter": 415215,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 23.1346,
+    "qty": -15000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526508576/0001193125-26-508576-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508542",
+  "personName": "Chappell Todd",
+  "personType": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Korro Bio, Inc.",
+  "stockCode": "KRRO",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 4976,
+  "totalAmount": 51872.96,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 22782,
+  "holdingAfter": 17806,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 10.24,
+    "qty": -3700
+   },
+   {
+    "date": "2026-12-22",
+    "price": 10.96,
+    "qty": -1276
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997992/000119312526508542/0001193125-26-508542-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508541",
+  "personName": "Chase Garrett L.",
+  "personType": "insider",
+  "title": "SVP, Chief Financial Officer",
+  "company": "VIASAT INC",
+  "stockCode": "VSAT",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 4000,
+  "totalAmount": 261218.93,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 55880,
+  "holdingAfter": 51880,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 65.2218,
+    "qty": -3300
+   },
+   {
+    "date": "2026-12-21",
+    "price": 65.6957,
+    "qty": -700
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1832377/000119312526508541/0001193125-26-508541-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508540",
+  "personName": "KM&T Investment Holdings, LLC 외 1인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "COMPASS MINERALS INTERNATIONAL INC",
+  "stockCode": "CMP",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 50443,
+  "totalAmount": 1025248.6,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 6559761,
+  "holdingAfter": 6509318,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 20.5,
+    "qty": -21000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 20.2,
+    "qty": -29443
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1227654/000119312526508540/0001193125-26-508540-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-508539",
+  "personName": "Hunter Mark William",
+  "personType": "insider",
+  "title": "CHIEF ACCOUNTING OFFICER",
+  "company": "BETA Technologies, Inc.",
+  "stockCode": "BETA",
+  "direction": "sell",
+  "unitPrice": 15.62,
+  "quantity": 1065,
+  "totalAmount": 16635.3,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 14832,
+  "holdingAfter": 13767,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 15.62,
+    "qty": -1065
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1784570/000119312526508539/0001193125-26-508539-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-507827",
+  "personName": "Gu Brian Hongdi",
+  "personType": "insider",
+  "title": "Vice Chairman & Co-President",
+  "company": "XPENG INC.",
+  "stockCode": "XPEV",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 2000000,
+  "totalAmount": 10120000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 6250000,
+  "holdingAfter": 4250000,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 5.05,
+    "qty": -1000000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 5.07,
+    "qty": -1000000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1976174/000119312526507827/0001193125-26-507827-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-507330",
+  "personName": "Yang Donghao",
+  "personType": "insider",
+  "title": "Chief Financial Officer",
+  "company": "Yatsen Holding Ltd",
+  "stockCode": "YSG",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 1413280,
+  "totalAmount": 176871.992,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 91713480,
+  "holdingAfter": 93126760,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 0.1255,
+    "qty": 706640
+   },
+   {
+    "date": "2026-12-22",
+    "price": 0.1248,
+    "qty": 706640
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526507330/0001193125-26-507330-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-507316",
+  "personName": "Cai Simon Chong",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "Full Truck Alliance Co. Ltd.",
+  "stockCode": "YMM",
+  "direction": "sell",
+  "unitPrice": 9.34,
+  "quantity": 100000,
+  "totalAmount": 934000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1167980,
+  "holdingAfter": 1067980,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 9.34,
+    "qty": -100000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1976449/000119312526507316/0001193125-26-507316-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001193125-26-507226",
+  "personName": "Wang Yanjun",
+  "personType": "insider",
+  "title": "CCO and GC",
+  "company": "Sea Ltd",
+  "stockCode": "SE",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 1600,
+  "totalAmount": 121487.94,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 43349,
+  "holdingAfter": 41749,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 75.72,
+    "qty": -631
+   },
+   {
+    "date": "2026-12-21",
+    "price": 76.22,
+    "qty": -169
+   },
+   {
+    "date": "2026-12-22",
+    "price": 74.52,
+    "qty": -3
+   },
+   {
+    "date": "2026-12-22",
+    "price": 76.04,
+    "qty": -797
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1703399/000119312526507226/0001193125-26-507226-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001192482-26-000592",
+  "personName": "REIFENHEISER THOMAS V",
+  "personType": "insider",
+  "title": "Director",
+  "company": "LAMAR ADVERTISING CO/NEW",
+  "stockCode": "LAMR",
+  "direction": "sell",
+  "unitPrice": 151.9,
+  "quantity": 3000,
+  "totalAmount": 455700,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 36387,
+  "holdingAfter": 33387,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 151.9,
+    "qty": -3000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1090425/000119248226000592/0001192482-26-000592-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001185533-26-000019",
+  "personName": "GABELLI MARIO J",
+  "personType": "insider",
+  "title": "Director",
+  "company": "BANCROFT FUND LTD",
+  "stockCode": "BCV",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 5659,
+  "totalAmount": 114025.34580000001,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 20663,
+  "holdingAfter": 15004,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 20.1534,
+    "qty": -2500
+   },
+   {
+    "date": "2026-12-22",
+    "price": 20.1462,
+    "qty": -3159
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/9521/000118553326000019/0001185533-26-000019-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001185185-26-006228",
+  "personName": "Sarachek Russell M",
+  "personType": "insider",
+  "title": "Director",
+  "company": "FREQUENCY ELECTRONICS INC",
+  "stockCode": "FEIM",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 9608,
+  "totalAmount": 952333.7264,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 436300,
+  "holdingAfter": 426692,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 99.0421,
+    "qty": -8507
+   },
+   {
+    "date": "2026-12-22",
+    "price": 99.7117,
+    "qty": -1101
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006228/0001185185-26-006228-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001178913-26-005872",
+  "personName": "Yanai Yuval",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Sol-Gel Therapeutics Ltd",
+  "stockCode": "SLGL",
+  "direction": "sell",
+  "unitPrice": 246.08,
+  "quantity": 2000,
+  "totalAmount": 492160,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 4000,
+  "holdingAfter": 2000,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 246.08,
+    "qty": -2000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005872/0001178913-26-005872-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001178913-26-005864",
+  "personName": "Druker Ofer",
+  "personType": "insider",
+  "title": "Chief Executive Officer",
+  "company": "Nexxen International Ltd.",
+  "stockCode": "NEXN",
+  "direction": "sell",
+  "unitPrice": 10.1268,
+  "quantity": 14925,
+  "totalAmount": 151142.49,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 611347,
+  "holdingAfter": 596422,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 10.1268,
+    "qty": -14925
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1980196/000117891326005864/0001178913-26-005864-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001178913-26-005854",
+  "personName": "Nissan Yitzhak",
+  "personType": "insider",
+  "title": "Director",
+  "company": "ELTEK LTD",
+  "stockCode": "ELTK",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 2444,
+  "totalAmount": 11938.6,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 4087117,
+  "holdingAfter": 4089561,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 5.15,
+    "qty": 644
+   },
+   {
+    "date": "2026-12-22",
+    "price": 4.79,
+    "qty": 1800
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005854/0001178913-26-005854-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001140361-26-049487",
+  "personName": "Rooney Jay",
+  "personType": "insider",
+  "title": "Interim President and CFO",
+  "company": "RAVE RESTAURANT GROUP, INC.",
+  "stockCode": "RAVE",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 50000,
+  "totalAmount": 112400,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 0,
+  "holdingAfter": 10000,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.14,
+    "qty": 10000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 2.3,
+    "qty": 20000
+   },
+   {
+    "date": "2026-12-23",
+    "price": 2.25,
+    "qty": 20000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/718332/000114036126049487/0001140361-26-049487-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001140361-26-049485",
+  "personName": "Newstead Jennifer",
+  "personType": "insider",
+  "title": "SVP, GC and Government Affairs",
+  "company": "Apple Inc.",
+  "stockCode": "AAPL",
+  "direction": "sell",
+  "unitPrice": 345.04,
+  "quantity": 2480,
+  "totalAmount": 855699.2000000001,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 29496,
+  "holdingAfter": 27016,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 345.04,
+    "qty": -2480
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/0001140361-26-049485-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001108524-26-000268",
+  "personName": "Niles Sabastian",
+  "personType": "insider",
+  "title": "President and CLO",
+  "company": "Salesforce, Inc.",
+  "stockCode": "CRM",
+  "direction": "sell",
+  "unitPrice": 154.8,
+  "quantity": 454,
+  "totalAmount": 70279.20000000001,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 20911,
+  "holdingAfter": 20457,
+  "details": [
+   {
+    "date": "2026-12-23",
+    "price": 154.8,
+    "qty": -454
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1988207/000110852426000268/0001108524-26-000268-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140710",
+  "personName": "Shotwell Gwynne",
+  "personType": "insider",
+  "title": "President and COO",
+  "company": "SPACE EXPLORATION TECHNOLOGIES CORP",
+  "stockCode": "SPCX",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 123970,
+  "totalAmount": 18870732.259999998,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 3248603,
+  "holdingAfter": 3124633,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 151.66,
+    "qty": -41768
+   },
+   {
+    "date": "2026-12-21",
+    "price": 152.19,
+    "qty": -71902
+   },
+   {
+    "date": "2026-12-21",
+    "price": 153.22,
+    "qty": -3200
+   },
+   {
+    "date": "2026-12-21",
+    "price": 154.56,
+    "qty": -2500
+   },
+   {
+    "date": "2026-12-21",
+    "price": 155.56,
+    "qty": -3000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 156.28,
+    "qty": -1600
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/0001104659-26-140710-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140705",
+  "personName": "ROTHBERG JONATHAN M",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Butterfly Network, Inc.",
+  "stockCode": "BFLY",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 314705,
+  "totalAmount": 2005143.0935,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1912718,
+  "holdingAfter": 1598013,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 6.4989,
+    "qty": -215587
+   },
+   {
+    "date": "2026-12-22",
+    "price": 6.0944,
+    "qty": -87423
+   },
+   {
+    "date": "2026-12-22",
+    "price": 6.0944,
+    "qty": -11695
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1804176/000110465926140705/0001104659-26-140705-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140632",
+  "personName": "JENKINS MARGARET L",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Citi Trends Inc",
+  "stockCode": "CTRN",
+  "direction": "buy",
+  "unitPrice": 36.3,
+  "quantity": 1000,
+  "totalAmount": 36300,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 15844,
+  "holdingAfter": 16844,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 36.3,
+    "qty": 1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926140632/0001104659-26-140632-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140616",
+  "personName": "OLIVER ERIC L 외 2인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "SAN JUAN BASIN ROYALTY TRUST",
+  "stockCode": "SJT",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 47163,
+  "totalAmount": 231525.51,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 6588044,
+  "holdingAfter": 6635207,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 4.88,
+    "qty": 36624
+   },
+   {
+    "date": "2026-12-22",
+    "price": 5.01,
+    "qty": 10539
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1168602/000110465926140616/0001104659-26-140616-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140613",
+  "personName": "OLIVER ERIC L 외 2인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "CROSS TIMBERS ROYALTY TRUST",
+  "stockCode": "CRT",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 9272,
+  "totalAmount": 129929.68,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1035087,
+  "holdingAfter": 1044359,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 13.87,
+    "qty": 3240
+   },
+   {
+    "date": "2026-12-22",
+    "price": 14.09,
+    "qty": 6032
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/881787/000110465926140613/0001104659-26-140613-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140492",
+  "personName": "REYNOLDS DOUGLAS V",
+  "personType": "insider",
+  "title": "President",
+  "company": "Energy Services of America CORP",
+  "stockCode": "ESOA",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 12300,
+  "totalAmount": 101001,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1471671,
+  "holdingAfter": 1483971,
+  "details": [
+   {
+    "date": "2026-12-18",
+    "price": 8.17,
+    "qty": 10800
+   },
+   {
+    "date": "2026-12-21",
+    "price": 8.51,
+    "qty": 1500
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140490",
+  "personName": "REYNOLDS MARSHALL T",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Energy Services of America CORP",
+  "stockCode": "ESOA",
+  "direction": "buy",
+  "unitPrice": 8.65,
+  "quantity": 100000,
+  "totalAmount": 865000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1225373,
+  "holdingAfter": 1325373,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 8.65,
+    "qty": 100000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926140490/0001104659-26-140490-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140464",
+  "personName": "Japan Post Holdings Co., Ltd.",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "AFLAC INC",
+  "stockCode": "AFL",
+  "direction": "sell",
+  "unitPrice": 113.88,
+  "quantity": 10335,
+  "totalAmount": 1176949.8,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 49762099,
+  "holdingAfter": 49751764,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 113.88,
+    "qty": -10335
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/4977/000110465926140464/0001104659-26-140464-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001104659-26-140272",
+  "personName": "Yu Pengtao",
+  "personType": "insider",
+  "title": "Chief Industrial Designer",
+  "company": "Zepp Health Corp",
+  "stockCode": "ZEPP",
+  "direction": "sell",
+  "unitPrice": 2.3285,
+  "quantity": 10000,
+  "totalAmount": 23285,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 98491,
+  "holdingAfter": 88491,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 2.3285,
+    "qty": -10000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2113111/000110465926140272/0001104659-26-140272-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001065088-26-000269",
+  "personName": "IANNONE JAMIE",
+  "personType": "insider",
+  "title": "President and CEO",
+  "company": "EBAY INC",
+  "stockCode": "EBAY",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 26828,
+  "totalAmount": 2687868.45,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 190678,
+  "holdingAfter": 163850,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 100.47,
+    "qty": -10943
+   },
+   {
+    "date": "2026-12-22",
+    "price": 101.45,
+    "qty": -6913
+   },
+   {
+    "date": "2026-12-23",
+    "price": 98.78,
+    "qty": -8061
+   },
+   {
+    "date": "2026-12-23",
+    "price": 99.71,
+    "qty": -911
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000269/0001065088-26-000269-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001061983-26-000134",
+  "personName": "Callos Andrew",
+  "personType": "insider",
+  "title": "EVP, Chief Commercial Officer",
+  "company": "CYTOKINETICS INC",
+  "stockCode": "CYTK",
+  "direction": "sell",
+  "unitPrice": 49.85,
+  "quantity": 681,
+  "totalAmount": 33947.85,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 58555,
+  "holdingAfter": 57874,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 49.85,
+    "qty": -681
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000106198326000134/0001061983-26-000134-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001061983-26-000132",
+  "personName": "Blum Robert I",
+  "personType": "insider",
+  "title": "President & CEO",
+  "company": "CYTOKINETICS INC",
+  "stockCode": "CYTK",
+  "direction": "sell",
+  "unitPrice": 49.85,
+  "quantity": 2957,
+  "totalAmount": 147406.45,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 278544,
+  "holdingAfter": 275587,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 49.85,
+    "qty": -2957
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1288859/000106198326000132/0001061983-26-000132-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001061983-26-000130",
+  "personName": "Lee Sung",
+  "personType": "insider",
+  "title": "EVP, Chief Financial Officer",
+  "company": "CYTOKINETICS INC",
+  "stockCode": "CYTK",
+  "direction": "sell",
+  "unitPrice": 49.85,
+  "quantity": 1104,
+  "totalAmount": 55034.4,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 63221,
+  "holdingAfter": 62117,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 49.85,
+    "qty": -1104
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000106198326000130/0001061983-26-000130-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001061983-26-000128",
+  "personName": "Malik Fady Ibraham",
+  "personType": "insider",
+  "title": "EVP Research & Development",
+  "company": "CYTOKINETICS INC",
+  "stockCode": "CYTK",
+  "direction": "sell",
+  "unitPrice": 49.85,
+  "quantity": 1026,
+  "totalAmount": 51146.1,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 153902,
+  "holdingAfter": 152876,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 49.85,
+    "qty": -1026
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1061983/000106198326000128/0001061983-26-000128-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001046179-26-000883",
+  "personName": "Yuan Lipen",
+  "personType": "insider",
+  "title": "VP",
+  "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "stockCode": "TSM",
+  "direction": "buy",
+  "unitPrice": 62.85,
+  "quantity": 1000,
+  "totalAmount": 62850,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 8000,
+  "holdingAfter": 9000,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 62.85,
+    "qty": 1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/0001046179-26-000883-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0001046179-26-000882",
+  "personName": "Hsu Kuo-Chin",
+  "personType": "insider",
+  "title": "VP",
+  "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+  "stockCode": "TSM",
+  "direction": "buy",
+  "unitPrice": 359,
+  "quantity": 300,
+  "totalAmount": 107700,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 186799,
+  "holdingAfter": 187099,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 359,
+    "qty": 300
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2114031/000104617926000882/0001046179-26-000882-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950142-26-003357",
+  "personName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "HERSHEY CO",
+  "stockCode": "HSY",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 30000,
+  "totalAmount": 5094334.403999999,
+  "tradeDate": "2026-12-23",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2156099,
+  "holdingAfter": 2126099,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 165.97,
+    "qty": -20
+   },
+   {
+    "date": "2026-12-21",
+    "price": 166.7267,
+    "qty": -2333
+   },
+   {
+    "date": "2026-12-21",
+    "price": 167.6796,
+    "qty": -4614
+   },
+   {
+    "date": "2026-12-21",
+    "price": 168.4581,
+    "qty": -2747
+   },
+   {
+    "date": "2026-12-21",
+    "price": 169.1279,
+    "qty": -286
+   },
+   {
+    "date": "2026-12-22",
+    "price": 168.9432,
+    "qty": -225
+   },
+   {
+    "date": "2026-12-22",
+    "price": 169.7307,
+    "qty": -6324
+   },
+   {
+    "date": "2026-12-22",
+    "price": 170.315,
+    "qty": -1911
+   },
+   {
+    "date": "2026-12-22",
+    "price": 171.5251,
+    "qty": -1277
+   },
+   {
+    "date": "2026-12-22",
+    "price": 172.1299,
+    "qty": -263
+   },
+   {
+    "date": "2026-12-23",
+    "price": 170.8223,
+    "qty": -1488
+   },
+   {
+    "date": "2026-12-23",
+    "price": 171.5823,
+    "qty": -5445
+   },
+   {
+    "date": "2026-12-23",
+    "price": 172.0329,
+    "qty": -3067
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47111/000095014226003357/0000950142-26-003357-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 0,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950142-26-003355",
+  "personName": "Kennedy Michelle",
+  "personType": "insider",
+  "title": "SVP, Human Resources",
+  "company": "MOVADO GROUP INC",
+  "stockCode": "MOV",
+  "direction": "sell",
+  "unitPrice": 26.9,
+  "quantity": 3200,
+  "totalAmount": 86080,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 35927.834,
+  "holdingAfter": 32727.834,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 26.9,
+    "qty": -3200
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1976664/000095014226003355/0000950142-26-003355-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950103-26-019781",
+  "personName": "Great Elm Group, Inc.",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "Great Elm Capital Corp.",
+  "stockCode": "GECC",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 2350766,
+  "totalAmount": null,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1244167,
+  "holdingAfter": 3594933,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": null,
+    "qty": 2350766
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1675033/000095010326019781/0000950103-26-019781-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950103-26-019780",
+  "personName": "Olivan Javier",
+  "personType": "insider",
+  "title": "Chief Operating Officer",
+  "company": "Meta Platforms, Inc.",
+  "stockCode": "META",
+  "direction": "sell",
+  "unitPrice": 725,
+  "quantity": 1466,
+  "totalAmount": 1062850,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 8134,
+  "holdingAfter": 6668,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 725,
+    "qty": -837
+   },
+   {
+    "date": "2026-12-21",
+    "price": 725,
+    "qty": -82
+   },
+   {
+    "date": "2026-12-21",
+    "price": 725,
+    "qty": -57
+   },
+   {
+    "date": "2026-12-21",
+    "price": 725,
+    "qty": -82
+   },
+   {
+    "date": "2026-12-21",
+    "price": 725,
+    "qty": -408
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/0000950103-26-019780-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950103-26-019768",
+  "personName": "Junqueira Cristina Helena Zingaretti",
+  "personType": "insider",
+  "title": "US CEO & Chief Growth Officer",
+  "company": "Nu Holdings Ltd.",
+  "stockCode": "NU",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 740899,
+  "totalAmount": 9656687,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 740899,
+  "holdingAfter": 0,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 13,
+    "qty": -490899
+   },
+   {
+    "date": "2026-12-22",
+    "price": 13.1,
+    "qty": -250000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973445/000095010326019768/0000950103-26-019768-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000950103-26-019749",
+  "personName": "Sealfon Ross Bradley",
+  "personType": "insider",
+  "title": "See Remarks",
+  "company": "Arxis, Inc.",
+  "stockCode": "ARXS",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 5000,
+  "totalAmount": 280150.68000000005,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1056759,
+  "holdingAfter": 1051759,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 55.75,
+    "qty": -1314
+   },
+   {
+    "date": "2026-12-21",
+    "price": 56.13,
+    "qty": -3686
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326019749/0000950103-26-019749-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000947871-26-001131",
+  "personName": "Bonita David P",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Prelude Therapeutics Inc",
+  "stockCode": "PRLD",
+  "direction": "buy",
+  "unitPrice": 4,
+  "quantity": 2000000,
+  "totalAmount": 8000000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 10558945,
+  "holdingAfter": 12558945,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 4,
+    "qty": 750000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 4,
+    "qty": 1250000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1572451/000094787126001131/0000947871-26-001131-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000947871-26-001130",
+  "personName": "ORBIMED ADVISORS LLC 외 3인",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "Prelude Therapeutics Inc",
+  "stockCode": "PRLD",
+  "direction": "buy",
+  "unitPrice": 4,
+  "quantity": 2000000,
+  "totalAmount": 8000000,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 10558945,
+  "holdingAfter": 12558945,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 4,
+    "qty": 750000
+   },
+   {
+    "date": "2026-12-21",
+    "price": 4,
+    "qty": 1250000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000938071-26-000079",
+  "personName": "DUFFIELD DAVID A",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "Workday, Inc.",
+  "stockCode": "WDAY",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 107500,
+  "totalAmount": 17626002.9046,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 320049,
+  "holdingAfter": 212549,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 162.8235,
+    "qty": -25639
+   },
+   {
+    "date": "2026-12-22",
+    "price": 163.6391,
+    "qty": -41126
+   },
+   {
+    "date": "2026-12-22",
+    "price": 164.5193,
+    "qty": -20546
+   },
+   {
+    "date": "2026-12-22",
+    "price": 165.4033,
+    "qty": -18589
+   },
+   {
+    "date": "2026-12-22",
+    "price": 166.6588,
+    "qty": -1600
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/938071/000093807126000079/0000938071-26-000079-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000922147-26-000040",
+  "personName": "PRIOR CORNELIUS B JR",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "ATN International, Inc.",
+  "stockCode": "ATNI",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 2000,
+  "totalAmount": 60800,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 15842,
+  "holdingAfter": 13842,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 30.5,
+    "qty": -1000
+   },
+   {
+    "date": "2026-12-22",
+    "price": 30.3,
+    "qty": -1000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/879585/000092214726000040/0000922147-26-000040-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000921895-26-003391",
+  "personName": "325 CAPITAL LLC 외 5인",
+  "personType": "insider",
+  "title": "Director · 10% Owner",
+  "company": "MOTORCAR PARTS OF AMERICA INC",
+  "stockCode": "MPAA",
+  "direction": "sell",
+  "unitPrice": 6.21,
+  "quantity": 7384,
+  "totalAmount": 45854.64,
+  "tradeDate": "2024-09-03",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1710393,
+  "holdingAfter": 1703009,
+  "details": [
+   {
+    "date": "2024-09-03",
+    "price": 6.21,
+    "qty": -5522
+   },
+   {
+    "date": "2024-09-03",
+    "price": 6.21,
+    "qty": -1862
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1873893/000092189526003391/0000921895-26-003391-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 841,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000921895-26-003390",
+  "personName": "325 CAPITAL LLC 외 5인",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "biote Corp.",
+  "stockCode": "BTMD",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 781461,
+  "totalAmount": null,
+  "tradeDate": "2024-09-25",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수·매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 2321116,
+  "holdingAfter": 3102577,
+  "details": [
+   {
+    "date": "2024-08-08",
+    "price": 6.94,
+    "qty": -6041
+   },
+   {
+    "date": "2024-08-08",
+    "price": 6.94,
+    "qty": -1502
+   },
+   {
+    "date": "2024-08-09",
+    "price": 5.7,
+    "qty": -20776
+   },
+   {
+    "date": "2024-08-09",
+    "price": 5.7,
+    "qty": -5164
+   },
+   {
+    "date": "2024-08-12",
+    "price": 5.35,
+    "qty": -80985
+   },
+   {
+    "date": "2024-08-12",
+    "price": 5.35,
+    "qty": -20126
+   },
+   {
+    "date": "2024-08-22",
+    "price": 5.75,
+    "qty": 72538
+   },
+   {
+    "date": "2024-08-23",
+    "price": 5.94,
+    "qty": 2000
+   },
+   {
+    "date": "2024-08-26",
+    "price": 6.08,
+    "qty": 39699
+   },
+   {
+    "date": "2024-08-27",
+    "price": 6.06,
+    "qty": 39312
+   },
+   {
+    "date": "2024-08-28",
+    "price": 6.11,
+    "qty": 75000
+   },
+   {
+    "date": "2024-08-29",
+    "price": 6.25,
+    "qty": 32500
+   },
+   {
+    "date": "2024-08-30",
+    "price": 6.23,
+    "qty": 25000
+   },
+   {
+    "date": "2024-09-04",
+    "price": 6.09,
+    "qty": 55400
+   },
+   {
+    "date": "2024-09-05",
+    "price": 6.18,
+    "qty": 22500
+   },
+   {
+    "date": "2024-09-06",
+    "price": 6.21,
+    "qty": 35000
+   },
+   {
+    "date": "2024-09-09",
+    "price": 6.23,
+    "qty": 59838
+   },
+   {
+    "date": "2024-09-16",
+    "price": 5.9,
+    "qty": 30600
+   },
+   {
+    "date": "2024-09-17",
+    "price": 6.01,
+    "qty": 34490
+   },
+   {
+    "date": "2024-09-17",
+    "price": 6.01,
+    "qty": 6164
+   },
+   {
+    "date": "2024-09-19",
+    "price": 6.11,
+    "qty": 12477
+   },
+   {
+    "date": "2024-09-19",
+    "price": 6.11,
+    "qty": 2230
+   },
+   {
+    "date": "2024-09-23",
+    "price": 6.03,
+    "qty": 286356
+   },
+   {
+    "date": "2024-09-23",
+    "price": 6.03,
+    "qty": 51182
+   },
+   {
+    "date": "2024-09-24",
+    "price": 5.86,
+    "qty": 26919
+   },
+   {
+    "date": "2024-09-24",
+    "price": 5.86,
+    "qty": 4812
+   },
+   {
+    "date": "2024-09-25",
+    "price": 5.65,
+    "qty": 1729
+   },
+   {
+    "date": "2024-09-25",
+    "price": 5.65,
+    "qty": 309
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1873893/000092189526003390/0000921895-26-003390-index.htm",
+  "isAmended": false,
+  "transactionCode": "P/S",
+  "filingLagDays": 819,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000921895-26-003389",
+  "personName": "325 CAPITAL LLC 외 5인",
+  "personType": "insider",
+  "title": "Director",
+  "company": "AMERICAN PUBLIC EDUCATION INC",
+  "stockCode": "APEI",
+  "direction": "buy",
+  "unitPrice": null,
+  "quantity": 158720,
+  "totalAmount": 6477384.380000001,
+  "tradeDate": "2026-11-20",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 725277,
+  "holdingAfter": 883997,
+  "details": [
+   {
+    "date": "2026-11-17",
+    "price": 40.88,
+    "qty": 47763
+   },
+   {
+    "date": "2026-11-17",
+    "price": 40.88,
+    "qty": 9046
+   },
+   {
+    "date": "2026-11-18",
+    "price": 42.41,
+    "qty": 7252
+   },
+   {
+    "date": "2026-11-18",
+    "price": 42.41,
+    "qty": 1374
+   },
+   {
+    "date": "2026-11-19",
+    "price": 41.2,
+    "qty": 11493
+   },
+   {
+    "date": "2026-11-19",
+    "price": 41.2,
+    "qty": 2177
+   },
+   {
+    "date": "2026-11-20",
+    "price": 40.52,
+    "qty": 66937
+   },
+   {
+    "date": "2026-11-20",
+    "price": 40.52,
+    "qty": 12678
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1873893/000092189526003389/0000921895-26-003389-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 33,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000909832-26-000197",
+  "personName": "Rubanenko Yoram",
+  "personType": "insider",
+  "title": "Executive Vice President",
+  "company": "COSTCO WHOLESALE CORP /NEW",
+  "stockCode": "COST",
+  "direction": "sell",
+  "unitPrice": 1043.2,
+  "quantity": 2473.087,
+  "totalAmount": 2579924.3584000003,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 10680.167,
+  "holdingAfter": 8207.08,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 1043.2,
+    "qty": -2473.087
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/0000909832-26-000197-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000906107-26-000096",
+  "personName": "NEITHERCUT DAVID J",
+  "personType": "insider",
+  "title": "Director",
+  "company": "VIVMARK RESIDENTIAL",
+  "stockCode": "VMRK",
+  "direction": "sell",
+  "unitPrice": null,
+  "quantity": 75186,
+  "totalAmount": 4969579.94,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 87593,
+  "holdingAfter": 12407,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 66,
+    "qty": -12407
+   },
+   {
+    "date": "2026-12-21",
+    "price": 66,
+    "qty": -37593
+   },
+   {
+    "date": "2026-12-22",
+    "price": 66.29,
+    "qty": -25186
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1219726/000090610726000096/0000906107-26-000096-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000905148-26-005439",
+  "personName": "DUCHENE TODD M",
+  "personType": "insider",
+  "title": "See remarks",
+  "company": "Core Scientific, Inc./tx",
+  "stockCode": "CORZ",
+  "direction": "sell",
+  "unitPrice": 11.48,
+  "quantity": 10000,
+  "totalAmount": 114800,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 1063286,
+  "holdingAfter": 1053286,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 11.48,
+    "qty": -10000
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1839341/000090514826005439/0000905148-26-005439-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000897069-26-002070",
+  "personName": "von Althann Natica",
+  "personType": "insider",
+  "title": "Director",
+  "company": "FUELCELL ENERGY INC",
+  "stockCode": "FCEL",
+  "direction": "sell",
+  "unitPrice": 6.2801,
+  "quantity": 63.572,
+  "totalAmount": 399.2385172,
+  "tradeDate": "2026-12-22",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 23988,
+  "holdingAfter": 23924.428,
+  "details": [
+   {
+    "date": "2026-12-22",
+    "price": 6.2801,
+    "qty": -63.572
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/886128/000089706926002070/0000897069-26-002070-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 1,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000821189-26-000234",
+  "personName": "Leitzell Jeffrey R.",
+  "personType": "insider",
+  "title": "EVP & COO",
+  "company": "EOG RESOURCES INC",
+  "stockCode": "EOG",
+  "direction": "sell",
+  "unitPrice": 142.34,
+  "quantity": 2393,
+  "totalAmount": 340619.62,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 89240.802,
+  "holdingAfter": 86847.802,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 142.34,
+    "qty": -2393
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000234/0000821189-26-000234-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000805928-26-000126",
+  "personName": "Weiler Kathy Johnson",
+  "personType": "insider",
+  "title": "Director",
+  "company": "Axogen, Inc.",
+  "stockCode": "AXGN",
+  "direction": "sell",
+  "unitPrice": 64.97,
+  "quantity": 21826,
+  "totalAmount": 1418035.22,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 43652,
+  "holdingAfter": 21826,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 64.97,
+    "qty": -21826
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000126/0000805928-26-000126-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000080661-26-000400",
+  "personName": "Broz Steven",
+  "personType": "insider",
+  "title": "Chief Information Officer",
+  "company": "PROGRESSIVE CORP/OH/",
+  "stockCode": "PGR",
+  "direction": "sell",
+  "unitPrice": 226.39,
+  "quantity": 1227,
+  "totalAmount": 277780.52999999997,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매도",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 27581.945,
+  "holdingAfter": 26354.945,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 226.39,
+    "qty": -1227
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1665574/000008066126000400/0000080661-26-000400-index.htm",
+  "isAmended": false,
+  "transactionCode": "S",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
+  "id": "0000023795-26-000005",
+  "personName": "CTO Realty Growth, Inc.",
+  "personType": "insider",
+  "title": "10% Owner",
+  "company": "Alpine Income Property Trust, Inc.",
+  "stockCode": "PINE",
+  "direction": "buy",
+  "unitPrice": 16.0995,
+  "quantity": 1875,
+  "totalAmount": 30186.5625,
+  "tradeDate": "2026-12-21",
+  "discloseDate": "2026-12-23",
+  "reportReason": "공개시장 매수",
+  "isPlanned": false,
+  "dDay": null,
+  "holdingBefore": 334293,
+  "holdingAfter": 336168,
+  "details": [
+   {
+    "date": "2026-12-21",
+    "price": 16.0995,
+    "qty": 1875
+   }
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1786117/000002379526000005/0000023795-26-000005-index.htm",
+  "isAmended": false,
+  "transactionCode": "P",
+  "filingLagDays": 2,
+  "amountRange": null,
+  "ownerType": "self",
+  "assetType": null
+ },
+ {
   "id": "house-20038076-9",
   "personName": "Kevin Hern",
   "personType": "politician",
